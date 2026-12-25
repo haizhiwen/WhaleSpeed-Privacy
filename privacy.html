@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#151a3a">
+  <title>隱私政策 - WhaleSpeed</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="privacy">
+  <header class="site-header">
+    <div class="lang-switch" role="group" data-i18n-aria="langSwitchLabel">
+      <button class="lang-option is-active" type="button" data-lang="zh-Hant" aria-pressed="true">繁體</button>
+      <button class="lang-option" type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button class="lang-option" type="button" data-lang="ko" aria-pressed="false">한국어</button>
+      <button class="lang-option" type="button" data-lang="ru" aria-pressed="false">RU</button>
+    </div>
+    <div class="brand">CURVATURE ENGINE</div>
+    <h1 data-i18n="navPrivacy">隱私政策</h1>
+    <div class="subtitle" data-i18n="subtitlePrivacy">WhaleSpeed · 隱私政策</div>
+    <nav class="tabs">
+      <a href="index.html" data-i18n="navOverview">概覽</a>
+      <a href="privacy.html" class="active" data-i18n="navPrivacy">隱私政策</a>
+      <a href="terms.html" data-i18n="navTerms">用戶協議</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="meta">
+      <div class="row"><span data-i18n="metaEffective">生效日期</span><strong data-i18n="privacyEffectiveDate">2026 年 12 月 18 日</strong></div>
+      <div class="row"><span data-i18n="metaUpdated">更新日期</span><strong data-i18n="privacyDate">2026 年 12 月 18 日</strong></div>
+      <div class="row"><span data-i18n="metaOperator">營運主體</span><strong data-i18n="companyName">曲率引擎國際有限公司</strong></div>
+    </div>
+
+    <div class="note" data-i18n="privacyNote">本政策說明 WhaleSpeed（以下簡稱「本應用程式」）如何處理您的資訊。本應用程式提供帳號登入、帳號註銷、VPN 網路連接、節點選擇、裝置列表、使用統計、意見回饋與版本檢查等功能。我們不記錄使用者的瀏覽活動或通訊內容，但會在您同意後處理有限的連線品質遙測與去識別化技術診斷資料。本版本不提供會員頁、訂閱或 App 內購買功能。</div>
+
+    <details class="toc" open>
+      <summary data-i18n="toc">目錄</summary>
+      <ol data-i18n="privacyTocList"><li><a href="#s1">我們收集的資訊</a></li>
+        <li><a href="#s2">VPN 連線與網路資料</a></li>
+        <li><a href="#s3">我們如何使用資訊</a></li>
+        <li><a href="#s4">權限與裝置能力</a></li>
+        <li><a href="#s5">資訊的儲存與安全</a></li>
+        <li><a href="#s6">技術日誌與資料保留</a></li>
+        <li><a href="#s7">基礎設施與雲端託管</a></li>
+        <li><a href="#s8">第三方資料共享</a></li>
+        <li><a href="#s9">帳號登入、登出與註銷</a></li>
+        <li><a href="#s10">隱私政策彈窗與同意狀態</a></li>
+        <li><a href="#s11">裝置列表、意見回饋與版本檢查</a></li>
+        <li><a href="#s12">您的權利</a></li>
+        <li><a href="#s13">兒童隱私</a></li>
+        <li><a href="#s14">政策更新與聯絡我們</a></li></ol>
+    </details>
+
+    <article class="doc">
+      <section id="s1" data-i18n="privacyS1"><h2>1. 我們收集的資訊</h2>
+        <h3>1.1 裝置識別碼</h3>
+        <p>首次啟動時，本應用程式會產生一個隨機安裝識別碼（installId / 裝置 ID）並儲存在系統鑰匙圈中，用於識別裝置、註冊訪客帳號、維持一致的登入體驗以及服務端設定驗證。該識別碼不關聯任何真實使用者身分；在應用程式卸載重裝後仍可能保持不變，除非您要求我們刪除。</p>
+        <h3>1.2 帳號與登入資訊</h3>
+        <p>本版本提供遊客登入與電子郵件註冊登入。您提交的電子郵件地址與密碼會透過加密連線傳輸至我們的主控伺服器，用於身份驗證與帳號管理。伺服器端僅以安全雜湊（hash）形式保存密碼，不以明文保存；經您同意後，您的登入密碼亦可保存於本機 iOS 系統鑰匙圈，以支援重新登入。我們不會出售您的電子郵件地址、密碼或相關帳號資訊，亦不會將其提供給第三方用於獨立商業目的。為提供必要的伺服器託管與技術服務，相關基礎設施服務商可能在其職責範圍內接觸必要的技術資訊，但我們不會授權其將該等資訊用於獨立目的。登入狀態與電子郵件地址另儲存於裝置本機偏好設定，存取權杖、刷新權杖、使用者 ID 與裝置 ID 儲存於 iOS 系統鑰匙圈。我們不會在日誌中列印密碼、權杖或其他憑證。</p>
+        <h3>1.3 網路連線、使用統計與遙測</h3>
+        <p>為提供線路選擇、用量統計與服務品質監控，本應用程式會在本機記錄連線時刻、斷開時刻、使用時長、所選伺服器節點、協定類型、連線狀態與流量統計。部分去識別化的連線品質統計會在您同意後上傳至我們的服務端，包括統計時間窗口、節點標識、協定、連線成功或失敗、握手延遲、往返延遲、斷線次數、錯誤代碼、上行與下行位元組數。</p>
+        <h3>1.4 服務端下發的設定資訊</h3>
+        <p>本應用程式會從服務端取得客戶端設定（包含服務節點位址、連接埠、協定類型等），並在本地驗證簽章與完整性後使用。設定內容不在本頁面公開，也不包含您的個人身分資訊。</p>
+        <h3>1.5 同意狀態與本機偏好</h3>
+        <p>我們會在本機保存您對隱私政策與連線前告知的同意狀態，以及語言等偏好設定。這些狀態僅用於控制功能流程，不包含瀏覽歷史或通訊內容。</p>
+        <h3>1.6 VPN 使用期間的資料分類</h3>
+        <table>
+          <thead><tr><th>資料類型</th><th>處理方式</th><th>保留期限</th></tr></thead>
+          <tbody>
+            <tr><td>使用者瀏覽歷史</td><td>不記錄</td><td>不適用</td></tr>
+            <tr><td>使用者造訪的網站地址</td><td>不記錄</td><td>不適用</td></tr>
+            <tr><td>DNS 查詢內容</td><td>不記錄</td><td>不適用</td></tr>
+            <tr><td>解密後的通訊內容</td><td>不收集、不保存</td><td>不適用</td></tr>
+            <tr><td>登入憑證與帳號識別碼</td><td>Keychain / 本機偏好設定</td><td>登出、註銷或憑證失效時清理</td></tr>
+            <tr><td>VPN 連線統計</td><td>本機儲存；有限去識別化遙測上傳</td><td>依本政策所述期限</td></tr>
+            <tr><td>技術診斷資料（IP /24 網段及路徑去重）</td><td>去識別化處理</td><td>最多 30 天</td></tr>
+            <tr><td>遙測明細</td><td>技術運行統計</td><td>最多 7 天</td></tr>
+            <tr><td>遙測彙總</td><td>聚合統計</td><td>最多 90 天</td></tr>
+            <tr><td>本機錯誤日誌</td><td>僅存於裝置</td><td>最多 7 天</td></tr>
+            <tr><td>雲端服務商基礎設施維運日誌</td><td>由服務商依其條款及適用法律管理</td><td>依服務商政策</td></tr>
+          </tbody>
+        </table>
+        <p>IP /24 網段去重不等於完全匿名化。因此，我們將此類資料表述為「IP 子網級去重技術診斷資料」，而非完全匿名資料。</p></section>
+
+      <section id="s2" data-i18n="privacyS2"><h2>2. VPN 連線與網路資料</h2>
+        <p>本應用程式透過加密網路隧道提供 VPN 連線服務。</p>
+        <p>當 VPN 連線啟用時，系統會處理建立、維持及操作 VPN 連線所需的網路封包與技術路由資訊。</p>
+        <p>我們不會故意收集、記錄或保留使用者的瀏覽歷史、造訪的網站、DNS 查詢紀錄或通訊內容。</p>
+        <p>我們不會檢查或保留解密後的使用者通訊，也不會建立使用者瀏覽活動的紀錄。</p>
+        <p>我們的 VPN 伺服器僅為提供使用者要求的 VPN 連線服務而處理網路流量。我們不會將 VPN 流量內容或瀏覽活動用於廣告、行為分析或無關的行銷目的。</p>
+        <p>在您同意後，下列有限技術資訊可能為了服務運作與維護而被處理或上傳：</p>
+        <ul>
+          <li>與後端通訊所需的技術請求資訊；</li>
+          <li>用於故障排查的錯誤與異常請求資訊；</li>
+          <li>節點標識、協定、連線結果、握手延遲、往返延遲、斷線次數與錯誤代碼；</li>
+          <li>上行與下行位元組數等聚合流量統計；</li>
+          <li>用於技術診斷紀錄去重的 IP 位址子網（/24）資訊。</li>
+        </ul>
+        <p>這些技術紀錄不會故意包含使用者的瀏覽歷史、造訪的網站地址或通訊內容。</p></section>
+
+      <section id="s3" data-i18n="privacyS3"><h2>3. 我們如何使用資訊</h2>
+        <p>我們僅將上述資訊用於以下目的：</p>
+        <ul>
+          <li>提供遊客登入、電子郵件登入、令牌刷新、登出與帳號註銷；</li>
+          <li>提供、建立、維持及最佳化 VPN 連線與網路連線；</li>
+          <li>向您下發可用的網路節點設定，並建立、維持和切換 VPN 連線；</li>
+          <li>測量各節點網路延遲，為選路和介面顯示提供依據；</li>
+          <li>在本機統計連線時長、流量與使用事件，產生使用統計頁面；</li>
+          <li>顯示裝置列表、處理意見回饋、檢查應用程式版本；</li>
+          <li>進行故障排查、保障服務安全，並以彙總遙測資料進行容量規劃；</li>
+          <li>保存您對隱私政策與連線前告知的同意狀態，以控制相關功能流程。</li>
+        </ul>
+        <p>我們不會將上述資訊用於未經您同意的其他用途。</p></section>
+
+      <section id="s4" data-i18n="privacyS4"><h2>4. 權限與裝置能力</h2>
+        <p>為實現網路連接最佳化功能，本應用程式會申請以下系統權限或能力：</p>
+        <ul>
+          <li><strong>網路擴充（Packet Tunnel Provider）</strong>：建立 VPN 隧道，將網路流量依設定轉發；隧道由系統 NetworkExtension 程序持有，應用程式退出不會自動中斷。</li>
+          <li><strong>App Group 共享儲存</strong>：在應用程式與網路擴充之間共享設定與狀態，路徑為 <code>group.com.xinyao.whalespeed</code>。</li>
+          <li><strong>通知權限</strong>：如需向您提示連線狀態或異常，會請求通知權限；您可在系統設定中關閉。</li>
+          <li><strong>本機網路存取</strong>：用於偵測網路狀態與節點連通性。</li>
+        </ul>
+        <p>您可以隨時在 iOS「設定」中撤銷相關權限，但撤銷後相應功能可能無法使用。</p></section>
+
+      <section id="s5" data-i18n="privacyS5"><h2>5. 資訊的儲存與安全</h2>
+        <ul>
+          <li>裝置識別碼、存取權杖、刷新權杖與使用者 ID 儲存於 iOS 系統鑰匙圈（Keychain），使用系統提供的存取控制保護；經您同意後，登入密碼亦可保存於本機 Keychain；伺服器端則僅以安全雜湊形式保存密碼，不以明文保存。</li>
+          <li>電子郵件地址、登入狀態、隱私同意狀態與語言偏好儲存於裝置本機偏好設定。</li>
+          <li>設定快取、連線工作階段紀錄、使用事件與待上傳遙測資料儲存於 App Group 容器內的本機檔案與 SQLite 資料庫。</li>
+          <li>VPN 流量透過加密隧道傳輸。我們不會在 VPN 伺服器上保存解密後的使用者通訊內容。</li>
+          <li>業務請求透過 HTTPS 傳輸，使用系統憑證驗證；用戶端設定另經簽章與完整性驗證。我們不會接受未經驗證的服務端設定。</li>
+          <li>我們不啟用流量鏡像、VPN 存取日誌匯出，亦不透過託管服務商啟用第三方日誌管理服務。</li>
+          <li>日誌中保留 requestId 便於排障，但不列印密碼、權杖、裝置 ID、UUID 或其他憑證。</li>
+        </ul>
+        <p>儘管我們採取上述措施，網際網路傳輸與裝置儲存無法保證絕對安全。請妥善保管您的裝置，避免越獄或被安裝惡意軟體。</p></section>
+
+      <section id="s6" data-i18n="privacyS6"><h2>6. 技術日誌與資料保留</h2>
+        <p>我們盡量減少技術資訊的收集與保留：</p>
+        <ol>
+          <li><strong>技術診斷紀錄</strong>：異常請求與服務錯誤紀錄使用 IP 子網（/24）及請求路徑去重，最多保留 30 天，僅用於故障排查與服務維護。</li>
+          <li><strong>遙測明細</strong>：最多保留 7 天，用於監控服務效能及診斷營運問題。</li>
+          <li><strong>遙測彙總</strong>：最多保留 90 天，用於服務效能分析與基礎設施容量規劃。</li>
+          <li><strong>本機錯誤日誌</strong>：保存於使用者裝置最多 7 天，用於故障排查。</li>
+          <li><strong>待上傳遙測</strong>：成功上傳或收到無效回應後刪除；暫時性失敗會保留以便重試。</li>
+          <li><strong>本機連線與使用紀錄</strong>：保存於本機資料庫，用於使用統計；卸載應用程式時通常隨 App 資料移除，但 Keychain 中的識別碼與憑證可能繼續保留。</li>
+        </ol>
+        <p>我們不會故意保留 VPN 瀏覽活動、造訪的網站地址或使用者通訊內容。</p>
+        <p>技術紀錄會依上述保留期限刪除或到期，但適用法律另有要求者除外。</p></section>
+
+      <section id="s7" data-i18n="privacyS7"><h2>7. 基礎設施與雲端託管</h2>
+        <p>我們的 VPN 服務使用雲端基礎設施來操作控制面服務與 VPN 伺服器節點。</p>
+        <p>控制面：雨云（RainYun，廣州潤雨科技有限公司）KVM 雲端主機，位於美國洛杉磯。</p>
+        <p>VPN 節點：雨云（RainYun，廣州潤雨科技有限公司）KVM 雲端主機，位於日本東京與韓國。</p>
+        <p>RainYun 提供虛擬機器託管與網路連線基礎設施。其不參與我們的 VPN 服務營運、使用者驗證、VPN 商業邏輯，亦不管理使用者帳號與憑證。</p>
+        <p>作為底層基礎設施提供者，RainYun 可能對虛擬機器環境及底層網路具備技術層級的管理能力。在網路基礎設施層級，特定傳輸中繼資料（例如外部連線的來源與目的 IP、連線時間與流量）在技術上可能被觀察到。</p>
+        <p>VPN 隧道在使用者裝置與 VPN 伺服器之間採用加密傳輸。RainYun 作為底層基礎設施提供者，可能具備虛擬機器及底層網路的技術管理能力。我們不授權其檢查、擷取或使用解密後的使用者通訊內容，亦未設定流量鏡像或第三方 VPN 流量日誌匯出。基礎設施提供者在技術上可能接觸的資料範圍，仍受其基礎設施管理能力及實際運作環境限制。</p>
+        <p>託管服務商自身的平台與基礎設施維運日誌，依其服務條款及適用法律管理。</p>
+        <p>我們設定自身系統以最小化資料收集與保留。我們不會故意在 VPN 伺服器上保存使用者的瀏覽活動、造訪的網站地址或通訊內容。</p></section>
+
+      <section id="s8" data-i18n="privacyS8"><h2>8. 第三方資料共享</h2>
+        <p>我們不出售使用者資料，亦不將使用者資料提供給第三方用於獨立廣告、行銷或其他獨立商業目的。雲端服務供應商依基礎設施託管職責處理必要的技術資訊。我們不允許任何第三方將資料用於其自身獨立目的，第三方基礎設施提供者不會因託管關係取得為其自身目的使用使用者資料的授權。</p>
+        <p>雨云（RainYun，廣州潤雨科技有限公司）僅依合約託管安排作為我們的雲端基礎設施提供者，其角色僅限於提供虛擬機器託管與網路連線基礎設施。我們不會向其提供使用者瀏覽歷史、造訪的網站地址、DNS 查詢紀錄、解密後的通訊內容，或可供其獨立使用使用者資料的 VPN 存取日誌。</p>
+        <p>我們體認到，作為底層基礎設施營運者，該服務商可能因基礎設施管理能力及實際運作環境，在技術上接觸有限的網路傳輸中繼資料，如第 7 章所述。此等技術接觸並非我們授權其為任何獨立目的使用或揭露使用者資料。我們不設定或授權流量鏡像、第三方 VPN 流量日誌匯出，亦不授權其將相關資訊用於或揭露於獨立目的。依法必須揭露時，我們僅向有權機關揭露，且揭露範圍以法律要求為限。</p>
+        <p>本版本不包含第三方廣告 SDK，不啟用 IDFA、廣告追蹤或跨應用程式追蹤。我們不會出售您的個人資訊，亦不會將您的資訊提供給第三方用於獨立廣告、行銷或其他獨立商業目的。</p></section>
+
+      <section id="s9" data-i18n="privacyS9"><h2>9. 帳號登入、登出與註銷</h2>
+        <p>本版本提供遊客登入與電子郵件登入。登入請求會攜帶安裝識別碼、平台類型與應用程式版本；電子郵件登入另攜帶您輸入的電子郵件地址與密碼。登入成功後，服務端會回傳存取權杖、刷新權杖、裝置 ID 與使用者 ID。</p>
+        <p>您可以在設定中登出。登出會使目前服務端令牌失效，清除本機電子郵件與密碼，並重新建立遊客登入狀態。登出不等於帳號註銷。</p>
+        <p>您可以依應用程式提供的帳號註銷流程或使用下方聯絡方式提出帳號註銷請求。我們會在驗證身分後刪除或匿名化與帳號相關的個人資料，包括電子郵件地址、登入憑證與帳號關聯紀錄；依法必須保留的紀錄除外。帳號註銷後，該帳號將無法再登入。</p>
+        <p>裝置層級的安裝識別碼可能繼續保留作為匿名裝置識別用途，除非您另行要求刪除。</p></section>
+
+      <section id="s10" data-i18n="privacyS10"><h2>10. 隱私政策彈窗與同意狀態</h2>
+        <p>本版本在首次啟動時顯示隱私政策彈窗，要求您閱讀並選擇同意或不同意。若您不同意，我們不會啟動需要同意的游客登入、版本檢查與遙測上報。</p>
+        <p>在首次建立 VPN 連線前，應用程式會顯示連線隱私告知。若您不同意，我們不會建立 VPN 連線。</p>
+        <p>您的同意狀態僅保存在裝置本機偏好設定，不會上傳至服務端。您可以聯絡我們撤回同意；撤回後，我們會停止依賴該同意的處理活動。</p></section>
+
+      <section id="s11" data-i18n="privacyS11"><h2>11. 裝置列表、意見回饋與版本檢查</h2>
+        <p><strong>裝置列表</strong>：為協助您查看帳號下的裝置，我們會向服務端請求裝置 ID、平台、裝置型號、應用程式版本、狀態、最後上線時間與是否為目前裝置。本版本無刪除單一裝置的功能。</p>
+        <p><strong>意見回饋</strong>：意見回饋頁面的輸入內容僅在本機校驗與顯示，不會自動上傳至服務端。如您希望我們收到回饋，請使用下方聯絡方式。</p>
+        <p><strong>版本檢查</strong>：我們會處理應用程式版本號、建置號與平台類型，以判斷是否需要更新，並可跳轉至 App Store。此過程不收集通訊內容或瀏覽活動。</p>
+        <p><strong>本機日誌</strong>：本機日誌保存在記憶體中，最多保留 3000 條，僅供您在本機查看、複製或清除，不會自動上傳。</p></section>
+
+      <section id="s12" data-i18n="privacyS12"><h2>12. 您的權利</h2>
+        <p>您可以：</p>
+        <ul>
+          <li>登出目前帳號，或依本政策第 9 章提出帳號註銷請求；</li>
+          <li>在系統設定中撤銷通知、本機網路等權限；</li>
+          <li>要求存取、更正或刪除我們持有的與您相關的資訊，或撤回同意；</li>
+          <li>在我們可合理將技術診斷或遙測紀錄與您的裝置或帳號建立關聯時，要求刪除該等紀錄；</li>
+          <li>要求清除儲存在 iOS Keychain 中持續存在的裝置識別碼；</li>
+          <li>透過下方隱私諮詢與聯絡管道提出資料刪除請求或隱私問題。</li>
+        </ul>
+        <p>我們將在驗證您的身分後，於合理期限內處理您的請求。</p></section>
+
+      <section id="s13" data-i18n="privacyS13"><h2>13. 兒童隱私</h2>
+        <p>本應用程式不面向未滿 14 歲的兒童，也不會有意收集兒童的個人資訊。若我們發現誤收集了兒童資訊，會盡快刪除。監護人如發現兒童提供了個人資訊，請透過下方方式聯繫我們。</p></section>
+
+      <section id="s14" data-i18n="privacyS14"><h2>14. 政策更新與聯絡我們</h2>
+        <p>我們可能因功能調整或法律要求更新本政策。更新後的版本會在應用程式內或透過本頁面公布，並標註更新日期。重大變更我們會以適當方式另行提示。</p>
+        <p>如您對本政策有任何疑問、意見、投訴或資料刪除請求，請聯繫：</p>
+        <div class="contact-box">
+          曲率引擎國際有限公司<br>
+          Curvature Engine International Limited<br>
+          郵箱：<a href="mailto:qlyqguoji.service@gmail.com">qlyqguoji.service@gmail.com</a><br>
+          電話：<a href="tel:+85257630643">+852 57630643</a><br>
+          註冊地址：香港
+        </div>
+        <p style="margin-top:10px">我們會在收到郵件後盡快回覆。</p></section>
+    </article>
+  </main>
+
+  <footer class="footer">
+    © 2026 Curvature Engine International Limited. <span data-i18n="footerRights">保留所有權利。</span><br>
+    <a href="terms.html" data-i18n="footerViewTerms">查看用戶協議</a> · <a href="index.html" data-i18n="footerBackOverview">返回概覽</a>
+  </footer>
+  <button class="back-top" id="backTop" aria-label="返回頂部" data-i18n-aria="backTopAria">↑</button>
+  <script src="i18n.js?v=2"></script>
+  <script src="script.js?v=2"></script>
+</body>
+</html>
