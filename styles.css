@@ -1,12 +1,12 @@
 :root {
-  --primary: #2f6bff;
-  --primary-dark: #1d4fd7;
-  --navy: #151a3a;
-  --text: #2b3350;
-  --muted: #6b7794;
-  --line: #e6eaf4;
-  --bg: #f5f7fc;
-  --card: #ffffff;
+  --primary: #A78BFA;
+  --primary-dark: #8B6FE0;
+  --navy: #E8E4F0;
+  --text: #D4CFE4;
+  --muted: #9D8FC0;
+  --line: #2A1F40;
+  --bg: #140F24;
+  --card: #1F1633;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -27,7 +27,7 @@ body {
 }
 
 .site-header {
-  background: linear-gradient(135deg, #1b2547 0%, #151a3a 100%);
+  background: linear-gradient(135deg, #2A1F40 0%, #140F24 100%);
   color: #fff;
   padding: 26px 20px 30px;
   text-align: center;
@@ -36,7 +36,7 @@ body {
 .site-header .brand {
   font-size: 13px;
   letter-spacing: .18em;
-  color: #a9c8ff;
+  color: #C4B5FD;
   margin-bottom: 10px;
 }
 
@@ -196,18 +196,18 @@ body {
 .doc li { margin: 5px 0; }
 
 .doc .note {
-  background: #f0f5ff;
+  background: #2A1F40;
   border-left: 3px solid var(--primary);
   border-radius: 0 8px 8px 0;
   padding: 10px 12px;
   font-size: 14px;
-  color: #42507a;
+  color: #C4B5FD;
   margin: 12px 0;
 }
 
 .doc .contact-box {
-  background: #f7f9ff;
-  border: 1px dashed #c9d8ff;
+  background: #1F1633;
+  border: 1px dashed #3A2A5A;
   border-radius: 10px;
   padding: 12px 14px;
   font-size: 15px;
@@ -218,7 +218,7 @@ body {
 
 .doc table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
 .doc th, .doc td { border: 1px solid var(--line); padding: 9px 10px; text-align: left; vertical-align: top; }
-.doc th { background: #f4f7ff; color: var(--navy); font-weight: 600; font-size: 13px; }
+.doc th { background: #2A1F40; color: var(--navy); font-weight: 600; font-size: 13px; }
 .doc td { font-size: 14px; }
 
 .footer {
@@ -242,7 +242,7 @@ body {
   font-size: 20px;
   line-height: 42px;
   text-align: center;
-  box-shadow: 0 6px 18px rgba(47,107,255,.35);
+  box-shadow: 0 6px 18px rgba(167,139,250,.35);
   opacity: 0;
   pointer-events: none;
   transition: opacity .25s;
@@ -273,7 +273,7 @@ body {
   width: 42px;
   height: 42px;
   border-radius: 12px;
-  background: #eef3ff;
+  background: #2A1F40;
   color: var(--primary);
   display: grid;
   place-items: center;
