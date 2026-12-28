@@ -63,13 +63,11 @@
         <h3>1.2 帳號與登入資訊</h3>
         <p>本版本提供遊客登入與電子郵件註冊登入。您提交的電子郵件地址與密碼會透過加密連線傳輸至我們的主控伺服器，用於身份驗證與帳號管理。伺服器端僅以安全雜湊（hash）形式保存密碼，不以明文保存；經您同意後，您的登入密碼亦可保存於本機 iOS 系統鑰匙圈，以支援重新登入。我們不會出售您的電子郵件地址、密碼或相關帳號資訊，亦不會將其提供給第三方用於獨立商業目的。為提供必要的伺服器託管與技術服務，相關基礎設施服務商可能在其職責範圍內接觸必要的技術資訊，但我們不會授權其將該等資訊用於獨立目的。登入狀態與電子郵件地址另儲存於裝置本機偏好設定，存取權杖、刷新權杖、使用者 ID 與裝置 ID 儲存於 iOS 系統鑰匙圈。我們不會在日誌中列印密碼、權杖或其他憑證。</p>
         <h3>1.3 網路連線、使用統計與遙測</h3>
-        <p>為提供線路選擇、用量統計與服務品質監控，本應用程式會在本機記錄連線時刻、斷開時刻、使用時長、所選伺服器節點、協定類型、連線狀態與流量統計。經您同意後，有限的連線品質統計資料會上傳至我們的伺服器；由於上傳請求使用已驗證的工作階段憑證，這些統計資料可能與您的使用者帳號建立關聯。上傳內容包括統計時間窗口、節點標識、協定、連線成功或失敗、握手延遲、往返延遲、斷線次數、錯誤代碼、上行與下行位元組數。</p>
-        <p>這些技術統計資料僅用於連線效能監控、服務診斷與營運維護。不包含瀏覽歷史、造訪的網站地址、DNS 查詢內容，或解密後的通訊內容。</p>
+        <p>為提供線路選擇、用量統計與服務品質監控，本應用程式會在本機記錄連線時刻、斷開時刻、使用時長、所選伺服器節點、協定類型、連線狀態與流量統計。</p>
         <p><strong>遙測與帳號關聯</strong></p>
-        <p>經您同意後，WhaleSpeed 會定期上傳有限的 VPN 連線事件與連線品質指標至我們的伺服器。</p>
-        <p>遙測內容可能包含連線發起事件、連線與斷線狀態、連線時長、VPN 節點標識、連線延遲、往返延遲、斷線次數、技術錯誤代碼以及彙總流量統計。</p>
-        <p>遙測請求本身不包含使用者 ID、電子郵件地址、裝置 UUID、安裝識別碼或 IP 位址。然而，上傳請求會使用已驗證的工作階段憑證來授權請求，因此在我們的伺服器上，該遙測可能會與相關的使用者帳號產生關聯。</p>
-        <p>我們使用這些資訊進行 VPN 服務營運、連線品質監控、技術排查、服務可靠性維護與基礎設施效能管理，不會用於跨應用程式廣告或追蹤。</p>
+        <p>經您同意後，WhaleSpeed 會定期上傳有限的 VPN 連線事件與連線品質指標至我們的伺服器。遙測內容可能包含連線發起事件、連線與斷線狀態、連線時長、VPN 節點標識、連線延遲、往返延遲、斷線次數、技術錯誤代碼，以及彙總流量統計（上行與下行位元組數）。</p>
+        <p>遙測本體本身不包含使用者 ID、電子郵件地址、裝置 UUID、安裝識別碼或 IP 位址。然而，上傳請求會使用已驗證的工作階段憑證來授權請求，因此在我們的伺服器上，該遙測可能會與相關的使用者帳號產生關聯。</p>
+        <p>我們使用這些資訊進行 VPN 服務營運、連線品質監控、技術排查、服務可靠性維護與基礎設施效能管理。這些資訊不包含瀏覽歷史、造訪的網站地址、DNS 查詢內容或解密後的通訊內容，亦不會用於跨應用程式廣告或追蹤。</p>
         <h3>1.4 服務端下發的設定資訊</h3>
         <p>本應用程式會從服務端取得客戶端設定（包含服務節點位址、連接埠、協定類型等），並在本地驗證簽章與完整性後使用。設定內容不在本頁面公開，也不包含您的個人身分資訊。</p>
         <h3>1.5 同意狀態與本機偏好</h3>
@@ -87,7 +85,7 @@
             <tr><td>連線時間、時長</td><td>本機記錄</td><td>依本政策所述期限</td></tr>
             <tr><td>節點、協定、延遲</td><td>本機記錄，部分遙測經同意後上傳</td><td>依本政策所述期限</td></tr>
             <tr><td>上下行流量統計</td><td>本機記錄，部分統計經同意後上傳</td><td>依本政策所述期限</td></tr>
-            <tr><td>技術診斷資料（IP /24 網段及路徑去重）</td><td>去識別化處理</td><td>最多 30 天</td></tr>
+            <tr><td>技術診斷資料（IP /24 網段及路徑去重）</td><td>經技術去重處理；仍可能與技術請求紀錄建立關聯</td><td>最多 30 天</td></tr>
             <tr><td>遙測明細</td><td>技術運行統計</td><td>最多 7 天</td></tr>
             <tr><td>遙測彙總</td><td>聚合統計</td><td>最多 90 天</td></tr>
             <tr><td>本機執行日誌（記憶體，最多 3,000 條）</td><td>僅存於裝置，不自動上傳</td><td>本次執行期間</td></tr>
@@ -110,7 +108,7 @@
           <li>節點標識、協定、連線結果、握手延遲、往返延遲、斷線次數與錯誤代碼；</li>
           <li>上行與下行位元組數等聚合流量統計。</li>
         </ul>
-        <p>上述第 1.3 節所述的連線品質遙測與伺服器端技術診斷是兩類不同的資料：連線品質遙測經您同意後上傳，其請求本體不包含 IP 位址；除此之外，我們的伺服器可能會處理有限的技術診斷資訊，包含 IP 位址子網（/24）與請求路徑，用於請求去重、安全防護、故障排查與服務維護。這類技術診斷資訊獨立於第 1.3 節的遙測本體，遙測本體本身不含 IP 位址。</p>
+        <p>上述第 1.3 節所述的連線品質遙測與伺服器端技術診斷是兩類不同的資料：連線品質遙測經您同意後上傳，其請求本體不包含 IP 位址；除此之外，我們的控制面伺服器（control-plane servers）可能會處理有限的技術診斷資訊，包含 IP 位址子網（/24）與請求路徑，用於請求去重、安全防護、故障排查與服務維護。這類技術診斷資訊獨立於第 1.3 節的遙測本體，遙測本體本身不含 IP 位址。</p>
         <p>這些技術紀錄不會故意包含使用者的瀏覽歷史、造訪的網站地址或通訊內容。</p>`,
 
       privacyS3: `<h2>3. 我們如何使用資訊</h2>
@@ -196,7 +194,8 @@
           <li>與已註銷帳號相關的帳號資訊與個人資料，將依本政策所述的保留要求進行刪除或處理。</li>
           <li>以同一電子郵件地址重新註冊將建立新的使用者 ID，不會恢復先前已註銷的帳號。</li>
         </ul>
-        <p>保留安裝識別碼並不代表已註銷的使用者 ID 或已註銷帳號被重新啟用。</p>`,
+        <p>保留安裝識別碼並不代表已註銷的使用者 ID 或已註銷帳號被重新啟用。</p>
+        <p>當帳號註銷流程完成後，與已註銷帳號關聯的電子郵件地址將不再與已失效的使用者 ID 建立關聯。</p>`,
 
       privacyS10: `<h2>10. 隱私政策彈窗與同意狀態</h2>
         <p>本版本在首次啟動時顯示隱私政策彈窗，要求您閱讀並選擇同意或不同意。若您不同意，我們不會啟動需要同意的游客登入、版本檢查與遙測上報。</p>
@@ -367,13 +366,11 @@ Curvature Engine International Limited<br>
 <h3>1.2 Account and Sign-In Information</h3>
 <p>This version offers guest sign-in and email registration and sign-in. The email address and password you submit are transmitted over an encrypted connection to our main control server for authentication and account management. The server stores your password only as a secure hash, never in plain text; with your consent, your login password may also be stored in the iOS Keychain on your device to support re-sign-in. We do not sell your email address, password or related account information, nor provide it to third parties for independent commercial purposes. To provide necessary server hosting and technical services, relevant infrastructure providers may access necessary technical information within the scope of their duties, but we do not authorize them to use such information for independent purposes. The sign-in status and email address are also stored in local preferences; the access token, refresh token, user ID and device ID are stored in the iOS Keychain. We never print passwords, tokens or credentials in logs.</p>
 <h3>1.3 Network Connections, Usage Statistics and Telemetry</h3>
-<p>To provide server selection, usage statistics and service-quality monitoring, the App records locally: connection time, disconnection time, usage duration, selected server node, protocol type, connection status and traffic statistics. With your consent, limited connection-quality statistics are uploaded to our servers. These statistics may be associated with your account through the authenticated session used for the upload request. The upload includes the statistics window, node identifier, protocol, connection success or failure, handshake latency, round-trip latency, disconnects, error codes, and bytes uploaded and downloaded.</p>
-<p>These technical statistics are used solely for connection performance monitoring, service diagnostics, and operational maintenance. They do not include browsing history, visited website addresses, DNS query contents, or decrypted communication content.</p>
+<p>To provide server selection, usage statistics and service-quality monitoring, the App records locally: connection time, disconnection time, usage duration, selected server node, protocol type, connection status and traffic statistics.</p>
 <p><strong>Telemetry and Account Association</strong></p>
-<p>With your consent, WhaleSpeed periodically uploads limited VPN connection events and connection-quality metrics to our servers.</p>
-<p>The telemetry may include connection initiation events, connection and disconnection status, connection duration, VPN node identifiers, connection latency, round-trip latency, disconnection counts, technical error codes, and aggregated traffic statistics.</p>
-<p>The telemetry request does not include User IDs, email addresses, Device UUIDs, installation identifiers, or IP addresses in its telemetry payload. However, the upload request uses an authenticated session credential to authorize the request. As a result, the telemetry may be associated with the relevant user account on our servers.</p>
-<p>We use this information for VPN service operation, connection-quality monitoring, technical troubleshooting, service reliability, and infrastructure performance management. We do not use it for cross-app advertising or tracking.</p>
+<p>With your consent, WhaleSpeed periodically uploads limited VPN connection events and connection-quality metrics to our servers. The telemetry may include connection initiation events, connection and disconnection status, connection duration, VPN node identifiers, connection latency, round-trip latency, disconnection counts, technical error codes, and aggregated traffic statistics (bytes uploaded and downloaded).</p>
+<p>The telemetry payload itself does not include User IDs, email addresses, Device UUIDs, installation identifiers, or IP addresses. However, the upload request uses an authenticated session credential to authorize the request, so the telemetry may be associated with the relevant user account on our servers.</p>
+<p>We use this information for VPN service operation, connection-quality monitoring, technical troubleshooting, service reliability, and infrastructure performance management. It does not include browsing history, visited website addresses, DNS query contents, or decrypted communication content, and is not used for cross-app advertising or tracking.</p>
 <h3>1.4 Configuration Information Delivered by the Server</h3>
 <p>The App retrieves client configurations from the server (including server addresses, ports and protocol types) and uses them only after verifying the signature and integrity locally. The configurations are not published on this page and do not contain your personal identification information.</p>
 <h3>1.5 Consent Status and Local Preferences</h3>
@@ -391,7 +388,7 @@ Curvature Engine International Limited<br>
 <tr><td>Connection time and duration</td><td>Recorded locally</td><td>As described in this Policy</td></tr>
 <tr><td>Node, protocol and latency</td><td>Recorded locally; limited telemetry uploaded with consent</td><td>As described in this Policy</td></tr>
 <tr><td>Upload and download traffic</td><td>Recorded locally; limited statistics uploaded with consent</td><td>As described in this Policy</td></tr>
-<tr><td>Technical diagnostic data (IP /24 subnet and path deduplicated)</td><td>De-identified</td><td>Up to 30 days</td></tr>
+<tr><td>Technical diagnostic data (IP /24 subnet and path deduplicated)</td><td>Processed for technical deduplication; may remain linkable to technical request records</td><td>Up to 30 days</td></tr>
 <tr><td>Detailed telemetry</td><td>Technical operational statistics</td><td>Up to 7 days</td></tr>
 <tr><td>Aggregated telemetry</td><td>Aggregated statistics</td><td>Up to 90 days</td></tr>
 <tr><td>Local runtime logs (in memory, up to 3,000 entries)</td><td>Stored only on device, not automatically uploaded</td><td>Current session</td></tr>
@@ -414,7 +411,7 @@ Curvature Engine International Limited<br>
 <li>Node identifier, protocol, connection result, handshake latency, round-trip latency, disconnects and error codes.</li>
 <li>Aggregated traffic statistics such as bytes uploaded and downloaded.</li>
 </ul>
-<p>Separately from the connection-quality telemetry described in Section 1.3, our servers may process limited technical diagnostic information, including IP address subnet information (/24) and request paths, for request deduplication, security, troubleshooting, and service maintenance. This diagnostic information is separate from the telemetry payload described in Section 1.3. The telemetry payload itself does not contain IP addresses.</p>
+<p>Separately from the connection-quality telemetry described in Section 1.3, our control-plane servers may process limited technical diagnostic information, including IP address subnet information (/24) and request paths, for request deduplication, security, troubleshooting, and service maintenance. This diagnostic information is separate from the telemetry payload described in Section 1.3. The telemetry payload itself does not contain IP addresses.</p>
 <p>These technical records do not intentionally contain users' browsing history, visited website addresses, or communication contents.</p>`,
 
       privacyS3: `<h2>3. How We Use Information</h2>
@@ -502,7 +499,8 @@ Curvature Engine International Limited<br>
 <li>Account information and personal data associated with the deleted account are deleted or handled in accordance with the retention requirements described in this Policy.</li>
 <li>Registering again with the same email address creates a new User ID and does not restore the previously deleted account.</li>
 </ul>
-<p>Retaining the installation identifier does not mean that the deleted User ID or the deleted account is reactivated.</p>`,
+<p>Retaining the installation identifier does not mean that the deleted User ID or the deleted account is reactivated.</p>
+<p>The email address associated with the deleted account will no longer be associated with the invalidated User ID after the account deletion process is completed.</p>`,
 
       privacyS10: `<h2>10. Privacy Popups and Consent Status</h2>
 <p>This version displays a Privacy Policy popup on first launch and asks you to read it and choose whether to agree. If you do not agree, we will not start guest sign-in, version checks or telemetry uploads that require consent.</p>
@@ -670,13 +668,11 @@ Registered address: Hong Kong
         <h3>1.2 계정 및 로그인 정보</h3>
         <p>본 버전은 게스트 로그인과 이메일 등록 및 로그인을 제공합니다. 제출하신 이메일 주소와 비밀번호는 암호화된 연결을 통해 주 제어 서버로 전송되어 인증 및 계정 관리에 사용됩니다. 서버에서는 비밀번호를 안전한 해시(hash) 형태로만 저장하며 평문으로 저장하지 않습니다. 귀하의 동의가 있는 경우에만 로그인 비밀번호가 기기의 iOS 시스템 키체인에도 저장되어 재로그인을 지원할 수 있습니다. 당사는 귀하의 이메일 주소, 비밀번호 또는 관련 계정 정보를 판매하지 않으며, 독립적 상업 목적으로 제3자에게 제공하지 않습니다. 필요한 서버 호스팅 및 기술 서비스를 제공하기 위해 관련 인프라 서비스 제공자가 자신의 의무 범위 내에서 필요한 기술 정보에 접근할 수 있으나, 당사는 해당 정보를 독립적 목적으로 사용하도록 권한을 부여하지 않습니다. 로그인 상태와 이메일 주소는 기기 로컬 환경설정에 저장되며, 액세스 토큰, 리프레시 토큰, 사용자 ID 및 기기 ID는 iOS 시스템 키체인에 저장됩니다. 당사는 로그에 비밀번호, 토큰 또는 자격 증명을 출력하지 않습니다.</p>
         <h3>1.3 네트워크 연결, 사용 통계 및 원격 측정</h3>
-        <p>노드 선택, 사용 통계 및 서비스 품질 모니터링을 제공하기 위해 본 애플리케이션은 연결 시각, 연결 해제 시각, 사용 시간, 선택한 서버 노드, 프로토콜 유형, 연결 상태 및 트래픽 통계를 로컬에 기록합니다. 귀하의 동의를 받은 경우 제한적인 연결 품질 통계가 서버로 업로드됩니다. 업로드 요청에 인증된 세션 자격 증명이 사용되므로 이 통계는 귀하의 사용자 계정과 연결될 수 있습니다. 업로드 항목에는 통계 시간 구간, 노드 식별자, 프로토콜, 연결 성공 또는 실패, 핸드셰이크 지연, 왕복 지연, 연결 끊김 횟수, 오류 코드 및 업로드/다운로드 바이트 수가 포함됩니다.</p>
-        <p>이러한 기술 통계는 오직 연결 성능 모니터링, 서비스 진단 및 운영 유지보수에만 사용됩니다. 브라우징 기록, 방문한 웹사이트 주소, DNS 조회 내용 또는 복호화된 통신 내용은 포함되지 않습니다.</p>
+        <p>노드 선택, 사용 통계 및 서비스 품질 모니터링을 제공하기 위해 본 애플리케이션은 연결 시각, 연결 해제 시각, 사용 시간, 선택한 서버 노드, 프로토콜 유형, 연결 상태 및 트래픽 통계를 로컬에 기록합니다.</p>
         <p><strong>원격 측정과 계정 연결</strong></p>
-        <p>동의를 받은 후 WhaleSpeed는 제한적인 VPN 연결 이벤트와 연결 품질 지표를 주기적으로 서버로 업로드합니다.</p>
-        <p>원격 측정에는 연결 시작 이벤트, 연결 및 해제 상태, 연결 지속 시간, VPN 노드 식별자, 연결 지연 시간, 왕복 지연 시간, 연결 끊김 횟수, 기술 오류 코드 및 집계된 트래픽 통계가 포함될 수 있습니다.</p>
-        <p>원격 측정 요청 자체에는 사용자 ID, 이메일 주소, 장치 UUID, 설치 식별자 또는 IP 주소가 포함되지 않습니다. 그러나 업로드 요청은 인증된 세션 자격 증명을 사용하여 요청을 승인하므로, 서버 측에서는 해당 원격 측정이 관련 사용자 계정과 연결될 수 있습니다.</p>
-        <p>당사는 이 정보를 VPN 서비스 운영, 연결 품질 모니터링, 기술 문제 해결, 서비스 신뢰성 및 인프라 성능 관리에만 사용하며, 앱 간 광고나 추적에는 사용하지 않습니다.</p>
+        <p>동의를 받은 후 WhaleSpeed는 제한적인 VPN 연결 이벤트와 연결 품질 지표를 주기적으로 서버로 업로드합니다. 원격 측정에는 연결 시작 이벤트, 연결 및 해제 상태, 연결 지속 시간, VPN 노드 식별자, 연결 지연 시간, 왕복 지연 시간, 연결 끊김 횟수, 기술 오류 코드 및 집계된 트래픽 통계(업로드/다운로드 바이트 수)가 포함될 수 있습니다.</p>
+        <p>원격 측정 페이로드 자체에는 사용자 ID, 이메일 주소, 장치 UUID, 설치 식별자 또는 IP 주소가 포함되지 않습니다. 그러나 업로드 요청은 인증된 세션 자격 증명을 사용하여 요청을 승인하므로, 서버 측에서는 해당 원격 측정이 관련 사용자 계정과 연결될 수 있습니다.</p>
+        <p>당사는 이 정보를 VPN 서비스 운영, 연결 품질 모니터링, 기술 문제 해결, 서비스 신뢰성 및 인프라 성능 관리에만 사용합니다. 브라우징 기록, 방문한 웹사이트 주소, DNS 조회 내용 또는 복호화된 통신 내용은 포함되지 않으며, 앱 간 광고나 추적에는 사용하지 않습니다.</p>
         <h3>1.4 서버에서 전달하는 설정 정보</h3>
         <p>본 애플리케이션은 서버로부터 클라이언트 설정(서버 주소, 포트, 프로토콜 유형 등)을 가져와 로컬에서 서명과 무결성을 검증한 후에만 사용합니다. 설정 내용은 본 페이지에 공개되지 않으며 귀하의 개인 신상 정보를 포함하지 않습니다.</p>
         <h3>1.5 동의 상태 및 로컬 환경설정</h3>
@@ -694,7 +690,7 @@ Registered address: Hong Kong
             <tr><td>연결 시각 및 시간</td><td>로컬 기록</td><td>본 정책에 명시된 기간</td></tr>
             <tr><td>노드, 프로토콜 및 지연</td><td>로컬 기록, 동의 후 제한적 원격 측정 업로드</td><td>본 정책에 명시된 기간</td></tr>
             <tr><td>업로드/다운로드 트래픽</td><td>로컬 기록, 동의 후 제한적 통계 업로드</td><td>본 정책에 명시된 기간</td></tr>
-            <tr><td>기술 진단 데이터(IP /24 서브넷 및 경로 중복 제거)</td><td>비식별화 처리</td><td>최대 30일</td></tr>
+            <tr><td>기술 진단 데이터(IP /24 서브넷 및 경로 중복 제거)</td><td>기술적 중복 제거 처리됨; 기술 요청 기록과 여전히 연결될 수 있음</td><td>최대 30일</td></tr>
             <tr><td>원격 측정 상세</td><td>기술 운영 통계</td><td>최대 7일</td></tr>
             <tr><td>원격 측정 집계</td><td>집계 통계</td><td>최대 90일</td></tr>
             <tr><td>로컬 실행 로그(메모리, 최대 3,000건)</td><td>기기에만 저장, 자동 업로드 안 함</td><td>현재 실행 중</td></tr>
@@ -717,7 +713,7 @@ Registered address: Hong Kong
           <li>노드 식별자, 프로토콜, 연결 결과, 핸드셰이크 지연, 왕복 지연, 연결 끊김 횟수 및 오류 코드;</li>
           <li>업로드 및 다운로드 바이트 수 등의 집계 트래픽 통계.</li>
         </ul>
-        <p>제1.3절의 연결 품질 원격 측정과는 별개로, 당사 서버는 요청 중복 제거, 보안, 문제 해결 및 서비스 유지보수를 위해 IP 주소 서브넷(/24) 및 요청 경로를 포함한 제한적인 기술 진단 정보를 처리할 수 있습니다. 이 진단 정보는 제1.3절에 설명된 원격 측정 페이로드와 별개이며, 원격 측정 페이로드 자체에는 IP 주소가 포함되지 않습니다.</p>
+        <p>제1.3절의 연결 품질 원격 측정과는 별개로, 당사의 제어 평면 서버(control-plane servers)는 요청 중복 제거, 보안, 문제 해결 및 서비스 유지보수를 위해 IP 주소 서브넷(/24) 및 요청 경로를 포함한 제한적인 기술 진단 정보를 처리할 수 있습니다. 이 진단 정보는 제1.3절에 설명된 원격 측정 페이로드와 별개이며, 원격 측정 페이로드 자체에는 IP 주소가 포함되지 않습니다.</p>
         <p>이러한 기술 기록에는 사용자의 브라우징 기록, 방문한 웹사이트 주소 또는 통신 내용이 고의로 포함되지 않습니다.</p>`,
 
       privacyS3: `<h2>3. 정보 이용 방법</h2>
@@ -805,7 +801,8 @@ Registered address: Hong Kong
           <li>삭제된 계정과 관련된 계정 정보 및 개인 데이터는 본 정책에 명시된 보관 요구사항에 따라 삭제되거나 처리됩니다.</li>
           <li>동일한 이메일 주소로 다시 가입하시면 새로운 사용자 ID가 생성되며 이전에 삭제된 계정을 복원하지 않습니다.</li>
         </ul>
-        <p>설치 식별자를 보존한다고 해서 삭제된 사용자 ID 또는 삭제된 계정이 재활성화되는 것은 아닙니다.</p>`,
+        <p>설치 식별자를 보존한다고 해서 삭제된 사용자 ID 또는 삭제된 계정이 재활성화되는 것은 아닙니다.</p>
+        <p>계정 삭제 절차가 완료된 후에는 삭제된 계정과 연결된 이메일 주소가 무효화된 사용자 ID와 더 이상 연결되지 않습니다.</p>`,
 
       privacyS10: `<h2>10. 개인정보 팝업 및 동의 상태</h2>
         <p>본 버전은 최초 실행 시 개인정보 처리방침 팝업을 표시하여 읽고 동의 여부를 선택하도록 합니다. 동의하지 않으시면 동의가 필요한 게스트 로그인, 버전 확인 및 원격 측정 업로드를 시작하지 않습니다.</p>
@@ -973,13 +970,11 @@ Curvature Engine International Limited<br>
         <h3>1.2 Данные аккаунта и входа</h3>
         <p>Данная версия предлагает гостевой вход, а также регистрацию и вход по электронной почте. Указанные вами адрес электронной почты и пароль передаются по зашифрованному соединению на наш главный сервер управления для аутентификации и управления аккаунтом. Сервер хранит пароль только в виде безопасного хэша, а не в открытом виде; с вашего согласия пароль также может сохраняться в системном Keychain iOS на вашем устройстве для повторного входа. Мы не продаём ваш адрес электронной почты, пароль или связанные данные аккаунта и не передаём их третьим лицам для независимых коммерческих целей. Для предоставления необходимого хостинга серверов и технических услуг соответствующие провайдеры инфраструктуры могут получать доступ к необходимой технической информации в рамках своих обязанностей, однако мы не уполномочиваем их использовать такую информацию в независимых целях. Статус входа и адрес электронной почты хранятся в локальных настройках устройства, а токен доступа, токен обновления, пользовательский ID и ID устройства — в системном Keychain iOS. Мы никогда не выводим пароли, токены или учётные данные в журналы.</p>
         <h3>1.3 Сетевые подключения, статистика использования и телеметрия</h3>
-        <p>Для выбора узлов, статистики использования и мониторинга качества сервиса Приложение локально записывает время подключения, время отключения, длительность использования, выбранный узел, тип протокола, статус подключения и статистику трафика. С вашего согласия ограниченная статистика качества подключения загружается на наши серверы. Поскольку запрос на загрузку использует аутентифицированные учётные данные сессии, эта статистика может быть связана с вашим пользовательским аккаунтом. В загрузку входят временной интервал, идентификатор узла, протокол, успешность подключения, задержка handshake, задержка кругового пути, количество разрывов, коды ошибок и объём переданных и полученных байтов.</p>
-        <p>Эта техническая статистика используется исключительно для мониторинга производительности соединения, диагностики сервиса и операционного обслуживания. Она не включает историю просмотров, адреса посещаемых веб-сайтов, содержимое DNS-запросов или расшифрованное содержимое коммуникаций.</p>
+        <p>Для выбора узлов, статистики использования и мониторинга качества сервиса Приложение локально записывает время подключения, время отключения, длительность использования, выбранный узел, тип протокола, статус подключения и статистику трафика.</p>
         <p><strong>Телеметрия и связь с аккаунтом</strong></p>
-        <p>С вашего согласия WhaleSpeed периодически загружает на наши серверы ограниченные события VPN-подключений и показатели качества соединения.</p>
-        <p>Телеметрия может включать события инициации подключения, статусы подключения и отключения, длительность соединения, идентификаторы VPN-узлов, задержку соединения, задержку кругового пути, количество отключений, технические коды ошибок и агрегированную статистику трафика.</p>
-        <p>Телеметрический запрос не содержит в полезной нагрузке идентификаторов пользователей, адресов электронной почты, UUID устройств, идентификаторов установки или IP-адресов. Однако запрос на загрузку использует аутентифицированные учётные данные сессии для авторизации. В результате телеметрия может быть связана с соответствующим пользовательским аккаунтом на наших серверах.</p>
-        <p>Мы используем эту информацию для эксплуатации VPN-сервиса, мониторинга качества соединения, технической диагностики, надёжности сервиса и управления производительностью инфраструктуры. Мы не используем её для межприложеческой рекламы или отслеживания.</p>
+        <p>С вашего согласия WhaleSpeed периодически загружает на наши серверы ограниченные события VPN-подключений и показатели качества соединения. Телеметрия может включать события инициации подключения, статусы подключения и отключения, длительность соединения, идентификаторы VPN-узлов, задержку соединения, задержку кругового пути, количество отключений, технические коды ошибок и агрегированную статистику трафика (объём переданных и полученных байтов).</p>
+        <p>Сама полезная нагрузка телеметрии не содержит идентификаторов пользователей, адресов электронной почты, UUID устройств, идентификаторов установки или IP-адресов. Однако запрос на загрузку использует аутентифицированные учётные данные сессии для авторизации, поэтому телеметрия может быть связана с соответствующим пользовательским аккаунтом на наших серверах.</p>
+        <p>Мы используем эту информацию для эксплуатации VPN-сервиса, мониторинга качества соединения, технической диагностики, надёжности сервиса и управления производительностью инфраструктуры. Она не включает историю просмотров, адреса посещаемых веб-сайтов, содержимое DNS-запросов или расшифрованное содержимое коммуникаций и не используется для межприложеческой рекламы или отслеживания.</p>
         <h3>1.4 Конфигурационная информация от сервера</h3>
         <p>Приложение получает клиентские конфигурации с сервера (адреса узлов, порты, типы протоколов) и использует их только после локальной проверки подписи и целостности. Содержимое конфигураций не публикуется на этой странице и не содержит вашей личной информации.</p>
         <h3>1.5 Статус согласия и локальные настройки</h3>
@@ -997,7 +992,7 @@ Curvature Engine International Limited<br>
             <tr><td>Время и продолжительность подключения</td><td>Записывается локально</td><td>Как указано в настоящей политике</td></tr>
             <tr><td>Узел, протокол и задержка</td><td>Записывается локально; ограниченная телеметрия загружается с согласия</td><td>Как указано в настоящей политике</td></tr>
             <tr><td>Статистика входящего/исходящего трафика</td><td>Записывается локально; ограниченная статистика загружается с согласия</td><td>Как указано в настоящей политике</td></tr>
-            <tr><td>Технические диагностические данные (дедупликация по подсети /24 и пути)</td><td>Обезличиваются</td><td>До 30 дней</td></tr>
+            <tr><td>Технические диагностические данные (дедупликация по подсети /24 и пути)</td><td>Обрабатываются для технической дедупликации; могут оставаться связанными с техническими записями запросов</td><td>До 30 дней</td></tr>
             <tr><td>Подробная телеметрия</td><td>Техническая статистика работы</td><td>До 7 дней</td></tr>
             <tr><td>Агрегированная телеметрия</td><td>Агрегированная статистика</td><td>До 90 дней</td></tr>
             <tr><td>Локальные журналы выполнения (в памяти, до 3 000 записей)</td><td>Хранятся только на устройстве, автоматически не загружаются</td><td>Текущая сессия</td></tr>
@@ -1020,7 +1015,7 @@ Curvature Engine International Limited<br>
           <li>Идентификатор узла, протокол, результат подключения, задержка handshake, задержка кругового пути, разрывы и коды ошибок;</li>
           <li>Агрегированная статистика трафика, такая как объём переданных и полученных байтов.</li>
         </ul>
-        <p>Отдельно от телеметрии качества соединения, описанной в разделе 1.3, наши серверы могут обрабатывать ограниченную техническую диагностическую информацию, включая сведения о подсети IP-адреса (/24) и пути запроса, для дедупликации запросов, безопасности, устранения неполадок и обслуживания сервиса. Эти диагностические данные отделены от полезной нагрузки телеметрии, описанной в разделе 1.3. Сама полезная нагрузка телеметрии не содержит IP-адресов.</p>
+        <p>Отдельно от телеметрии качества соединения, описанной в разделе 1.3, наши серверы управляющего контура (control-plane servers) могут обрабатывать ограниченную техническую диагностическую информацию, включая сведения о подсети IP-адреса (/24) и пути запроса, для дедупликации запросов, безопасности, устранения неполадок и обслуживания сервиса. Эти диагностические данные отделены от полезной нагрузки телеметрии, описанной в разделе 1.3. Сама полезная нагрузка телеметрии не содержит IP-адресов.</p>
         <p>Эти технические записи не содержат умышленно историю просмотров, адреса посещаемых сайтов или содержимое сетевого трафика пользователей.</p>`,
 
       privacyS3: `<h2>3. Как мы используем данные</h2>
@@ -1108,7 +1103,8 @@ Curvature Engine International Limited<br>
           <li>Информация об аккаунте и персональные данные, связанные с удалённым аккаунтом, удаляются или обрабатываются в соответствии с требованиями к хранению, описанными в настоящей Политике.</li>
           <li>Повторная регистрация с тем же адресом электронной почты создаёт новый User ID и не восстанавливает ранее удалённый аккаунт.</li>
         </ul>
-        <p>Сохранение идентификатора установки не означает, что удалённый User ID или удалённый аккаунт повторно активированы.</p>`,
+        <p>Сохранение идентификатора установки не означает, что удалённый User ID или удалённый аккаунт повторно активированы.</p>
+        <p>После завершения процедуры удаления аккаунта адрес электронной почты, связанный с удалённым аккаунтом, больше не будет связан с недействительным User ID.</p>`,
 
       privacyS10: `<h2>10. Уведомления о конфиденциальности и статус согласия</h2>
         <p>Данная версия при первом запуске показывает всплывающее окно Политики конфиденциальности и просит вас прочитать его и выбрать, согласны ли вы. Если вы не согласны, мы не запускаем гостевой вход, проверку версий и загрузку телеметрии, требующие согласия.</p>
