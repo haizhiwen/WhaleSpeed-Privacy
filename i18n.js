@@ -35,7 +35,7 @@
       entryPrivacyDesc: `我們如何收集、使用、儲存和保護您的資訊`,
       entryTermsTitle: `用戶協議`,
       entryTermsDesc: `使用本服務前請閱讀並同意的條款與條件`,
-      privacyNote: `本政策說明 WhaleSpeed（以下簡稱「本應用程式」）如何處理您的資訊。本應用程式提供帳號登入、帳號註銷、VPN 網路連接、節點選擇、裝置列表、使用統計、意見回饋與版本檢查等功能。我們不記錄使用者的瀏覽活動或通訊內容，但會在您同意後處理有限的連線品質遙測與去識別化技術診斷資料。本版本不提供會員頁、訂閱或 App 內購買功能。`,
+      privacyNote: `本政策說明 WhaleSpeed（以下簡稱「本應用程式」）如何處理您的資訊。本應用程式提供帳號登入、帳號註銷、VPN 網路連接、節點選擇、裝置列表、使用統計、意見回饋與版本檢查等功能。我們不記錄使用者的瀏覽活動或通訊內容，但會在您同意後處理有限的連線品質遙測——由於上傳請求使用已驗證的工作階段，這些遙測可能與您的帳號產生關聯；另會分開處理可能包含 IP 子網級（/24）資訊的技術診斷紀錄。本版本不提供會員頁、訂閱或 App 內購買功能。`,
       termsNote: `歡迎使用 WhaleSpeed。請在使用前仔細閱讀並理解本協議。下載、安裝或使用本應用程式，即表示您已閱讀並同意遵守本協議及《隱私政策》。如不同意，請停止使用。`,
 
       privacyTocList: `<li><a href="#s1">我們收集的資訊</a></li>
@@ -55,11 +55,11 @@
 
       privacyS1: `<h2>1. 我們收集的資訊</h2>
         <h3>1.1 裝置識別碼</h3>
-        <p>首次啟動時，本應用程式會產生一個隨機安裝識別碼（installId / 裝置 ID）並儲存在系統鑰匙圈中，用於識別裝置、註冊訪客帳號、維持一致的登入體驗以及服務端設定驗證。該識別碼不關聯任何真實使用者身分；在應用程式卸載重裝後仍可能保持不變，除非您要求我們刪除。</p>
+        <p>首次啟動時，本應用程式會產生一個隨機安裝識別碼（installId / 裝置 ID）並儲存在系統鑰匙圈中，用於識別裝置、註冊訪客帳號、維持一致的登入體驗以及服務端設定驗證。此安裝識別碼本身不會直接揭示您的真實身份，但會用於識別裝置、註冊或恢復訪客帳號，因此可能與您的訪客帳號及相關服務紀錄建立關聯；在應用程式卸載重裝後仍可能保持不變，除非您要求我們刪除。</p>
         <h3>1.2 帳號與登入資訊</h3>
         <p>本版本提供遊客登入與電子郵件註冊登入。您提交的電子郵件地址與密碼會透過加密連線傳輸至我們的主控伺服器，用於身份驗證與帳號管理。伺服器端僅以安全雜湊（hash）形式保存密碼，不以明文保存；經您同意後，您的登入密碼亦可保存於本機 iOS 系統鑰匙圈，以支援重新登入。我們不會出售您的電子郵件地址、密碼或相關帳號資訊，亦不會將其提供給第三方用於獨立商業目的。為提供必要的伺服器託管與技術服務，相關基礎設施服務商可能在其職責範圍內接觸必要的技術資訊，但我們不會授權其將該等資訊用於獨立目的。登入狀態與電子郵件地址另儲存於裝置本機偏好設定，存取權杖、刷新權杖、使用者 ID 與裝置 ID 儲存於 iOS 系統鑰匙圈。我們不會在日誌中列印密碼、權杖或其他憑證。</p>
         <h3>1.3 網路連線、使用統計與遙測</h3>
-        <p>為提供線路選擇、用量統計與服務品質監控，本應用程式會在本機記錄連線時刻、斷開時刻、使用時長、所選伺服器節點、協定類型、連線狀態與流量統計。部分去識別化的連線品質統計會在您同意後上傳至我們的服務端，包括統計時間窗口、節點標識、協定、連線成功或失敗、握手延遲、往返延遲、斷線次數、錯誤代碼、上行與下行位元組數。</p>
+        <p>為提供線路選擇、用量統計與服務品質監控，本應用程式會在本機記錄連線時刻、斷開時刻、使用時長、所選伺服器節點、協定類型、連線狀態與流量統計。經您同意後，有限的連線品質統計資料會上傳至我們的伺服器；由於上傳請求使用已驗證的工作階段憑證，這些統計資料可能與您的使用者帳號建立關聯。上傳內容包括統計時間窗口、節點標識、協定、連線成功或失敗、握手延遲、往返延遲、斷線次數、錯誤代碼、上行與下行位元組數。</p>
         <p>這些技術統計資料僅用於連線效能監控、服務診斷與營運維護。不包含瀏覽歷史、造訪的網站地址、DNS 查詢內容，或解密後的通訊內容。</p>
         <p><strong>遙測與帳號關聯</strong></p>
         <p>經您同意後，WhaleSpeed 會定期上傳有限的 VPN 連線事件與連線品質指標至我們的伺服器。</p>
@@ -86,7 +86,8 @@
             <tr><td>技術診斷資料（IP /24 網段及路徑去重）</td><td>去識別化處理</td><td>最多 30 天</td></tr>
             <tr><td>遙測明細</td><td>技術運行統計</td><td>最多 7 天</td></tr>
             <tr><td>遙測彙總</td><td>聚合統計</td><td>最多 90 天</td></tr>
-            <tr><td>本機錯誤日誌</td><td>僅存於裝置</td><td>最多 7 天</td></tr>
+            <tr><td>本機執行日誌（記憶體，最多 3,000 條）</td><td>僅存於裝置，不自動上傳</td><td>本次執行期間</td></tr>
+            <tr><td>本機錯誤日誌檔（除錯模式）</td><td>僅存於裝置，不自動上傳</td><td>最多 7 天</td></tr>
             <tr><td>雲端服務商基礎設施維運日誌</td><td>由服務商依其條款及適用法律管理</td><td>依服務商政策</td></tr>
           </tbody>
         </table>
@@ -103,9 +104,9 @@
           <li>與後端通訊所需的技術請求資訊；</li>
           <li>用於故障排查的錯誤與異常請求資訊；</li>
           <li>節點標識、協定、連線結果、握手延遲、往返延遲、斷線次數與錯誤代碼；</li>
-          <li>上行與下行位元組數等聚合流量統計；</li>
-          <li>用於技術診斷紀錄去重的 IP 位址子網（/24）資訊。</li>
+          <li>上行與下行位元組數等聚合流量統計。</li>
         </ul>
+        <p>上述第 1.3 節所述的連線品質遙測與伺服器端技術診斷是兩類不同的資料：連線品質遙測經您同意後上傳，其請求本體不包含 IP 位址；除此之外，我們的伺服器可能會處理有限的技術診斷資訊，包含 IP 位址子網（/24）與請求路徑，用於請求去重、安全防護、故障排查與服務維護。這類技術診斷資訊獨立於第 1.3 節的遙測本體，遙測本體本身不含 IP 位址。</p>
         <p>這些技術紀錄不會故意包含使用者的瀏覽歷史、造訪的網站地址或通訊內容。</p>`,
 
       privacyS3: `<h2>3. 我們如何使用資訊</h2>
@@ -150,8 +151,9 @@
           <li><strong>技術診斷紀錄</strong>：異常請求與服務錯誤紀錄使用 IP 子網（/24）及請求路徑去重，最多保留 30 天，僅用於故障排查與服務維護。</li>
           <li><strong>遙測明細</strong>：最多保留 7 天，用於監控服務效能及診斷營運問題。</li>
           <li><strong>遙測彙總</strong>：最多保留 90 天，用於服務效能分析與基礎設施容量規劃。</li>
-          <li><strong>本機錯誤日誌</strong>：保存於使用者裝置最多 7 天，用於故障排查。</li>
-          <li><strong>待上傳遙測</strong>：成功上傳或收到無效回應後刪除；暫時性失敗會保留以便重試。</li>
+          <li><strong>本機執行日誌</strong>：保存於裝置記憶體中，最多 3,000 條，僅供您在本機查看、複製或清除，不會自動上傳。</li>
+          <li><strong>本機錯誤日誌檔</strong>：若除錯模式下暫時寫入本機檔案，用於故障排查，最久保留 7 天後清除；一般使用模式下並不會長期持久化。</li>
+          <li><strong>待上傳遙測</strong>：成功上傳或收到無效回應（例如參數錯誤或未授權）後刪除；暫時性網路或伺服器失敗會保留於本機資料庫以便於下次可用網路環境下重試。</li>
           <li><strong>本機連線與使用紀錄</strong>：保存於本機資料庫，用於使用統計；卸載應用程式時通常隨 App 資料移除，但 Keychain 中的識別碼與憑證可能繼續保留。</li>
         </ol>
         <p>我們不會故意保留 VPN 瀏覽活動、造訪的網站地址或使用者通訊內容。</p>
@@ -169,9 +171,9 @@
         <p>我們設定自身系統以最小化資料收集與保留。我們不會故意在 VPN 伺服器上保存使用者的瀏覽歷史、造訪的網站地址、DNS 查詢歷史或通訊內容。</p>`,
 
       privacyS8: `<h2>8. 第三方資料共享</h2>
-        <p>我們不出售使用者資料，亦不將使用者資料提供給第三方用於獨立廣告、行銷或其他獨立商業目的。雲端服務供應商依基礎設施託管職責處理必要的技術資訊。我們不允許任何第三方將資料用於其自身獨立目的，第三方基礎設施提供者不會因託管關係取得為其自身目的使用使用者資料的授權。</p>
+        <p>我們不出售使用者資料，亦不將使用者資料提供給第三方用於獨立廣告、行銷、使用者輪廓分析或其他獨立商業目的。雲端服務供應商依基礎設施託管職責處理必要的技術資訊。我們不授權基礎設施提供者將使用者資料用於其自身獨立的廣告、行銷、輪廓分析或無關商業目的。</p>
         <p>雨云（RainYun，廣州潤雨科技有限公司）是我們的雲端基礎設施提供者，同時負責託管於美國洛杉磯的控制面服務與託管於德國的 VPN 伺服器節點。</p>
-        <p>RainYun 僅提供虛擬機器託管與網路連線基礎設施。我們不授權其將使用者資料用於其自身獨立的廣告、行銷或商業目的。</p>
+        <p>作為託管與網路連線服務的必要運作，RainYun 可能依其自身服務條款及適用法律，獨立處理有限的基礎設施與維運中繼資料，以運作、保護與維護其託管及網路服務。</p>
         <p>由於其底層基礎設施管理能力，RainYun 在正常基礎設施運作期間，技術上可能觀察到有限的網路傳輸中繼資料，包括來源與目的 IP 位址、連線時間戳記與流量。</p>
         <p>我們不會向 RainYun 提供使用者的瀏覽歷史、造訪的網站地址、DNS 查詢歷史、解密後的通訊內容或 VPN 活動日誌，供其獨立使用。</p>
         <p>我們不設定流量鏡像，亦不授權第三方匯出 VPN 流量日誌。託管服務商自行維護的任何基礎設施維運日誌，依其服務條款及適用法律管理。</p>
@@ -181,15 +183,15 @@
         <p>本版本提供遊客登入與電子郵件登入。登入請求會攜帶安裝識別碼、平台類型與應用程式版本；電子郵件登入另攜帶您輸入的電子郵件地址與密碼。登入成功後，服務端會回傳存取權杖、刷新權杖、裝置 ID 與使用者 ID。</p>
         <p>您可以在設定中登出。登出會使目前服務端令牌失效，清除本機電子郵件與密碼，並重新建立遊客登入狀態。登出不等於帳號註銷。</p>
         <p>您可以依應用程式提供的帳號註銷流程或使用下方聯絡方式提出帳號註銷請求。我們會在驗證身分後刪除或匿名化與帳號相關的個人資料，包括電子郵件地址、登入憑證與帳號關聯紀錄；依法必須保留的紀錄除外。帳號註銷後，該帳號將無法再登入。</p>
-        <p>裝置層級的安裝識別碼可能繼續保留作為匿名裝置識別用途，除非您另行要求刪除。</p>`,
+        <p>帳號註銷後，iOS 鑰匙圈中的安裝識別碼可能仍會基於裝置層級延續而保留；它將不再用於恢復已註銷的帳號，並與已註銷帳號的紀錄分開處理。您可以另行要求刪除該安裝識別碼。</p>`,
 
       privacyS10: `<h2>10. 隱私政策彈窗與同意狀態</h2>
         <p>本版本在首次啟動時顯示隱私政策彈窗，要求您閱讀並選擇同意或不同意。若您不同意，我們不會啟動需要同意的游客登入、版本檢查與遙測上報。</p>
         <p>在首次建立 VPN 連線前，應用程式會顯示連線隱私告知。若您不同意，我們不會建立 VPN 連線。</p>
-        <p>您的同意狀態僅保存在裝置本機偏好設定，不會上傳至服務端。您可以聯絡我們撤回同意；撤回後，我們會停止依賴該同意的處理活動。</p>`,
+        <p>您的同意狀態僅保存在裝置本機偏好設定，不會上傳至服務端。您可以透過下方聯絡郵箱隨時撤回對選擇性遙測上傳的同意；撤回後，應用程式會停止收集與上傳依賴您同意的遙測。先前已上傳的紀錄，將依本政策所述的保留期限與刪除流程處理；撤回前已於本機排隊、但尚未成功上傳的遙測，將不會再發送。</p>`,
 
       privacyS11: `<h2>11. 裝置列表、意見回饋與版本檢查</h2>
-        <p><strong>裝置列表</strong>：為協助您查看帳號下的裝置，我們會向服務端請求裝置 ID、平台、裝置型號、應用程式版本、狀態、最後上線時間與是否為目前裝置。本版本無刪除單一裝置的功能。</p>
+        <p><strong>裝置列表</strong>：為協助您查看帳號下的裝置，我們會向服務端請求裝置 ID、平台、裝置型號、應用程式版本、狀態、最後上線時間與是否為目前裝置。這些裝置紀錄與您的帳號關聯，用於顯示與管理連結到您帳號的裝置，不會用於廣告或跨應用程式追蹤。本版本無刪除單一裝置的功能。</p>
         <p><strong>意見回饋</strong>：意見回饋頁面的輸入內容僅在本機校驗與顯示，不會自動上傳至服務端。如您希望我們收到回饋，請使用下方聯絡方式。</p>
         <p><strong>版本檢查</strong>：我們會處理應用程式版本號、建置號與平台類型，以判斷是否需要更新，並可跳轉至 App Store。此過程不收集通訊內容或瀏覽活動。</p>
         <p><strong>本機日誌</strong>：本機日誌保存在記憶體中，最多保留 3000 條，僅供您在本機查看、複製或清除，不會自動上傳。</p>`,
@@ -232,13 +234,13 @@
 <li><a href="#s9">聯絡我們</a></li>`,
 
       termsS1: `<h2>1. 服務說明</h2>
-<p>1.1 WhaleSpeed（以下簡稱「本服務」）是由曲率引擎國際有限公司提供的網路連接最佳化工具，透過加密隧道技術改善使用者連線網路的品質與穩定性。</p>
+<p>1.1 WhaleSpeed（以下簡稱「本服務」）是由曲率引擎國際有限公司提供的 VPN 網路連接最佳化工具，透過系統提供的 VPN 加密隧道技術建立安全通道，改善使用者連線網路的品質與穩定性。</p>
 <p>1.2 本服務僅提供網路通道與連線管理功能。我們不對您透過該通道存取的第三方內容負責，也不因提供本服務而成為任何第三方內容的服務提供者或發布者。</p>
 <p>1.3 本服務可能因網路環境、裝置狀態、節點可用性，或適用法律法規、監管要求或服務政策限制而出現連線失敗、速度波動或中斷。我們不承諾不間斷、零延遲或完全適用於所有網路環境。</p>`,
 
       termsS2: `<h2>2. 帳號與登入</h2>
 <p>2.1 本版本提供遊客登入與電子郵件註冊登入。您使用電子郵件註冊或登入時提交的電子郵件地址與密碼，會透過加密連線傳輸至我們的主控伺服器，用於身份驗證與帳號管理。伺服器端僅以安全雜湊（hash）形式保存密碼，不以明文保存；經您同意後，您的登入密碼亦可保存於本機 iOS 系統鑰匙圈，以支援重新登入。我們不會出售您的電子郵件地址、密碼或相關帳號資訊，亦不會將其提供給第三方用於獨立商業目的。為提供必要的伺服器託管與技術服務，相關基礎設施服務商可能在其職責範圍內接觸必要的技術資訊，但我們不會授權其將該等資訊用於獨立目的。</p>
-<p>2.2 應用程式啟動時，如未選擇電子郵件登入，會自動以裝置安裝識別碼向服務端註冊或恢復訪客帳號，並簽發存取權杖；存取權杖、裝置 ID 與使用者 ID 儲存在裝置鑰匙圈中，用於識別該裝置與維持服務。卸載應用程式不會刪除鑰匙圈中的裝置識別碼，重裝後仍會識別為同一訪客帳號。</p>
+<p>2.2 應用程式啟動時，如未選擇電子郵件登入，會自動以裝置安裝識別碼（installId）向服務端註冊或恢復訪客帳號，並簽發存取權杖；存取權杖、裝置 ID 與使用者 ID 儲存在裝置鑰匙圈中，用於識別該裝置與維持服務。該安裝識別碼本身不會直接揭示您的真實身份，但會與訪客帳號及相關服務紀錄產生關聯。卸載應用程式不會刪除鑰匙圈中的安裝識別碼，重裝後仍會識別為同一訪客帳號。</p>
 <p>2.3 您可以在設定中登出；登出後應用程式會重新使用訪客帳號。您可以透過應用程式內提供的帳號註銷功能，或透過下方聯絡方式提出帳號註銷請求。帳號註銷與登出不同，註銷後該帳號將無法繼續使用。</p>
 <p>2.4 您應妥善保管裝置。因裝置遺失、越獄、被植入惡意軟體或主動洩漏憑證導致的損失，由您自行承擔。</p>
 <p>2.5 您確認：使用本服務所使用的裝置與網路環境，均為您合法持有並有權使用的。若您代表組織使用本服務，您確認已取得該組織的授權。</p>`,
@@ -273,7 +275,7 @@
 
       termsS7: `<h2>7. 服務變更與終止</h2>
 <p>7.1 我們可能因營運、技術或法律原因調整、暫停或停止本服務的全部或部分功能，並會透過應用程式內提示或本頁面公告。</p>
-<p>7.2 您可隨時停止使用本服務、中斷連線或在設定中登出。卸載應用程式不會自動刪除鑰匙圈中的裝置識別碼，重裝後仍可能識別為同一訪客帳號。如需徹底清除裝置識別碼，請透過下方聯絡方式聯繫我們。</p>
+<p>7.2 您可隨時停止使用本服務、中斷連線或在設定中登出；亦可透過應用程式內的帳號註銷流程提出註銷，或透過下方聯絡方式提出帳號註銷與安裝識別碼刪除請求。卸載應用程式不會自動刪除鑰匙圈中的安裝識別碼，重裝後仍可能識別為同一訪客帳號。如需徹底清除鑰匙圈中的安裝識別碼，請透過下方聯絡方式聯繫我們。</p>
 <p>7.3 服務終止後，第 5 條（智慧財產權）、第 6 條（免責聲明）、第 8 條（爭議解決）以及依其性質應繼續有效的條款繼續有效。</p>`,
 
       termsS8: `<h2>8. 爭議解決與其他</h2>
@@ -324,7 +326,7 @@ Curvature Engine International Limited<br>
       entryPrivacyDesc: `How we collect, use, store and protect your information`,
       entryTermsTitle: `Terms of Service`,
       entryTermsDesc: `Terms and conditions to read and agree before using this service`,
-      privacyNote: `This policy explains how WhaleSpeed (the "App") handles your information. This version includes account sign-in, account deletion, VPN connectivity, node selection, device list, usage statistics, feedback and version checks. We do not record users' browsing activities or communication contents, but with your consent we process limited connection-quality telemetry and de-identified technical diagnostic data. This version does not include a membership page, subscriptions, or in-app purchases.`,
+      privacyNote: `This policy explains how WhaleSpeed (the "App") handles your information. This version includes account sign-in, account deletion, VPN connectivity, node selection, device list, usage statistics, feedback and version checks. We do not record users' browsing activities or communication contents, but with your consent we process limited connection-quality telemetry, which may be associated with your account through the authenticated session used for upload requests, and separate technical diagnostic records that may include IP-subnet-level (/24) information. This version does not include a membership page, subscriptions, or in-app purchases.`,
       termsNote: `Welcome to WhaleSpeed. Please read and understand this Agreement before using the App. By downloading, installing or using the App, you confirm that you have read and agree to comply with this Agreement and the Privacy Policy. If you do not agree, please stop using the App.`,
 
       privacyTocList: `<li><a href="#s1">Information We Collect</a></li>
@@ -344,11 +346,11 @@ Curvature Engine International Limited<br>
 
       privacyS1: `<h2>1. Information We Collect</h2>
 <h3>1.1 Device Identifier</h3>
-<p>On first launch, the App generates a random installation identifier (installId / device ID) and stores it in the system Keychain. It is used to identify your device, register a guest account, maintain a consistent sign-in experience and validate server configurations. The identifier is not linked to any real-world user identity and may remain after the App is uninstalled and reinstalled unless you ask us to delete it.</p>
+<p>On first launch, the App generates a random installation identifier (installId / device ID) and stores it in the system Keychain. It is used to identify your device, register a guest account, maintain a consistent sign-in experience and validate server configurations. The installation identifier does not directly reveal your real-world identity. However, it is used to identify your device and register or restore a guest account, and may therefore be associated with your guest account and related service records. It may remain after the App is uninstalled and reinstalled unless you ask us to delete it.</p>
 <h3>1.2 Account and Sign-In Information</h3>
 <p>This version offers guest sign-in and email registration and sign-in. The email address and password you submit are transmitted over an encrypted connection to our main control server for authentication and account management. The server stores your password only as a secure hash, never in plain text; with your consent, your login password may also be stored in the iOS Keychain on your device to support re-sign-in. We do not sell your email address, password or related account information, nor provide it to third parties for independent commercial purposes. To provide necessary server hosting and technical services, relevant infrastructure providers may access necessary technical information within the scope of their duties, but we do not authorize them to use such information for independent purposes. The sign-in status and email address are also stored in local preferences; the access token, refresh token, user ID and device ID are stored in the iOS Keychain. We never print passwords, tokens or credentials in logs.</p>
 <h3>1.3 Network Connections, Usage Statistics and Telemetry</h3>
-<p>To provide server selection, usage statistics and service-quality monitoring, the App records locally: connection time, disconnection time, usage duration, selected server node, protocol type, connection status and traffic statistics. With your consent, limited de-identified connection-quality statistics are uploaded to our servers, including the statistics window, node identifier, protocol, connection success or failure, handshake latency, round-trip latency, disconnects, error codes, and bytes uploaded and downloaded.</p>
+<p>To provide server selection, usage statistics and service-quality monitoring, the App records locally: connection time, disconnection time, usage duration, selected server node, protocol type, connection status and traffic statistics. With your consent, limited connection-quality statistics are uploaded to our servers. These statistics may be associated with your account through the authenticated session used for the upload request. The upload includes the statistics window, node identifier, protocol, connection success or failure, handshake latency, round-trip latency, disconnects, error codes, and bytes uploaded and downloaded.</p>
 <p>These technical statistics are used solely for connection performance monitoring, service diagnostics, and operational maintenance. They do not include browsing history, visited website addresses, DNS query contents, or decrypted communication content.</p>
 <p><strong>Telemetry and Account Association</strong></p>
 <p>With your consent, WhaleSpeed periodically uploads limited VPN connection events and connection-quality metrics to our servers.</p>
@@ -375,7 +377,8 @@ Curvature Engine International Limited<br>
 <tr><td>Technical diagnostic data (IP /24 subnet and path deduplicated)</td><td>De-identified</td><td>Up to 30 days</td></tr>
 <tr><td>Detailed telemetry</td><td>Technical operational statistics</td><td>Up to 7 days</td></tr>
 <tr><td>Aggregated telemetry</td><td>Aggregated statistics</td><td>Up to 90 days</td></tr>
-<tr><td>Local error logs</td><td>Stored only on device</td><td>Up to 7 days</td></tr>
+<tr><td>Local runtime logs (in memory, up to 3,000 entries)</td><td>Stored only on device, not automatically uploaded</td><td>Current session</td></tr>
+<tr><td>Local error log files (debugging mode)</td><td>Stored only on device, not automatically uploaded</td><td>Up to 7 days</td></tr>
 <tr><td>Cloud provider infrastructure and operational logs</td><td>Managed by the provider under its terms and applicable law</td><td>Per provider policy</td></tr>
 </tbody>
 </table>
@@ -393,8 +396,8 @@ Curvature Engine International Limited<br>
 <li>Error and abnormal request information used for troubleshooting.</li>
 <li>Node identifier, protocol, connection result, handshake latency, round-trip latency, disconnects and error codes.</li>
 <li>Aggregated traffic statistics such as bytes uploaded and downloaded.</li>
-<li>IP address subnet information (/24) used for deduplication of technical diagnostic records.</li>
 </ul>
+<p>Separately from the connection-quality telemetry described in Section 1.3, our servers may process limited technical diagnostic information, including IP address subnet information (/24) and request paths, for request deduplication, security, troubleshooting, and service maintenance. This diagnostic information is separate from the telemetry payload described in Section 1.3. The telemetry payload itself does not contain IP addresses.</p>
 <p>These technical records do not intentionally contain users' browsing history, visited website addresses, or communication contents.</p>`,
 
       privacyS3: `<h2>3. How We Use Information</h2>
@@ -439,8 +442,9 @@ Curvature Engine International Limited<br>
 <li><strong>Technical diagnostic records:</strong> Abnormal requests and service error records are deduplicated using IP address subnet information (/24) and request paths. These records are retained for up to 30 days and used exclusively for troubleshooting and service maintenance.</li>
 <li><strong>Detailed telemetry statistics:</strong> Retained for up to 7 days and used to monitor service performance and diagnose operational issues.</li>
 <li><strong>Aggregated telemetry statistics:</strong> Retained for up to 90 days and used for service performance analysis and infrastructure capacity planning.</li>
-<li><strong>Local error logs:</strong> Stored on the user's device for up to 7 days for troubleshooting purposes.</li>
-<li><strong>Pending telemetry:</strong> Deleted after successful upload or an invalid response; temporarily failed uploads are retained for retry.</li>
+<li><strong>Local runtime logs:</strong> Held in device memory, up to 3,000 entries, available only for you to view, copy or clear on the device. They are not automatically uploaded.</li>
+<li><strong>Local error log files:</strong> If temporarily written to a local file during debugging for troubleshooting, retained for up to 7 days and then cleared; they are not persistently stored during normal use.</li>
+<li><strong>Pending telemetry:</strong> Deleted after successful upload or an invalid response (such as a parameter error or unauthorized request). Temporary network or server failures retain the pending entry in the local database for retry under the next available network condition.</li>
 <li><strong>Local connection and usage records:</strong> Stored in the local database for usage statistics. Uninstalling the App generally removes these records with the App data, but identifiers and credentials in the Keychain may persist.</li>
 </ol>
 <p>We do not intentionally retain VPN browsing activities, visited website addresses, or the contents of user communications.</p>
@@ -460,9 +464,9 @@ Curvature Engine International Limited<br>
 <p>We configure our own systems to minimize data collection and retention. We do not intentionally retain users' browsing history, visited website addresses, DNS query history, or communication contents on our VPN servers.</p>`,
 
       privacyS8: `<h2>8. Third-Party Data Sharing</h2>
-<p>We do not sell user data, and we do not provide user data to third parties for independent advertising, marketing, or other independent commercial purposes. Cloud providers process necessary technical information in accordance with their infrastructure hosting duties. We do not permit any third party to use data for its own independent purposes; a third-party infrastructure provider does not obtain authorization to use user data for its own purposes merely by virtue of a hosting relationship.</p>
+<p>We do not sell user data, and we do not provide user data to third parties for independent advertising, marketing, profiling, or other independent commercial purposes. Cloud providers process necessary technical information in accordance with their infrastructure hosting duties. We do not authorize our infrastructure provider to use user information for independent advertising, marketing, profiling, or unrelated commercial purposes.</p>
 <p>RainYun (Guangzhou Runyu Technology Co., Ltd.) is our cloud infrastructure provider for both the control-plane services hosted in Los Angeles, United States, and the VPN server nodes hosted in Germany.</p>
-<p>RainYun provides virtual machine hosting and network connectivity infrastructure only. It is not authorized to use user information for its own independent advertising, marketing, or commercial purposes.</p>
+<p>As necessary to operate, secure, and maintain its hosting and network services, RainYun may independently process limited infrastructure and operational metadata under its own service terms and applicable laws.</p>
 <p>Due to its underlying infrastructure management capabilities, RainYun may technically observe limited network transmission metadata, including source and destination IP addresses, connection timestamps, and traffic volume, as part of normal infrastructure operations.</p>
 <p>We do not provide RainYun with users' browsing history, visited website addresses, DNS query history, decrypted communication contents, or VPN activity logs for independent use.</p>
 <p>We do not configure traffic mirroring or authorize third-party VPN traffic log exports. Any infrastructure operational logs independently maintained by the hosting provider are subject to its service terms and applicable laws.</p>
@@ -472,15 +476,15 @@ Curvature Engine International Limited<br>
 <p>This version offers guest sign-in and email sign-in. Sign-in requests carry the installation identifier, platform type and App version; email sign-in additionally carries the email address and password you enter. On successful sign-in, the server returns an access token, refresh token, device ID and user ID.</p>
 <p>You can sign out in Settings. Sign-out invalidates the current server token, clears the local email address and password, and establishes a new guest sign-in state. Sign-out is not account deletion.</p>
 <p>You may request account deletion through the in-App account deletion flow or using the contact details below. After verifying your identity, we delete or anonymize personal information associated with the account, including the email address, sign-in credentials and account-related records, except where retention is required by law. After account deletion, the account can no longer be used to sign in.</p>
-<p>The device-level installation identifier may continue to be retained as an anonymous device identifier unless you separately request deletion.</p>`,
+<p>Following account deletion, the installation identifier in the iOS Keychain may remain for device-level continuity. It will no longer be used to restore the deleted account and will be handled separately from the deleted account records. You may separately request deletion of the installation identifier.</p>`,
 
       privacyS10: `<h2>10. Privacy Popups and Consent Status</h2>
 <p>This version displays a Privacy Policy popup on first launch and asks you to read it and choose whether to agree. If you do not agree, we will not start guest sign-in, version checks or telemetry uploads that require consent.</p>
 <p>Before the first VPN connection, the App displays a pre-connection privacy notice. If you do not agree, we will not establish the VPN connection.</p>
-<p>Your consent status is stored only in local preferences on the device and is not uploaded to our servers. You may contact us to withdraw consent; after withdrawal, we stop the processing activities that rely on that consent.</p>`,
+<p>Your consent status is stored only in local preferences on the device and is not uploaded to our servers. You may withdraw your consent to optional telemetry uploads at any time by contacting us through the email address below. After withdrawal, the App will stop collecting and uploading telemetry that relies on your consent. Previously uploaded records will be handled according to the retention periods and deletion procedures described in this Policy. Any telemetry already queued locally but not yet successfully uploaded before withdrawal will no longer be sent.</p>`,
 
       privacyS11: `<h2>11. Device List, Feedback and Version Checks</h2>
-<p><strong>Device list:</strong> To help you view devices associated with your account, we request the device ID, platform, device model, App version, status, last-seen time and whether the device is the current device. This version does not support deleting an individual device.</p>
+<p><strong>Device list:</strong> To help you view devices associated with your account, we request the device ID, platform, device model, App version, status, last-seen time and whether the device is the current device. These device records are associated with your account and are used to display and manage devices connected to your account. They are not used for advertising or cross-app tracking. This version does not support deleting an individual device.</p>
 <p><strong>Feedback:</strong> Input on the feedback screen is validated and displayed locally only and is not automatically uploaded. If you want us to receive your feedback, please use the contact details below.</p>
 <p><strong>Version checks:</strong> We process the App version, build number and platform to determine whether an update is needed and may redirect you to the App Store. This process does not collect communication contents or browsing activities.</p>
 <p><strong>Local logs:</strong> Local logs are held in memory, up to 3,000 entries, and are available only for you to view, copy or clear on the device. They are not automatically uploaded.</p>`,
@@ -522,13 +526,13 @@ Registered address: Hong Kong
 <li><a href="#s9">Contact Us</a></li>`,
 
       termsS1: `<h2>1. Description of Service</h2>
-<p>1.1 WhaleSpeed (the "Service") is a network connectivity optimization tool provided by Curvature Engine International Limited that improves the quality and stability of network access through encrypted tunnel technology.</p>
+<p>1.1 WhaleSpeed (the "Service") is a VPN-based network connectivity optimization tool provided by Curvature Engine International Limited that establishes a secure channel through the system-provided VPN encrypted tunnel technology to improve the quality and stability of network access.</p>
 <p>1.2 The Service provides only network channels and connection management. We are not responsible for third-party content you access through the channel, and providing the Service does not make us a provider or publisher of any third-party content.</p>
 <p>1.3 The Service may experience connection failures, speed fluctuations or interruptions due to network conditions, device status, node availability, or applicable laws and regulations, regulatory requirements, or service policy restrictions. We do not promise uninterrupted, zero-latency service or suitability for every network environment.</p>`,
 
       termsS2: `<h2>2. Accounts and Sign-In</h2>
 <p>2.1 This version offers guest sign-in and email registration and sign-in. The email address and password you submit when registering or signing in with email are transmitted over an encrypted connection to our main control server for authentication and account management. The server stores your password only as a secure hash, never in plain text; with your consent, your login password may also be stored in the iOS Keychain on your device to support re-sign-in. We do not sell your email address, password or related account information, nor provide it to third parties for independent commercial purposes. To provide necessary server hosting and technical services, relevant infrastructure providers may access necessary technical information within the scope of their duties, but we do not authorize them to use such information for independent purposes.</p>
-<p>2.2 On startup, if you do not choose email sign-in, the App automatically registers or restores a guest account with the server using your device installation identifier and issues an access token; the access token, device ID and user ID are stored in the device Keychain to identify the device and maintain the service. Uninstalling the App does not delete the device identifier in the Keychain, so reinstalling it still identifies the same guest account.</p>
+<p>2.2 On startup, if you do not choose email sign-in, the App automatically registers or restores a guest account with the server using your device installation identifier (installId) and issues an access token; the access token, device ID and user ID are stored in the device Keychain to identify the device and maintain the service. The installation identifier does not directly reveal your real-world identity, but it may be associated with your guest account and related service records. Uninstalling the App does not delete the installation identifier in the Keychain, so reinstalling it still identifies the same guest account.</p>
 <p>2.3 You can sign out in Settings; after sign-out, the App returns to guest sign-in. You can request account deletion through the account deletion feature provided in the App or via the contact details below. Account deletion is different from signing out; once deleted, the account can no longer be used.</p>
 <p>2.4 You are responsible for keeping your device secure. Any loss caused by device loss, jailbreaking, malware installation or voluntary disclosure of credentials is your responsibility.</p>
 <p>2.5 You confirm that the device and network environment used to access the Service are lawfully held and authorized for your use. If you use the Service on behalf of an organization, you confirm that you have obtained that organization's authorization.</p>`,
@@ -563,7 +567,7 @@ Registered address: Hong Kong
 
       termsS7: `<h2>7. Changes and Termination</h2>
 <p>7.1 We may adjust, suspend or stop all or part of the Service for operational, technical or legal reasons, and will announce this through in-App notices or on this page.</p>
-<p>7.2 You may stop using the Service, disconnect or sign out in Settings at any time. Uninstalling the App does not automatically delete the device identifier in the Keychain, so reinstalling it may still identify the same guest account. Contact us using the details below if you want the device identifier fully removed.</p>
+<p>7.2 You may stop using the Service, disconnect or sign out in Settings at any time. You may also request account deletion through the in-App account deletion flow, or request account deletion and removal of the installation identifier via the contact details below. Uninstalling the App does not automatically delete the installation identifier in the Keychain, so reinstalling it may still identify the same guest account. Contact us using the details below if you want the installation identifier in the Keychain fully removed.</p>
 <p>7.3 After termination, Section 5 (Intellectual Property), Section 6 (Disclaimer), Section 8 (Dispute Resolution) and any other provisions that by their nature should survive will remain in effect.</p>`,
 
       termsS8: `<h2>8. Dispute Resolution and Other</h2>
@@ -612,7 +616,7 @@ Registered address: Hong Kong
       entryPrivacyDesc: `당사가 귀하의 정보를 수집, 사용, 저장 및 보호하는 방식`,
       entryTermsTitle: `이용약관`,
       entryTermsDesc: `본 서비스 이용 전에 읽고 동의해야 하는 약관 및 조건`,
-      privacyNote: `본 정책은 WhaleSpeed(이하 "본 애플리케이션")이 귀하의 정보를 처리하는 방식을 설명합니다. 본 애플리케이션은 계정 로그인, 계정 탈퇴, VPN 네트워크 연결, 노드 선택, 기기 목록, 사용 통계, 의견 피드백 및 버전 확인 등의 기능을 제공합니다. 당사는 사용자의 브라우징 활동이나 통신 내용을 기록하지 않으나, 귀하의 동의를 받은 경우에만 제한적인 연결 품질 원격 측정 및 비식별화된 기술 진단 데이터를 처리합니다. 본 버전에는 멤버십 페이지, 구독 또는 인앱 구매 기능이 없습니다.`,
+      privacyNote: `본 정책은 WhaleSpeed(이하 "본 애플리케이션")이 귀하의 정보를 처리하는 방식을 설명합니다. 본 애플리케이션은 계정 로그인, 계정 탈퇴, VPN 네트워크 연결, 노드 선택, 기기 목록, 사용 통계, 의견 피드백 및 버전 확인 등의 기능을 제공합니다. 당사는 사용자의 브라우징 활동이나 통신 내용을 기록하지 않으나, 귀하의 동의를 받은 경우 업로드 요청에 사용되는 인증된 세션을 통해 귀하의 계정과 연결될 수 있는 제한적인 연결 품질 원격 측정, 그리고 IP 서브넷 수준(/24) 정보를 포함할 수 있는 별도의 기술 진단 기록을 처리합니다. 본 버전에는 멤버십 페이지, 구독 또는 인앱 구매 기능이 없습니다.`,
       termsNote: `WhaleSpeed를 사용해 주셔서 감사합니다. 사용하기 전에 본 약관을 자세히 읽고 이해해 주시기 바랍니다. 애플리케이션을 다운로드, 설치 또는 사용함으로써 귀하는 본 약관 및 《개인정보 처리방침》을 읽고 준수하는 데 동의한 것으로 간주됩니다. 동의하지 않으시는 경우 사용을 중단해 주시기 바랍니다.`,
 
       privacyTocList: `<li><a href="#s1">수집하는 정보</a></li>
@@ -632,11 +636,11 @@ Registered address: Hong Kong
 
       privacyS1: `<h2>1. 수집하는 정보</h2>
         <h3>1.1 기기 식별자</h3>
-        <p>최초 실행 시 본 애플리케이션은 무작위 설치 식별자(installId / 기기 ID)를 생성하여 시스템 키체인에 저장합니다. 이는 기기 식별, 게스트 계정 등록, 일관된 로그인 경험 유지 및 서버 설정 검증에 사용됩니다. 이 식별자는 실제 사용자 신원과 연결되지 않으며, 삭제를 요청하지 않는 한 앱을 제거하고 재설치한 후에도 유지될 수 있습니다.</p>
+        <p>최초 실행 시 본 애플리케이션은 무작위 설치 식별자(installId / 기기 ID)를 생성하여 시스템 키체인에 저장합니다. 이는 기기 식별, 게스트 계정 등록, 일관된 로그인 경험 유지 및 서버 설정 검증에 사용됩니다. 설치 식별자 자체는 귀하의 실제 신원을 직접적으로 드러내지 않으나, 기기 식별과 게스트 계정 등록 또는 복원에 사용되므로 귀하의 게스트 계정 및 관련 서비스 기록과 연결될 수 있습니다. 삭제를 요청하지 않는 한 앱을 제거하고 재설치한 후에도 유지될 수 있습니다.</p>
         <h3>1.2 계정 및 로그인 정보</h3>
         <p>본 버전은 게스트 로그인과 이메일 등록 및 로그인을 제공합니다. 제출하신 이메일 주소와 비밀번호는 암호화된 연결을 통해 주 제어 서버로 전송되어 인증 및 계정 관리에 사용됩니다. 서버에서는 비밀번호를 안전한 해시(hash) 형태로만 저장하며 평문으로 저장하지 않습니다. 귀하의 동의가 있는 경우에만 로그인 비밀번호가 기기의 iOS 시스템 키체인에도 저장되어 재로그인을 지원할 수 있습니다. 당사는 귀하의 이메일 주소, 비밀번호 또는 관련 계정 정보를 판매하지 않으며, 독립적 상업 목적으로 제3자에게 제공하지 않습니다. 필요한 서버 호스팅 및 기술 서비스를 제공하기 위해 관련 인프라 서비스 제공자가 자신의 의무 범위 내에서 필요한 기술 정보에 접근할 수 있으나, 당사는 해당 정보를 독립적 목적으로 사용하도록 권한을 부여하지 않습니다. 로그인 상태와 이메일 주소는 기기 로컬 환경설정에 저장되며, 액세스 토큰, 리프레시 토큰, 사용자 ID 및 기기 ID는 iOS 시스템 키체인에 저장됩니다. 당사는 로그에 비밀번호, 토큰 또는 자격 증명을 출력하지 않습니다.</p>
         <h3>1.3 네트워크 연결, 사용 통계 및 원격 측정</h3>
-        <p>노드 선택, 사용 통계 및 서비스 품질 모니터링을 제공하기 위해 본 애플리케이션은 연결 시각, 연결 해제 시각, 사용 시간, 선택한 서버 노드, 프로토콜 유형, 연결 상태 및 트래픽 통계를 로컬에 기록합니다. 귀하의 동의를 받은 경우에만 제한적인 비식별화 연결 품질 통계가 서버로 업로드되며, 여기에는 통계 시간 구간, 노드 식별자, 프로토콜, 연결 성공 또는 실패, 핸드셰이크 지연, 왕복 지연, 연결 끊김 횟수, 오류 코드 및 업로드/다운로드 바이트 수가 포함됩니다.</p>
+        <p>노드 선택, 사용 통계 및 서비스 품질 모니터링을 제공하기 위해 본 애플리케이션은 연결 시각, 연결 해제 시각, 사용 시간, 선택한 서버 노드, 프로토콜 유형, 연결 상태 및 트래픽 통계를 로컬에 기록합니다. 귀하의 동의를 받은 경우 제한적인 연결 품질 통계가 서버로 업로드됩니다. 업로드 요청에 인증된 세션 자격 증명이 사용되므로 이 통계는 귀하의 사용자 계정과 연결될 수 있습니다. 업로드 항목에는 통계 시간 구간, 노드 식별자, 프로토콜, 연결 성공 또는 실패, 핸드셰이크 지연, 왕복 지연, 연결 끊김 횟수, 오류 코드 및 업로드/다운로드 바이트 수가 포함됩니다.</p>
         <p>이러한 기술 통계는 오직 연결 성능 모니터링, 서비스 진단 및 운영 유지보수에만 사용됩니다. 브라우징 기록, 방문한 웹사이트 주소, DNS 조회 내용 또는 복호화된 통신 내용은 포함되지 않습니다.</p>
         <p><strong>원격 측정과 계정 연결</strong></p>
         <p>동의를 받은 후 WhaleSpeed는 제한적인 VPN 연결 이벤트와 연결 품질 지표를 주기적으로 서버로 업로드합니다.</p>
@@ -663,7 +667,8 @@ Registered address: Hong Kong
             <tr><td>기술 진단 데이터(IP /24 서브넷 및 경로 중복 제거)</td><td>비식별화 처리</td><td>최대 30일</td></tr>
             <tr><td>원격 측정 상세</td><td>기술 운영 통계</td><td>최대 7일</td></tr>
             <tr><td>원격 측정 집계</td><td>집계 통계</td><td>최대 90일</td></tr>
-            <tr><td>로컬 오류 로그</td><td>기기에만 저장</td><td>최대 7일</td></tr>
+            <tr><td>로컬 실행 로그(메모리, 최대 3,000건)</td><td>기기에만 저장, 자동 업로드 안 함</td><td>현재 실행 중</td></tr>
+            <tr><td>로컬 오류 로그 파일(디버깅 모드)</td><td>기기에만 저장, 자동 업로드 안 함</td><td>최대 7일</td></tr>
             <tr><td>클라우드 서비스 제공자의 인프라 및 운영 로그</td><td>제공자가 자사 약관 및 관련 법률에 따라 관리</td><td>제공자 정책에 따름</td></tr>
           </tbody>
         </table>
@@ -680,9 +685,9 @@ Registered address: Hong Kong
           <li>백엔드 통신에 필요한 기술 요청 정보;</li>
           <li>문제 해결에 사용되는 오류 및 비정상 요청 정보;</li>
           <li>노드 식별자, 프로토콜, 연결 결과, 핸드셰이크 지연, 왕복 지연, 연결 끊김 횟수 및 오류 코드;</li>
-          <li>업로드 및 다운로드 바이트 수 등의 집계 트래픽 통계;</li>
-          <li>기술 진단 기록 중복 제거에 사용되는 IP 주소 서브넷(/24) 정보.</li>
+          <li>업로드 및 다운로드 바이트 수 등의 집계 트래픽 통계.</li>
         </ul>
+        <p>제1.3절의 연결 품질 원격 측정과는 별개로, 당사 서버는 요청 중복 제거, 보안, 문제 해결 및 서비스 유지보수를 위해 IP 주소 서브넷(/24) 및 요청 경로를 포함한 제한적인 기술 진단 정보를 처리할 수 있습니다. 이 진단 정보는 제1.3절에 설명된 원격 측정 페이로드와 별개이며, 원격 측정 페이로드 자체에는 IP 주소가 포함되지 않습니다.</p>
         <p>이러한 기술 기록에는 사용자의 브라우징 기록, 방문한 웹사이트 주소 또는 통신 내용이 고의로 포함되지 않습니다.</p>`,
 
       privacyS3: `<h2>3. 정보 이용 방법</h2>
@@ -727,8 +732,9 @@ Registered address: Hong Kong
           <li><strong>기술 진단 기록</strong>: 비정상 요청과 서비스 오류 기록은 IP 서브넷(/24) 및 요청 경로로 중복 제거되어 최대 30일간 보관되며 문제 해결과 서비스 유지보수에만 사용됩니다.</li>
           <li><strong>원격 측정 상세</strong>: 서비스 성능 모니터링과 운영 문제 진단을 위해 최대 7일간 보관됩니다.</li>
           <li><strong>원격 측정 집계</strong>: 서비스 성능 분석과 인프라 용량 계획을 위해 최대 90일간 보관됩니다.</li>
-          <li><strong>로컬 오류 로그</strong>: 문제 해결을 위해 사용자 기기에 최대 7일간 저장됩니다.</li>
-          <li><strong>업로드 대기 원격 측정</strong>: 업로드 성공 또는 잘못된 응답을 받으면 삭제되며, 일시적 실패는 재시도를 위해 보관됩니다.</li>
+          <li><strong>로컬 실행 로그</strong>: 기기 메모리에 최대 3,000건까지 보관되며 기기에서만 열람, 복사 또는 삭제할 수 있고 자동 업로드되지 않습니다.</li>
+          <li><strong>로컬 오류 로그 파일</strong>: 문제 해결을 위해 디버깅 모드에서 임시로 로컬 파일에 기록되는 경우 최대 7일간 보관 후 삭제되며, 일반 사용 중에는 영구 저장되지 않습니다.</li>
+          <li><strong>업로드 대기 원격 측정</strong>: 업로드 성공 또는 무효한 응답(예: 파라미터 오류 또는 인증되지 않은 요청)을 받으면 삭제됩니다. 일시적인 네트워크 또는 서버 실패는 다음 사용 가능한 네트워크 환경에서 재시도할 수 있도록 로컬 데이터베이스에 보관됩니다.</li>
           <li><strong>로컬 연결 및 사용 기록</strong>: 사용 통계를 위해 로컬 데이터베이스에 저장됩니다. 앱 제거 시 일반적으로 앱 데이터와 함께 삭제되나 키체인의 식별자와 자격 증명은 유지될 수 있습니다.</li>
         </ol>
         <p>당사는 VPN 브라우징 활동, 방문한 웹사이트 주소 또는 사용자 통신 내용을 고의로 보관하지 않습니다.</p>
@@ -748,9 +754,9 @@ Registered address: Hong Kong
         <p>당사는 데이터 수집과 보관을 최소화하도록 자사 시스템을 설정합니다. VPN 서버에 사용자의 브라우징 기록, 방문한 웹사이트 주소, DNS 조회 기록 또는 통신 내용을 고의로 보관하지 않습니다.</p>`,
 
       privacyS8: `<h2>8. 제3자 데이터 공유</h2>
-        <p>당사는 사용자 데이터를 판매하지 않으며, 독립적인 광고, 마케팅 또는 그 밖의 독립적 상업 목적으로 제3자에게 제공하지 않습니다. 클라우드 서비스 제공자는 인프라 호스팅 의무에 따라 필요한 기술 정보를 처리합니다. 당사는 어떤 제3자도 데이터를 자기 자신의 독립적 목적으로 사용하도록 허용하지 않으며, 제3자 인프라 제공자는 호스팅 관계만으로 자기 목적에 사용자 데이터를 사용할 권한을 얻지 않습니다.</p>
+        <p>당사는 사용자 데이터를 판매하지 않으며, 독립적인 광고, 마케팅, 프로파일링 또는 그 밖의 독립적 상업 목적으로 제3자에게 제공하지 않습니다. 클라우드 서비스 제공자는 인프라 호스팅 의무에 따라 필요한 기술 정보를 처리합니다. 당사는 인프라 제공자가 사용자 정보를 독립적인 광고, 마케팅, 프로파일링 또는 무관한 상업 목적으로 사용하도록 권한을 부여하지 않습니다.</p>
         <p>RainYun(광저우룬위과기유한공사)은 미국 로스앤젤레스에 호스팅되는 제어 평면 서비스와 독일에 호스팅되는 VPN 서버 노드 모두의 클라우드 인프라 제공자입니다.</p>
-        <p>RainYun은 가상 머신 호스팅과 네트워크 연결 인프라만 제공합니다. 자체 독립적 광고, 마케팅 또는 상업 목적으로 사용자 정보를 사용하도록 권한을 부여하지 않습니다.</p>
+        <p>RainYun은 자체 호스팅 및 네트워크 서비스를 운영, 보호 및 유지보수하는 데 필요한 범위 내에서 자체 서비스 약관 및 관련 법률에 따라 제한적인 인프라 및 운영 메타데이터를 독립적으로 처리할 수 있습니다.</p>
         <p>기반 인프라 관리 권한으로 인해 RainYun은 정상적인 인프라 운영의 일환으로 출발지·목적지 IP 주소, 연결 타임스탬프 및 트래픽량을 포함한 제한적 네트워크 전송 메타데이터를 기술적으로 관찰할 수 있습니다.</p>
         <p>당사는 RainYun에게 사용자의 브라우징 기록, 방문한 웹사이트 주소, DNS 조회 기록, 복호화된 통신 내용 또는 VPN 활동 로그를 독립적 사용 목적으로 제공하지 않습니다.</p>
         <p>당사는 트래픽 미러링을 설정하거나 제3자 VPN 트래픽 로그 내보내기를 권한 부여하지 않습니다. 호스팅 제공자가 독립적으로 유지하는 모든 인프라 운영 로그는 자사 서비스 약관과 관련 법률의 적용을 받습니다.</p>
@@ -760,15 +766,15 @@ Registered address: Hong Kong
         <p>본 버전은 게스트 로그인과 이메일 로그인을 제공합니다. 로그인 요청에는 설치 식별자, 플랫폼 유형 및 앱 버전이 포함되며 이메일 로그인에는 입력하신 이메일 주소와 비밀번호가 추가로 포함됩니다. 로그인이 성공하면 서버는 액세스 토큰, 리프레시 토큰, 기기 ID 및 사용자 ID를 반환합니다.</p>
         <p>설정에서 로그아웃할 수 있습니다. 로그아웃은 현재 서버 토큰을 무효화하고 로컬 이메일과 비밀번호를 지운 뒤 새 게스트 로그인 상태를 설정합니다. 로그아웃은 계정 탈퇴와 다릅니다.</p>
         <p>앱에서 제공하는 계정 탈퇴 절차나 아래 연락처를 통해 계정 탈퇴를 요청할 수 있습니다. 당사는 신원을 확인한 후 관련 법률이 보관을 요구하는 기록을 제외하고 이메일 주소, 로그인 자격 증명 및 계정 관련 기록을 포함한 계정 관련 개인 정보를 삭제하거나 익명화합니다. 계정 탈퇴 후에는 해당 계정으로 다시 로그인할 수 없습니다.</p>
-        <p>별도 삭제를 요청하지 않는 한 기기 수준의 설치 식별자는 익명 기기 식별 목적으로 계속 보관될 수 있습니다.</p>`,
+        <p>계정 탈퇴 후에도 iOS 키체인의 설치 식별자는 기기 수준의 연속성을 위해 남아 있을 수 있습니다. 해당 식별자는 탈퇴한 계정을 복원하는 데 더 이상 사용되지 않으며 탈퇴한 계정 기록과 별도로 처리됩니다. 설치 식별자 삭제는 별도로 요청하실 수 있습니다.</p>`,
 
       privacyS10: `<h2>10. 개인정보 팝업 및 동의 상태</h2>
         <p>본 버전은 최초 실행 시 개인정보 처리방침 팝업을 표시하여 읽고 동의 여부를 선택하도록 합니다. 동의하지 않으시면 동의가 필요한 게스트 로그인, 버전 확인 및 원격 측정 업로드를 시작하지 않습니다.</p>
         <p>최초 VPN 연결 전에 앱은 연결 전 개인정보 안내를 표시합니다. 동의하지 않으시면 VPN 연결을 설정하지 않습니다.</p>
-        <p>귀하의 동의 상태는 기기 로컬 환경설정에만 저장되며 서버로 업로드되지 않습니다. 연락처를 통해 동의를 철회할 수 있으며 철회 후 해당 동의에 의존하는 처리 활동을 중단합니다.</p>`,
+        <p>귀하의 동의 상태는 기기 로컬 환경설정에만 저장되며 서버로 업로드되지 않습니다. 아래 연락처 이메일을 통해 선택적 원격 측정 업로드에 대한 동의를 언제든 철회할 수 있습니다. 철회 후에는 애플리케이션이 동의에 의존하는 원격 측정의 수집 및 업로드를 중단합니다. 이미 업로드된 기록은 본 정책에 명시된 보관 기간 및 삭제 절차에 따라 처리됩니다. 철회 이전에 로컬에 대기되었으나 아직 성공적으로 업로드되지 않은 원격 측정은 더 이상 전송되지 않습니다.</p>`,
 
       privacyS11: `<h2>11. 기기 목록, 의견 피드백 및 버전 확인</h2>
-        <p><strong>기기 목록</strong>: 계정에 연결된 기기를 확인할 수 있도록 기기 ID, 플랫폼, 기기 모델, 앱 버전, 상태, 마지막 접속 시각 및 현재 기기 여부를 서버에 요청합니다. 본 버전에는 개별 기기 삭제 기능이 없습니다.</p>
+        <p><strong>기기 목록</strong>: 계정에 연결된 기기를 확인할 수 있도록 기기 ID, 플랫폼, 기기 모델, 앱 버전, 상태, 마지막 접속 시각 및 현재 기기 여부를 서버에 요청합니다. 이러한 기기 기록은 귀하의 계정과 연결되며, 귀하의 계정에 연결된 기기를 표시하고 관리하는 데 사용됩니다. 광고나 앱 간 추적에는 사용되지 않습니다. 본 버전에는 개별 기기 삭제 기능이 없습니다.</p>
         <p><strong>의견 피드백</strong>: 의견 피드백 화면의 입력 내용은 로컬에서만 검증 및 표시되며 자동으로 서버에 업로드되지 않습니다. 피드백을 전달하시려면 아래 연락처를 이용해 주세요.</p>
         <p><strong>버전 확인</strong>: 업데이트 필요 여부를 판단하기 위해 앱 버전, 빌드 번호 및 플랫폼 유형을 처리하며 App Store로 이동할 수 있습니다. 이 과정에서 통신 내용이나 브라우징 활동을 수집하지 않습니다.</p>
         <p><strong>로컬 로그</strong>: 로컬 로그는 메모리에 최대 3000개까지 보관되며 기기에서 열람, 복사 또는 삭제만 가능하고 자동 업로드되지 않습니다.</p>`,
@@ -810,13 +816,13 @@ Registered address: Hong Kong
 <li><a href="#s9">문의하기</a></li>`,
 
       termsS1: `<h2>1. 서비스 설명</h2>
-<p>1.1 WhaleSpeed(이하 "본 서비스")은 Curvature Engine International Limited가 제공하는 네트워크 연결 최적화 도구로, 암호화된 터널 기술을 통해 네트워크 연결의 품질과 안정성을 개선합니다.</p>
+<p>1.1 WhaleSpeed(이하 "본 서비스")은 Curvature Engine International Limited가 제공하는 VPN 기반 네트워크 연결 최적화 도구로, 시스템이 제공하는 VPN 암호화 터널 기술을 통해 보안 채널을 구축하여 네트워크 연결의 품질과 안정성을 개선합니다.</p>
 <p>1.2 본 서비스는 네트워크 채널과 연결 관리 기능만을 제공합니다. 당사는 채널을 통해 접근하는 제3자 콘텐츠에 대해 책임지지 않으며 본 서비스 제공으로 인해 제3자 콘텐츠의 제공자나 게시자가 되지 않습니다.</p>
 <p>1.3 본 서비스는 네트워크 환경, 기기 상태, 노드 가용성, 또는 적용 가능한 법령·규제 요구사항·서비스 정책 제한으로 인해 연결 실패, 속도 변동 또는 중단이 발생할 수 있습니다. 당사는 중단 없는 서비스, 지연 없는 서비스 또는 모든 네트워크 환경에 완전히 적합함을 보장하지 않습니다.</p>`,
 
       termsS2: `<h2>2. 계정 및 로그인</h2>
 <p>2.1 본 버전은 게스트 로그인과 이메일 등록 및 로그인을 제공합니다. 이메일로 등록하거나 로그인할 때 제출한 이메일 주소와 비밀번호는 암호화된 연결을 통해 주 제어 서버로 전송되어 인증 및 계정 관리에 사용됩니다. 서버에서는 비밀번호를 안전한 해시(hash) 형태로만 저장하며 평문으로 저장하지 않습니다. 귀하의 동의가 있는 경우에만 로그인 비밀번호가 기기의 iOS 시스템 키체인에도 저장되어 재로그인을 지원할 수 있습니다. 당사는 귀하의 이메일 주소, 비밀번호 또는 관련 계정 정보를 판매하지 않으며, 독립적 상업 목적으로 제3자에게 제공하지 않습니다. 필요한 서버 호스팅 및 기술 서비스를 제공하기 위해 관련 인프라 서비스 제공자가 자신의 의무 범위 내에서 필요한 기술 정보에 접근할 수 있으나, 당사는 해당 정보를 독립적 목적으로 사용하도록 권한을 부여하지 않습니다.</p>
-<p>2.2 앱 실행 시 이메일 로그인을 선택하지 않으면 기기 설치 식별자로 서버에 게스트 계정을 자동 등록하거나 복원하고 액세스 토큰을 발급합니다. 액세스 토큰, 기기 ID 및 사용자 ID는 기기 키체인에 저장되어 기기를 식별하고 서비스를 유지합니다. 앱을 제거해도 키체인의 기기 식별자는 삭제되지 않으므로 재설치해도 동일한 게스트 계정으로 식별됩니다.</p>
+<p>2.2 앱 실행 시 이메일 로그인을 선택하지 않으면 기기 설치 식별자(installId)로 서버에 게스트 계정을 자동 등록하거나 복원하고 액세스 토큰을 발급합니다. 액세스 토큰, 기기 ID 및 사용자 ID는 기기 키체인에 저장되어 기기를 식별하고 서비스를 유지합니다. 설치 식별자 자체는 귀하의 실제 신원을 직접적으로 드러내지 않으나, 귀하의 게스트 계정 및 관련 서비스 기록과 연결될 수 있습니다. 앱을 제거해도 키체인의 설치 식별자는 삭제되지 않으므로 재설치해도 동일한 게스트 계정으로 식별됩니다.</p>
 <p>2.3 설정에서 로그아웃할 수 있으며 로그아웃 후 앱은 게스트 로그인으로 돌아갑니다. 애플리케이션 내에서 제공하는 계정 탈퇴 기능 또는 아래 연락처를 통해 계정 탈퇴를 요청할 수 있습니다. 계정 탈퇴는 로그아웃과 다르며, 탈퇴 후에는 해당 계정을 더 이상 사용할 수 없습니다.</p>
 <p>2.4 기기를 안전하게 관리할 책임은 귀하에게 있습니다. 기기 분실, 탈옥, 악성 소프트웨어 설치 또는 자격 증명의 능동적 유출로 인한 손실은 귀하의 책임입니다.</p>
 <p>2.5 귀하는 본 서비스 이용에 사용하는 기기와 네트워크 환경을 합법적으로 보유하고 사용할 권한이 있음을 확인합니다. 조직을 대표하여 서비스를 사용하는 경우 해당 조직의 권한을 획득했음을 확인합니다.</p>`,
@@ -851,7 +857,7 @@ Registered address: Hong Kong
 
       termsS7: `<h2>7. 서비스 변경 및 종료</h2>
 <p>7.1 당사는 운영, 기술 또는 법률상의 이유로 서비스 전부 또는 일부 기능을 조정, 중단 또는 종료할 수 있으며 앱 내 안내나 본 페이지로 공지합니다.</p>
-<p>7.2 귀하는 언제든 서비스 사용을 중단하거나 연결을 끊거나 설정에서 로그아웃할 수 있습니다. 앱을 제거해도 키체인의 기기 식별자는 자동 삭제되지 않으므로 재설치해도 동일한 게스트 계정으로 식별될 수 있습니다. 식별자를 완전히 제거하려면 아래 연락처로 문의해 주세요.</p>
+<p>7.2 귀하는 언제든 서비스 사용을 중단하거나 연결을 끊거나 설정에서 로그아웃할 수 있습니다. 또한 앱 내 계정 탈퇴 절차를 통해 탈퇴를 요청하거나 아래 연락처를 통해 계정 탈퇴 및 설치 식별자 삭제를 요청할 수 있습니다. 앱을 제거해도 키체인의 설치 식별자는 자동 삭제되지 않으므로 재설치해도 동일한 게스트 계정으로 식별될 수 있습니다. 키체인의 설치 식별자를 완전히 제거하려면 아래 연락처로 문의해 주세요.</p>
 <p>7.3 서비스 종료 후에도 제5조(지식재산권), 제6조(책임 면책), 제8조(분쟁 해결) 및 그 성격상 계속 유효해야 하는 조항은 유효합니다.</p>`,
 
       termsS8: `<h2>8. 분쟁 해결 및 기타</h2>
@@ -900,7 +906,7 @@ Curvature Engine International Limited<br>
       entryPrivacyDesc: `Как мы собираем, используем, храним и защищаем вашу информацию`,
       entryTermsTitle: `Условия использования`,
       entryTermsDesc: `Условия, которые нужно прочитать и принять перед использованием сервиса`,
-      privacyNote: `В настоящей политике объясняется, как WhaleSpeed (далее «Приложение») обрабатывает вашу информацию. Приложение предоставляет вход в аккаунт, удаление аккаунта, VPN-подключение, выбор узлов, список устройств, статистику использования, обратную связь и проверку версий. Мы не записываем действия пользователя в браузере или содержимое сетевого трафика, однако с вашего согласия обрабатываем ограниченную телеметрию качества соединения и обезличенные технические диагностические данные. В данной версии отсутствуют страница членства, функции подписки и встроенные покупки.`,
+      privacyNote: `В настоящей политике объясняется, как WhaleSpeed (далее «Приложение») обрабатывает вашу информацию. Приложение предоставляет вход в аккаунт, удаление аккаунта, VPN-подключение, выбор узлов, список устройств, статистику использования, обратную связь и проверку версий. Мы не записываем действия пользователя в браузере или содержимое сетевого трафика, однако с вашего согласия обрабатываем ограниченную телеметрию качества соединения, которая может быть связана с вашим аккаунтом через аутентифицированный сеанс, используемый для запросов на загрузку, а также отдельные технические диагностические записи, которые могут включать информацию на уровне подсети IP (/24). В данной версии отсутствуют страница членства, функции подписки и встроенные покупки.`,
       termsNote: `Добро пожаловать в WhaleSpeed. Перед использованием внимательно прочитайте и поймите настоящее Соглашение. Загружая, устанавливая или используя Приложение, вы подтверждаете, что прочитали и согласны соблюдать настоящее Соглашение и Политику конфиденциальности. Если вы не согласны, прекратите использование.`,
 
       privacyTocList: `<li><a href="#s1">Какие данные мы собираем</a></li>
@@ -920,11 +926,11 @@ Curvature Engine International Limited<br>
 
       privacyS1: `<h2>1. Какие данные мы собираем</h2>
         <h3>1.1 Идентификатор устройства</h3>
-        <p>При первом запуске Приложение создаёт случайный идентификатор установки (installId / ID устройства) и сохраняет его в системном хранилище Keychain. Он используется для идентификации устройства, регистрации гостевого аккаунта, поддержания согласованного входа и проверки серверных настроек. Идентификатор не связан с реальной личностью пользователя и может сохраняться после удаления и переустановки приложения, если вы не попросите его удалить.</p>
+        <p>При первом запуске Приложение создаёт случайный идентификатор установки (installId / ID устройства) и сохраняет его в системном хранилище Keychain. Он используется для идентификации устройства, регистрации гостевого аккаунта, поддержания согласованного входа и проверки серверных настроек. Сам по себе идентификатор установки не раскрывает прямо вашу реальную личность. Однако он используется для идентификации устройства, регистрации или восстановления гостевого аккаунта и поэтому может быть связан с вашим гостевым аккаунтом и соответствующими записями сервиса. Он может сохраняться после удаления и переустановки приложения, если вы не попросите его удалить.</p>
         <h3>1.2 Данные аккаунта и входа</h3>
         <p>Данная версия предлагает гостевой вход, а также регистрацию и вход по электронной почте. Указанные вами адрес электронной почты и пароль передаются по зашифрованному соединению на наш главный сервер управления для аутентификации и управления аккаунтом. Сервер хранит пароль только в виде безопасного хэша, а не в открытом виде; с вашего согласия пароль также может сохраняться в системном Keychain iOS на вашем устройстве для повторного входа. Мы не продаём ваш адрес электронной почты, пароль или связанные данные аккаунта и не передаём их третьим лицам для независимых коммерческих целей. Для предоставления необходимого хостинга серверов и технических услуг соответствующие провайдеры инфраструктуры могут получать доступ к необходимой технической информации в рамках своих обязанностей, однако мы не уполномочиваем их использовать такую информацию в независимых целях. Статус входа и адрес электронной почты хранятся в локальных настройках устройства, а токен доступа, токен обновления, пользовательский ID и ID устройства — в системном Keychain iOS. Мы никогда не выводим пароли, токены или учётные данные в журналы.</p>
         <h3>1.3 Сетевые подключения, статистика использования и телеметрия</h3>
-        <p>Для выбора узлов, статистики использования и мониторинга качества сервиса Приложение локально записывает время подключения, время отключения, длительность использования, выбранный узел, тип протокола, статус подключения и статистику трафика. Только с вашего согласия ограниченная обезличенная статистика качества подключения загружается на наши серверы, включая временной интервал, идентификатор узла, протокол, успешность подключения, задержку handshake, задержку кругового пути, количество разрывов, коды ошибок и объём переданных и полученных байтов.</p>
+        <p>Для выбора узлов, статистики использования и мониторинга качества сервиса Приложение локально записывает время подключения, время отключения, длительность использования, выбранный узел, тип протокола, статус подключения и статистику трафика. С вашего согласия ограниченная статистика качества подключения загружается на наши серверы. Поскольку запрос на загрузку использует аутентифицированные учётные данные сессии, эта статистика может быть связана с вашим пользовательским аккаунтом. В загрузку входят временной интервал, идентификатор узла, протокол, успешность подключения, задержка handshake, задержка кругового пути, количество разрывов, коды ошибок и объём переданных и полученных байтов.</p>
         <p>Эта техническая статистика используется исключительно для мониторинга производительности соединения, диагностики сервиса и операционного обслуживания. Она не включает историю просмотров, адреса посещаемых веб-сайтов, содержимое DNS-запросов или расшифрованное содержимое коммуникаций.</p>
         <p><strong>Телеметрия и связь с аккаунтом</strong></p>
         <p>С вашего согласия WhaleSpeed периодически загружает на наши серверы ограниченные события VPN-подключений и показатели качества соединения.</p>
@@ -951,7 +957,8 @@ Curvature Engine International Limited<br>
             <tr><td>Технические диагностические данные (дедупликация по подсети /24 и пути)</td><td>Обезличиваются</td><td>До 30 дней</td></tr>
             <tr><td>Подробная телеметрия</td><td>Техническая статистика работы</td><td>До 7 дней</td></tr>
             <tr><td>Агрегированная телеметрия</td><td>Агрегированная статистика</td><td>До 90 дней</td></tr>
-            <tr><td>Локальные журналы ошибок</td><td>Хранятся только на устройстве</td><td>До 7 дней</td></tr>
+            <tr><td>Локальные журналы выполнения (в памяти, до 3 000 записей)</td><td>Хранятся только на устройстве, автоматически не загружаются</td><td>Текущая сессия</td></tr>
+            <tr><td>Локальные файлы журналов ошибок (режим отладки)</td><td>Хранятся только на устройстве, автоматически не загружаются</td><td>До 7 дней</td></tr>
             <tr><td>Инфраструктурные и операционные журналы облачного провайдера</td><td>Управляются провайдером согласно его условиям и законодательству</td><td>Согласно политике провайдера</td></tr>
           </tbody>
         </table>
@@ -968,9 +975,9 @@ Curvature Engine International Limited<br>
           <li>Техническая информация запросов, необходимая для связи с нашим бэкендом;</li>
           <li>Информация об ошибках и нестандартных запросах для устранения неполадок;</li>
           <li>Идентификатор узла, протокол, результат подключения, задержка handshake, задержка кругового пути, разрывы и коды ошибок;</li>
-          <li>Агрегированная статистика трафика, такая как объём переданных и полученных байтов;</li>
-          <li>Информация о подсети IP-адреса (/24), используемая для дедупликации технических диагностических записей.</li>
+          <li>Агрегированная статистика трафика, такая как объём переданных и полученных байтов.</li>
         </ul>
+        <p>Отдельно от телеметрии качества соединения, описанной в разделе 1.3, наши серверы могут обрабатывать ограниченную техническую диагностическую информацию, включая сведения о подсети IP-адреса (/24) и пути запроса, для дедупликации запросов, безопасности, устранения неполадок и обслуживания сервиса. Эти диагностические данные отделены от полезной нагрузки телеметрии, описанной в разделе 1.3. Сама полезная нагрузка телеметрии не содержит IP-адресов.</p>
         <p>Эти технические записи не содержат умышленно историю просмотров, адреса посещаемых сайтов или содержимое сетевого трафика пользователей.</p>`,
 
       privacyS3: `<h2>3. Как мы используем данные</h2>
@@ -1015,8 +1022,9 @@ Curvature Engine International Limited<br>
           <li><strong>Технические диагностические записи:</strong> записи нестандартных запросов и ошибок сервиса дедуплицируются по подсети IP (/24) и пути запроса, хранятся до 30 дней и используются исключительно для устранения неполадок и обслуживания сервиса.</li>
           <li><strong>Подробная телеметрия:</strong> хранится до 7 дней для мониторинга производительности и диагностики операционных проблем.</li>
           <li><strong>Агрегированная телеметрия:</strong> хранится до 90 дней для анализа производительности и планирования мощностей инфраструктуры.</li>
-          <li><strong>Локальные журналы ошибок:</strong> хранятся на устройстве пользователя до 7 дней для устранения неполадок.</li>
-          <li><strong>Телеметрия, ожидающая загрузки:</strong> удаляется после успешной загрузки или получения недействительного ответа; временные сбои сохраняются для повторной попытки.</li>
+          <li><strong>Локальные журналы выполнения:</strong> хранятся в памяти устройства до 3 000 записей, доступны только для просмотра, копирования или очистки на устройстве и автоматически не загружаются.</li>
+          <li><strong>Локальные файлы журналов ошибок:</strong> если при отладке для устранения неполадок временно записываются в локальный файл, хранятся не более 7 дней и затем очищаются; при обычном использовании постоянно не сохраняются.</li>
+          <li><strong>Телеметрия, ожидающая загрузки:</strong> удаляется после успешной загрузки или получения недействительного ответа (например, при ошибке параметров или неавторизованном запросе). Временные сетевые или серверные сбои сохраняются в локальной базе данных для повторной передачи при следующем доступном сетевом подключении.</li>
           <li><strong>Локальные записи подключений и использования:</strong> хранятся в локальной базе данных для статистики. Удаление приложения обычно удаляет эти записи вместе с данными приложения, но идентификаторы и учётные данные в Keychain могут сохраняться.</li>
         </ol>
         <p>Мы не храним умышленно действия VPN-браузинга, адреса посещаемых сайтов или содержимое сетевого трафика пользователей.</p>
@@ -1036,9 +1044,9 @@ Curvature Engine International Limited<br>
         <p>Мы настраиваем собственные системы для минимизации сбора и хранения данных. Мы не храним умышленно историю просмотров пользователей, адреса посещаемых веб-сайтов, историю DNS-запросов или содержимое коммуникаций на наших VPN-серверах.</p>`,
 
       privacyS8: `<h2>8. Передача данных третьим лицам</h2>
-        <p>Мы не продаём пользовательские данные и не передаём их третьим лицам для независимой рекламы, маркетинга или иных независимых коммерческих целей. Облачные провайдеры обрабатывают необходимую техническую информацию в соответствии со своими обязанностями по хостингу инфраструктуры. Мы не позволяем третьим лицам использовать данные в своих независимых целях; сторонний провайдер инфраструктуры не получает права использовать данные пользователей в своих целях лишь благодаря отношениям хостинга.</p>
+        <p>Мы не продаём пользовательские данные и не передаём их третьим лицам для независимой рекламы, маркетинга, профилирования или иных независимых коммерческих целей. Облачные провайдеры обрабатывают необходимую техническую информацию в соответствии со своими обязанностями по хостингу инфраструктуры. Мы не уполномочиваем нашего инфраструктурного провайдера использовать пользовательскую информацию для независимой рекламы, маркетинга, профилирования или несвязанных коммерческих целей.</p>
         <p>RainYun (Guangzhou Runyu Technology Co., Ltd.) является нашим провайдером облачной инфраструктуры как для сервисов уровня управления, размещённых в Лос-Анджелесе, США, так и для VPN-серверных узлов, размещённых в Германии.</p>
-        <p>RainYun предоставляет только хостинг виртуальных машин и сетевую инфраструктуру. Он не уполномочен использовать пользовательскую информацию в своих независимых рекламных, маркетинговых или коммерческих целях.</p>
+        <p>В объёме, необходимом для эксплуатации, защиты и обслуживания своих хостинговых и сетевых услуг, RainYun может самостоятельно обрабатывать ограниченные метаданные инфраструктуры и операционные метаданные в соответствии со своими собственными условиями обслуживания и применимым законодательством.</p>
         <p>Благодаря своим возможностям управления базовой инфраструктурой RainYun может технически наблюдать ограниченные метаданные сетевой передачи, включая исходные и целевые IP-адреса, временные метки соединений и объём трафика, в рамках обычных операций инфраструктуры.</p>
         <p>Мы не предоставляем RainYun историю просмотров пользователей, адреса посещаемых веб-сайтов, историю DNS-запросов, расшифрованное содержимое коммуникаций или журналы активности VPN для независимого использования.</p>
         <p>Мы не настраиваем зеркалирование трафика и не уполномочиваем выгрузку журналов VPN-трафика третьим лицам. Любые инфраструктурные операционные журналы, самостоятельно поддерживаемые хостинг-провайдером, регулируются его условиями обслуживания и применимым законодательством.</p>
@@ -1048,15 +1056,15 @@ Curvature Engine International Limited<br>
         <p>Данная версия предлагает гостевой вход и вход по электронной почте. Запросы на вход содержат идентификатор установки, тип платформы и версию приложения; вход по электронной почте дополнительно содержит указанные вами адрес и пароль. При успешном входе сервер возвращает токен доступа, токен обновления, ID устройства и пользовательский ID.</p>
         <p>Выйти можно в настройках. Выход делает недействительным текущий серверный токен, очищает локальный адрес электронной почты и пароль и устанавливает новое гостевое состояние входа. Выход не означает удаление аккаунта.</p>
         <p>Запросить удаление аккаунта можно через предусмотренную в приложении процедуру или по контактным данным ниже. После проверки личности мы удаляем или обезличиваем личную информацию, связанную с аккаунтом, включая адрес электронной почты, учётные данные и записи, связанные с аккаунтом, за исключением случаев, когда законодательство требует сохранения. После удаления аккаунт больше нельзя использовать для входа.</p>
-        <p>Идентификатор установки на уровне устройства может продолжать храниться как анонимный идентификатор устройства, если вы отдельно не попросите его удалить.</p>`,
+        <p>После удаления аккаунта идентификатор установки в iOS Keychain может сохраняться для обеспечения преемственности на уровне устройства. Он больше не будет использоваться для восстановления удалённого аккаунта и обрабатывается отдельно от записей удалённого аккаунта. Вы можете отдельно запросить удаление идентификатора установки.</p>`,
 
       privacyS10: `<h2>10. Уведомления о конфиденциальности и статус согласия</h2>
         <p>Данная версия при первом запуске показывает всплывающее окно Политики конфиденциальности и просит вас прочитать его и выбрать, согласны ли вы. Если вы не согласны, мы не запускаем гостевой вход, проверку версий и загрузку телеметрии, требующие согласия.</p>
         <p>Перед первым VPN-подключением Приложение показывает уведомление о конфиденциальности перед подключением. Если вы не согласны, мы не устанавливаем VPN-подключение.</p>
-        <p>Ваш статус согласия хранится только в локальных настройках устройства и не загружается на сервер. Вы можете связаться с нами, чтобы отозвать согласие; после отзыва мы прекращаем обработку, зависящую от этого согласия.</p>`,
+        <p>Ваш статус согласия хранится только в локальных настройках устройства и не загружается на сервер. Вы можете в любой момент отозвать согласие на необязательную загрузку телеметрии, связавшись с нами по адресу электронной почты ниже. После отзыва Приложение прекращает сбор и загрузку телеметрии, зависящей от вашего согласия. Ранее загруженные записи обрабатываются в соответствии со сроками хранения и процедурами удаления, описанными в настоящей Политике. Телеметрия, уже поставленная в локальную очередь, но ещё не успешно загруженная до отзыва согласия, больше не отправляется.</p>`,
 
       privacyS11: `<h2>11. Список устройств, обратная связь и проверка версий</h2>
-        <p><strong>Список устройств:</strong> чтобы помочь вам просматривать устройства в аккаунте, мы запрашиваем у сервера ID устройства, платформу, модель, версию приложения, статус, время последней активности и признак текущего устройства. В данной версии нет функции удаления отдельного устройства.</p>
+        <p><strong>Список устройств:</strong> чтобы помочь вам просматривать устройства в аккаунте, мы запрашиваем у сервера ID устройства, платформу, модель, версию приложения, статус, время последней активности и признак текущего устройства. Эти записи об устройствах связаны с вашим аккаунтом и используются для отображения и управления устройствами, подключёнными к вашему аккаунту. Они не используются для рекламы или межприложеческого отслеживания. В данной версии нет функции удаления отдельного устройства.</p>
         <p><strong>Обратная связь:</strong> текст на экране обратной связи проверяется и отображается только локально и автоматически не загружается на сервер. Если вы хотите, чтобы мы получили ваш отзыв, используйте контактные данные ниже.</p>
         <p><strong>Проверка версий:</strong> мы обрабатываем версию приложения, номер сборки и тип платформы, чтобы определить необходимость обновления, и можем перенаправить в App Store. Этот процесс не собирает содержимое переписки или действия в браузере.</p>
         <p><strong>Локальные журналы:</strong> локальные журналы хранятся в памяти до 3000 записей и доступны только для просмотра, копирования или очистки на устройстве; автоматическая загрузка не производится.</p>`,
@@ -1098,13 +1106,13 @@ Curvature Engine International Limited<br>
 <li><a href="#s9">Контакты</a></li>`,
 
       termsS1: `<h2>1. Описание сервиса</h2>
-<p>1.1 WhaleSpeed (далее «Сервис») — инструмент оптимизации сетевого подключения, предоставляемый Curvature Engine International Limited, который улучшает качество и стабильность доступа к сети через технологию зашифрованных туннелей.</p>
+<p>1.1 WhaleSpeed (далее «Сервис») — VPN-инструмент оптимизации сетевого подключения, предоставляемый Curvature Engine International Limited, который создаёт защищённый канал через технологию зашифрованных VPN-туннелей, предоставляемую системой, для улучшения качества и стабильности доступа к сети.</p>
 <p>1.2 Сервис предоставляет только сетевые каналы и управление подключением. Мы не несём ответственности за сторонний контент, к которому вы получаете доступ через канал, и предоставление Сервиса не делает нас поставщиком или издателем какого-либо стороннего контента.</p>
 <p>1.3 Из-за состояния сети, устройства, доступности узлов, а также применимого законодательства и нормативных требований, требований регулятора или ограничений политики Сервиса могут возникать сбои подключения, колебания скорости или перебои в работе Сервиса. Мы не обещаем бесперебойную работу, нулевую задержку или полную пригодность для всех сетевых сред.</p>`,
 
       termsS2: `<h2>2. Аккаунты и вход</h2>
 <p>2.1 Данная версия предлагает гостевой вход, а также регистрацию и вход по электронной почте. Адрес электронной почты и пароль, указанные вами при регистрации или входе, передаются по зашифрованному соединению на наш главный сервер управления для аутентификации и управления аккаунтом. Сервер хранит пароль только в виде безопасного хэша, а не в открытом виде; с вашего согласия пароль также может сохраняться в системном Keychain iOS на вашем устройстве для повторного входа. Мы не продаём ваш адрес электронной почты, пароль или связанные данные аккаунта и не передаём их третьим лицам для независимых коммерческих целей. Для предоставления необходимого хостинга серверов и технических услуг соответствующие провайдеры инфраструктуры могут получать доступ к необходимой технической информации в рамках своих обязанностей, однако мы не уполномочиваем их использовать такую информацию в независимых целях.</p>
-<p>2.2 При запуске, если вы не выбираете вход по электронной почте, Приложение автоматически регистрирует или восстанавливает гостевой аккаунт на сервере, используя идентификатор установки устройства, и выдаёт токен доступа. Токен доступа, ID устройства и пользовательский ID хранятся в Keychain устройства для идентификации и поддержания работы сервиса. Удаление приложения не удаляет идентификатор устройства в Keychain, поэтому после переустановки вы снова будете опознаны как тот же гостевой аккаунт.</p>
+<p>2.2 При запуске, если вы не выбираете вход по электронной почте, Приложение автоматически регистрирует или восстанавливает гостевой аккаунт на сервере, используя идентификатор установки устройства (installId), и выдаёт токен доступа. Токен доступа, ID устройства и пользовательский ID хранятся в Keychain устройства для идентификации и поддержания работы сервиса. Сам по себе идентификатор установки не раскрывает прямо вашу реальную личность, но может быть связан с вашим гостевым аккаунтом и соответствующими записями сервиса. Удаление приложения не удаляет идентификатор установки в Keychain, поэтому после переустановки вы снова будете опознаны как тот же гостевой аккаунт.</p>
 <p>2.3 Выйти можно в настройках; после выхода Приложение возвращается к гостевому входу. Запросить удаление аккаунта можно через функцию удаления аккаунта в Приложении или по контактным данным ниже. Удаление аккаунта отличается от выхода: после удаления аккаунт больше нельзя использовать.</p>
 <p>2.4 Вы несёте ответственность за безопасность устройства. Любые убытки, вызванные потерей устройства, джейлбрейком, установкой вредоносного ПО или добровольным раскрытием учётных данных, являются вашей ответственностью.</p>
 <p>2.5 Вы подтверждаете, что устройство и сетевая среда, используемые для доступа к Сервису, находятся в вашем законном владении и используются с разрешения. Если вы используете Сервис от имени организации, вы подтверждаете получение разрешения этой организации.</p>`,
@@ -1139,7 +1147,7 @@ Curvature Engine International Limited<br>
 
       termsS7: `<h2>7. Изменения и прекращение</h2>
 <p>7.1 Мы можем по операционным, техническим или юридическим причинам изменять, приостанавливать или прекращать Сервис целиком или частично и сообщим об этом через уведомления в приложении или на этой странице.</p>
-<p>7.2 Вы можете в любой момент прекратить использование Сервиса, отключиться или выйти в настройках. Удаление приложения не удаляет автоматически идентификатор устройства в Keychain, поэтому после переустановки вы можете быть опознаны как тот же гостевой аккаунт. Если вы хотите полностью удалить идентификатор, свяжитесь с нами по контактным данным ниже.</p>
+<p>7.2 Вы можете в любой момент прекратить использование Сервиса, отключиться или выйти в настройках. Вы также можете запросить удаление аккаунта через предусмотренную в приложении процедуру или запросить удаление аккаунта и идентификатора установки по контактным данным ниже. Удаление приложения не удаляет автоматически идентификатор установки в Keychain, поэтому после переустановки вы можете быть опознаны как тот же гостевой аккаунт. Если вы хотите полностью удалить идентификатор установки в Keychain, свяжитесь с нами по контактным данным ниже.</p>
 <p>7.3 После прекращения Сервиса раздел 5 (Интеллектуальная собственность), раздел 6 (Отказ от ответственности), раздел 8 (Разрешение споров) и другие положения, которые по своей природе должны сохранять силу, остаются действительными.</p>`,
 
       termsS8: `<h2>8. Разрешение споров и прочее</h2>
