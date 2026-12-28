@@ -55,7 +55,11 @@
 
       privacyS1: `<h2>1. 我們收集的資訊</h2>
         <h3>1.1 裝置識別碼</h3>
-        <p>首次啟動時，本應用程式會產生一個隨機安裝識別碼（installId / 裝置 ID）並儲存在系統鑰匙圈中，用於識別裝置、註冊訪客帳號、維持一致的登入體驗以及服務端設定驗證。此安裝識別碼本身不會直接揭示您的真實身份，但會用於識別裝置、註冊或恢復訪客帳號，因此可能與您的訪客帳號及相關服務紀錄建立關聯；在應用程式卸載重裝後仍可能保持不變，除非您要求我們刪除。</p>
+        <p><strong>安裝識別碼與訪客帳號</strong></p>
+        <p>首次啟動時，本應用程式會產生一個唯一的安裝識別碼（installId）並儲存在系統鑰匙圈中，用於識別應用程式的安裝實例，並支援訪客帳號註冊、帳號連續性維護與裝置管理。</p>
+        <p>此安裝識別碼本身不會直接揭示您的真實身份。但在您的訪客帳號存續期間，它可能與您的訪客帳號及相關服務紀錄建立關聯。</p>
+        <p>當您提出帳號註銷時，我們會使相關的使用者 ID（User ID）失效，並移除該使用者 ID 與安裝識別碼之間的關聯。安裝識別碼本身可能基於裝置層級識別與服務連續性而保留，但將不再與已註銷的使用者 ID 建立關聯，也不會用於恢復該已註銷帳號。</p>
+        <p>若您在帳號註銷後以同一電子郵件地址重新註冊，將會建立一個全新的使用者 ID。新帳號會被視為獨立帳號，不會自動恢復已註銷的帳號或其相關紀錄。</p>
         <h3>1.2 帳號與登入資訊</h3>
         <p>本版本提供遊客登入與電子郵件註冊登入。您提交的電子郵件地址與密碼會透過加密連線傳輸至我們的主控伺服器，用於身份驗證與帳號管理。伺服器端僅以安全雜湊（hash）形式保存密碼，不以明文保存；經您同意後，您的登入密碼亦可保存於本機 iOS 系統鑰匙圈，以支援重新登入。我們不會出售您的電子郵件地址、密碼或相關帳號資訊，亦不會將其提供給第三方用於獨立商業目的。為提供必要的伺服器託管與技術服務，相關基礎設施服務商可能在其職責範圍內接觸必要的技術資訊，但我們不會授權其將該等資訊用於獨立目的。登入狀態與電子郵件地址另儲存於裝置本機偏好設定，存取權杖、刷新權杖、使用者 ID 與裝置 ID 儲存於 iOS 系統鑰匙圈。我們不會在日誌中列印密碼、權杖或其他憑證。</p>
         <h3>1.3 網路連線、使用統計與遙測</h3>
@@ -183,7 +187,16 @@
         <p>本版本提供遊客登入與電子郵件登入。登入請求會攜帶安裝識別碼、平台類型與應用程式版本；電子郵件登入另攜帶您輸入的電子郵件地址與密碼。登入成功後，服務端會回傳存取權杖、刷新權杖、裝置 ID 與使用者 ID。</p>
         <p>您可以在設定中登出。登出會使目前服務端令牌失效，清除本機電子郵件與密碼，並重新建立遊客登入狀態。登出不等於帳號註銷。</p>
         <p>您可以依應用程式提供的帳號註銷流程或使用下方聯絡方式提出帳號註銷請求。我們會在驗證身分後刪除或匿名化與帳號相關的個人資料，包括電子郵件地址、登入憑證與帳號關聯紀錄；依法必須保留的紀錄除外。帳號註銷後，該帳號將無法再登入。</p>
-        <p>帳號註銷後，iOS 鑰匙圈中的安裝識別碼可能仍會基於裝置層級延續而保留；它將不再用於恢復已註銷的帳號，並與已註銷帳號的紀錄分開處理。您可以另行要求刪除該安裝識別碼。</p>`,
+        <p><strong>帳號註銷與識別碼保留</strong></p>
+        <p>當帳號註銷請求完成時：</p>
+        <ul>
+          <li>相關的使用者 ID（User ID）將被標記為已註銷、失效。</li>
+          <li>伺服器會移除安裝識別碼與已註銷使用者 ID 之間的關聯。</li>
+          <li>安裝識別碼本身可能基於裝置層級識別與服務連續性而單獨保留。</li>
+          <li>與已註銷帳號相關的帳號資訊與個人資料，將依本政策所述的保留要求進行刪除或處理。</li>
+          <li>以同一電子郵件地址重新註冊將建立新的使用者 ID，不會恢復先前已註銷的帳號。</li>
+        </ul>
+        <p>保留安裝識別碼並不代表已註銷的使用者 ID 或已註銷帳號被重新啟用。</p>`,
 
       privacyS10: `<h2>10. 隱私政策彈窗與同意狀態</h2>
         <p>本版本在首次啟動時顯示隱私政策彈窗，要求您閱讀並選擇同意或不同意。若您不同意，我們不會啟動需要同意的游客登入、版本檢查與遙測上報。</p>
@@ -346,7 +359,11 @@ Curvature Engine International Limited<br>
 
       privacyS1: `<h2>1. Information We Collect</h2>
 <h3>1.1 Device Identifier</h3>
-<p>On first launch, the App generates a random installation identifier (installId / device ID) and stores it in the system Keychain. It is used to identify your device, register a guest account, maintain a consistent sign-in experience and validate server configurations. The installation identifier does not directly reveal your real-world identity. However, it is used to identify your device and register or restore a guest account, and may therefore be associated with your guest account and related service records. It may remain after the App is uninstalled and reinstalled unless you ask us to delete it.</p>
+<p><strong>Installation Identifier and Guest Accounts</strong></p>
+<p>On first launch, the App generates a unique installation identifier (installId) and stores it in the system Keychain to identify an App installation and support guest account registration, account continuity, and device management.</p>
+<p>The installation identifier does not directly reveal your real-world identity. However, while your guest account is active, it may be associated with your guest account and related service records.</p>
+<p>When you request account deletion, we invalidate the associated User ID and remove the association between that User ID and the installation identifier. The installation identifier itself may be retained for device-level identification and service continuity, but it will no longer be associated with the deleted User ID or used to restore that deleted account.</p>
+<p>If you register again using the same email address after account deletion, a new User ID will be created. The new account will be treated as a separate account and will not automatically restore the deleted account or its associated records.</p>
 <h3>1.2 Account and Sign-In Information</h3>
 <p>This version offers guest sign-in and email registration and sign-in. The email address and password you submit are transmitted over an encrypted connection to our main control server for authentication and account management. The server stores your password only as a secure hash, never in plain text; with your consent, your login password may also be stored in the iOS Keychain on your device to support re-sign-in. We do not sell your email address, password or related account information, nor provide it to third parties for independent commercial purposes. To provide necessary server hosting and technical services, relevant infrastructure providers may access necessary technical information within the scope of their duties, but we do not authorize them to use such information for independent purposes. The sign-in status and email address are also stored in local preferences; the access token, refresh token, user ID and device ID are stored in the iOS Keychain. We never print passwords, tokens or credentials in logs.</p>
 <h3>1.3 Network Connections, Usage Statistics and Telemetry</h3>
@@ -476,7 +493,16 @@ Curvature Engine International Limited<br>
 <p>This version offers guest sign-in and email sign-in. Sign-in requests carry the installation identifier, platform type and App version; email sign-in additionally carries the email address and password you enter. On successful sign-in, the server returns an access token, refresh token, device ID and user ID.</p>
 <p>You can sign out in Settings. Sign-out invalidates the current server token, clears the local email address and password, and establishes a new guest sign-in state. Sign-out is not account deletion.</p>
 <p>You may request account deletion through the in-App account deletion flow or using the contact details below. After verifying your identity, we delete or anonymize personal information associated with the account, including the email address, sign-in credentials and account-related records, except where retention is required by law. After account deletion, the account can no longer be used to sign in.</p>
-<p>Following account deletion, the installation identifier in the iOS Keychain may remain for device-level continuity. It will no longer be used to restore the deleted account and will be handled separately from the deleted account records. You may separately request deletion of the installation identifier.</p>`,
+<p><strong>Account Deletion and Identifier Retention</strong></p>
+<p>When an account deletion request is completed:</p>
+<ul>
+<li>The associated User ID is invalidated and marked as deleted.</li>
+<li>The association between the installation identifier and the deleted User ID is removed.</li>
+<li>The installation identifier may be retained separately for device-level identification and service continuity.</li>
+<li>Account information and personal data associated with the deleted account are deleted or handled in accordance with the retention requirements described in this Policy.</li>
+<li>Registering again with the same email address creates a new User ID and does not restore the previously deleted account.</li>
+</ul>
+<p>Retaining the installation identifier does not mean that the deleted User ID or the deleted account is reactivated.</p>`,
 
       privacyS10: `<h2>10. Privacy Popups and Consent Status</h2>
 <p>This version displays a Privacy Policy popup on first launch and asks you to read it and choose whether to agree. If you do not agree, we will not start guest sign-in, version checks or telemetry uploads that require consent.</p>
@@ -636,7 +662,11 @@ Registered address: Hong Kong
 
       privacyS1: `<h2>1. 수집하는 정보</h2>
         <h3>1.1 기기 식별자</h3>
-        <p>최초 실행 시 본 애플리케이션은 무작위 설치 식별자(installId / 기기 ID)를 생성하여 시스템 키체인에 저장합니다. 이는 기기 식별, 게스트 계정 등록, 일관된 로그인 경험 유지 및 서버 설정 검증에 사용됩니다. 설치 식별자 자체는 귀하의 실제 신원을 직접적으로 드러내지 않으나, 기기 식별과 게스트 계정 등록 또는 복원에 사용되므로 귀하의 게스트 계정 및 관련 서비스 기록과 연결될 수 있습니다. 삭제를 요청하지 않는 한 앱을 제거하고 재설치한 후에도 유지될 수 있습니다.</p>
+        <p><strong>설치 식별자와 게스트 계정</strong></p>
+        <p>최초 실행 시 본 애플리케이션은 고유한 설치 식별자(installId)를 생성하여 시스템 키체인에 저장하며, 이는 앱 설치 인스턴스를 식별하고 게스트 계정 등록, 계정 연속성 유지 및 기기 관리를 지원하는 데 사용됩니다.</p>
+        <p>설치 식별자 자체는 귀하의 실제 신원을 직접적으로 드러내지 않습니다. 다만 게스트 계정이 활성 상태인 동안에는 귀하의 게스트 계정 및 관련 서비스 기록과 연결될 수 있습니다.</p>
+        <p>계정 삭제를 요청하시면 당사는 연결된 사용자 ID(User ID)를 무효화하고 해당 사용자 ID와 설치 식별자 간의 연결을 해제합니다. 설치 식별자 자체는 기기 수준 식별과 서비스 연속성을 위해 보존될 수 있으나, 삭제된 사용자 ID와 더 이상 연결되지 않으며 해당 삭제된 계정을 복원하는 데 사용되지 않습니다.</p>
+        <p>계정 삭제 후 동일한 이메일 주소로 다시 가입하시면 새로운 사용자 ID가 생성됩니다. 새 계정은 별도의 계정으로 처리되며 삭제된 계정이나 그 관련 기록을 자동으로 복원하지 않습니다.</p>
         <h3>1.2 계정 및 로그인 정보</h3>
         <p>본 버전은 게스트 로그인과 이메일 등록 및 로그인을 제공합니다. 제출하신 이메일 주소와 비밀번호는 암호화된 연결을 통해 주 제어 서버로 전송되어 인증 및 계정 관리에 사용됩니다. 서버에서는 비밀번호를 안전한 해시(hash) 형태로만 저장하며 평문으로 저장하지 않습니다. 귀하의 동의가 있는 경우에만 로그인 비밀번호가 기기의 iOS 시스템 키체인에도 저장되어 재로그인을 지원할 수 있습니다. 당사는 귀하의 이메일 주소, 비밀번호 또는 관련 계정 정보를 판매하지 않으며, 독립적 상업 목적으로 제3자에게 제공하지 않습니다. 필요한 서버 호스팅 및 기술 서비스를 제공하기 위해 관련 인프라 서비스 제공자가 자신의 의무 범위 내에서 필요한 기술 정보에 접근할 수 있으나, 당사는 해당 정보를 독립적 목적으로 사용하도록 권한을 부여하지 않습니다. 로그인 상태와 이메일 주소는 기기 로컬 환경설정에 저장되며, 액세스 토큰, 리프레시 토큰, 사용자 ID 및 기기 ID는 iOS 시스템 키체인에 저장됩니다. 당사는 로그에 비밀번호, 토큰 또는 자격 증명을 출력하지 않습니다.</p>
         <h3>1.3 네트워크 연결, 사용 통계 및 원격 측정</h3>
@@ -766,7 +796,16 @@ Registered address: Hong Kong
         <p>본 버전은 게스트 로그인과 이메일 로그인을 제공합니다. 로그인 요청에는 설치 식별자, 플랫폼 유형 및 앱 버전이 포함되며 이메일 로그인에는 입력하신 이메일 주소와 비밀번호가 추가로 포함됩니다. 로그인이 성공하면 서버는 액세스 토큰, 리프레시 토큰, 기기 ID 및 사용자 ID를 반환합니다.</p>
         <p>설정에서 로그아웃할 수 있습니다. 로그아웃은 현재 서버 토큰을 무효화하고 로컬 이메일과 비밀번호를 지운 뒤 새 게스트 로그인 상태를 설정합니다. 로그아웃은 계정 탈퇴와 다릅니다.</p>
         <p>앱에서 제공하는 계정 탈퇴 절차나 아래 연락처를 통해 계정 탈퇴를 요청할 수 있습니다. 당사는 신원을 확인한 후 관련 법률이 보관을 요구하는 기록을 제외하고 이메일 주소, 로그인 자격 증명 및 계정 관련 기록을 포함한 계정 관련 개인 정보를 삭제하거나 익명화합니다. 계정 탈퇴 후에는 해당 계정으로 다시 로그인할 수 없습니다.</p>
-        <p>계정 탈퇴 후에도 iOS 키체인의 설치 식별자는 기기 수준의 연속성을 위해 남아 있을 수 있습니다. 해당 식별자는 탈퇴한 계정을 복원하는 데 더 이상 사용되지 않으며 탈퇴한 계정 기록과 별도로 처리됩니다. 설치 식별자 삭제는 별도로 요청하실 수 있습니다.</p>`,
+        <p><strong>계정 탈퇴와 식별자 보존</strong></p>
+        <p>계정 탈퇴 요청이 완료되면:</p>
+        <ul>
+          <li>연결된 사용자 ID(User ID)는 무효화되고 삭제된 것으로 표시됩니다.</li>
+          <li>설치 식별자와 삭제된 사용자 ID 간의 연결이 해제됩니다.</li>
+          <li>설치 식별자 자체는 기기 수준 식별과 서비스 연속성을 위해 별도로 보존될 수 있습니다.</li>
+          <li>삭제된 계정과 관련된 계정 정보 및 개인 데이터는 본 정책에 명시된 보관 요구사항에 따라 삭제되거나 처리됩니다.</li>
+          <li>동일한 이메일 주소로 다시 가입하시면 새로운 사용자 ID가 생성되며 이전에 삭제된 계정을 복원하지 않습니다.</li>
+        </ul>
+        <p>설치 식별자를 보존한다고 해서 삭제된 사용자 ID 또는 삭제된 계정이 재활성화되는 것은 아닙니다.</p>`,
 
       privacyS10: `<h2>10. 개인정보 팝업 및 동의 상태</h2>
         <p>본 버전은 최초 실행 시 개인정보 처리방침 팝업을 표시하여 읽고 동의 여부를 선택하도록 합니다. 동의하지 않으시면 동의가 필요한 게스트 로그인, 버전 확인 및 원격 측정 업로드를 시작하지 않습니다.</p>
@@ -926,7 +965,11 @@ Curvature Engine International Limited<br>
 
       privacyS1: `<h2>1. Какие данные мы собираем</h2>
         <h3>1.1 Идентификатор устройства</h3>
-        <p>При первом запуске Приложение создаёт случайный идентификатор установки (installId / ID устройства) и сохраняет его в системном хранилище Keychain. Он используется для идентификации устройства, регистрации гостевого аккаунта, поддержания согласованного входа и проверки серверных настроек. Сам по себе идентификатор установки не раскрывает прямо вашу реальную личность. Однако он используется для идентификации устройства, регистрации или восстановления гостевого аккаунта и поэтому может быть связан с вашим гостевым аккаунтом и соответствующими записями сервиса. Он может сохраняться после удаления и переустановки приложения, если вы не попросите его удалить.</p>
+        <p><strong>Идентификатор установки и гостевые аккаунты</strong></p>
+        <p>При первом запуске Приложение создаёт уникальный идентификатор установки (installId) и сохраняет его в системном хранилище Keychain для идентификации экземпляра установки приложения, регистрации гостевого аккаунта, поддержания преемственности аккаунта и управления устройствами.</p>
+        <p>Сам по себе идентификатор установки не раскрывает прямо вашу реальную личность. Однако, пока ваш гостевой аккаунт активен, он может быть связан с вашим гостевым аккаунтом и соответствующими записями сервиса.</p>
+        <p>Когда вы запрашиваете удаление аккаунта, мы делаем связанный User ID недействительным и удаляем связь между этим User ID и идентификатором установки. Сам идентификатор установки может сохраняться для идентификации на уровне устройства и преемственности сервиса, но он больше не будет связан с удалённым User ID и не будет использоваться для восстановления удалённого аккаунта.</p>
+        <p>Если после удаления аккаунта вы повторно зарегистрируетесь с тем же адресом электронной почты, будет создан новый User ID. Новый аккаунт будет рассматриваться как отдельный и не будет автоматически восстанавливать удалённый аккаунт или связанные с ним записи.</p>
         <h3>1.2 Данные аккаунта и входа</h3>
         <p>Данная версия предлагает гостевой вход, а также регистрацию и вход по электронной почте. Указанные вами адрес электронной почты и пароль передаются по зашифрованному соединению на наш главный сервер управления для аутентификации и управления аккаунтом. Сервер хранит пароль только в виде безопасного хэша, а не в открытом виде; с вашего согласия пароль также может сохраняться в системном Keychain iOS на вашем устройстве для повторного входа. Мы не продаём ваш адрес электронной почты, пароль или связанные данные аккаунта и не передаём их третьим лицам для независимых коммерческих целей. Для предоставления необходимого хостинга серверов и технических услуг соответствующие провайдеры инфраструктуры могут получать доступ к необходимой технической информации в рамках своих обязанностей, однако мы не уполномочиваем их использовать такую информацию в независимых целях. Статус входа и адрес электронной почты хранятся в локальных настройках устройства, а токен доступа, токен обновления, пользовательский ID и ID устройства — в системном Keychain iOS. Мы никогда не выводим пароли, токены или учётные данные в журналы.</p>
         <h3>1.3 Сетевые подключения, статистика использования и телеметрия</h3>
@@ -1056,7 +1099,16 @@ Curvature Engine International Limited<br>
         <p>Данная версия предлагает гостевой вход и вход по электронной почте. Запросы на вход содержат идентификатор установки, тип платформы и версию приложения; вход по электронной почте дополнительно содержит указанные вами адрес и пароль. При успешном входе сервер возвращает токен доступа, токен обновления, ID устройства и пользовательский ID.</p>
         <p>Выйти можно в настройках. Выход делает недействительным текущий серверный токен, очищает локальный адрес электронной почты и пароль и устанавливает новое гостевое состояние входа. Выход не означает удаление аккаунта.</p>
         <p>Запросить удаление аккаунта можно через предусмотренную в приложении процедуру или по контактным данным ниже. После проверки личности мы удаляем или обезличиваем личную информацию, связанную с аккаунтом, включая адрес электронной почты, учётные данные и записи, связанные с аккаунтом, за исключением случаев, когда законодательство требует сохранения. После удаления аккаунт больше нельзя использовать для входа.</p>
-        <p>После удаления аккаунта идентификатор установки в iOS Keychain может сохраняться для обеспечения преемственности на уровне устройства. Он больше не будет использоваться для восстановления удалённого аккаунта и обрабатывается отдельно от записей удалённого аккаунта. Вы можете отдельно запросить удаление идентификатора установки.</p>`,
+        <p><strong>Удаление аккаунта и сохранение идентификатора</strong></p>
+        <p>Когда запрос на удаление аккаунта выполнен:</p>
+        <ul>
+          <li>Связанный User ID делается недействительным и помечается как удалённый.</li>
+          <li>Удаляется связь между идентификатором установки и удалённым User ID.</li>
+          <li>Идентификатор установки может сохраняться отдельно для идентификации на уровне устройства и преемственности сервиса.</li>
+          <li>Информация об аккаунте и персональные данные, связанные с удалённым аккаунтом, удаляются или обрабатываются в соответствии с требованиями к хранению, описанными в настоящей Политике.</li>
+          <li>Повторная регистрация с тем же адресом электронной почты создаёт новый User ID и не восстанавливает ранее удалённый аккаунт.</li>
+        </ul>
+        <p>Сохранение идентификатора установки не означает, что удалённый User ID или удалённый аккаунт повторно активированы.</p>`,
 
       privacyS10: `<h2>10. Уведомления о конфиденциальности и статус согласия</h2>
         <p>Данная версия при первом запуске показывает всплывающее окно Политики конфиденциальности и просит вас прочитать его и выбрать, согласны ли вы. Если вы не согласны, мы не запускаем гостевой вход, проверку версий и загрузку телеметрии, требующие согласия.</p>
