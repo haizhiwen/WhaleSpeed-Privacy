@@ -60,6 +60,7 @@
         <p>本版本提供遊客登入與電子郵件註冊登入。您提交的電子郵件地址與密碼會透過加密連線傳輸至我們的主控伺服器，用於身份驗證與帳號管理。伺服器端僅以安全雜湊（hash）形式保存密碼，不以明文保存；經您同意後，您的登入密碼亦可保存於本機 iOS 系統鑰匙圈，以支援重新登入。我們不會出售您的電子郵件地址、密碼或相關帳號資訊，亦不會將其提供給第三方用於獨立商業目的。為提供必要的伺服器託管與技術服務，相關基礎設施服務商可能在其職責範圍內接觸必要的技術資訊，但我們不會授權其將該等資訊用於獨立目的。登入狀態與電子郵件地址另儲存於裝置本機偏好設定，存取權杖、刷新權杖、使用者 ID 與裝置 ID 儲存於 iOS 系統鑰匙圈。我們不會在日誌中列印密碼、權杖或其他憑證。</p>
         <h3>1.3 網路連線、使用統計與遙測</h3>
         <p>為提供線路選擇、用量統計與服務品質監控，本應用程式會在本機記錄連線時刻、斷開時刻、使用時長、所選伺服器節點、協定類型、連線狀態與流量統計。部分去識別化的連線品質統計會在您同意後上傳至我們的服務端，包括統計時間窗口、節點標識、協定、連線成功或失敗、握手延遲、往返延遲、斷線次數、錯誤代碼、上行與下行位元組數。</p>
+        <p>這些技術統計資料僅用於連線效能監控、服務診斷與營運維護。不包含瀏覽歷史、造訪的網站地址、DNS 查詢內容，或解密後的通訊內容。</p>
         <h3>1.4 服務端下發的設定資訊</h3>
         <p>本應用程式會從服務端取得客戶端設定（包含服務節點位址、連接埠、協定類型等），並在本地驗證簽章與完整性後使用。設定內容不在本頁面公開，也不包含您的個人身分資訊。</p>
         <h3>1.5 同意狀態與本機偏好</h3>
@@ -73,7 +74,10 @@
             <tr><td>DNS 查詢內容</td><td>不記錄</td><td>不適用</td></tr>
             <tr><td>解密後的通訊內容</td><td>不收集、不保存</td><td>不適用</td></tr>
             <tr><td>登入憑證與帳號識別碼</td><td>Keychain / 本機偏好設定</td><td>登出、註銷或憑證失效時清理</td></tr>
-            <tr><td>VPN 連線統計</td><td>本機儲存；有限去識別化遙測上傳</td><td>依本政策所述期限</td></tr>
+            <tr><td>VPN 連線狀態</td><td>本機記錄</td><td>依本政策所述期限</td></tr>
+            <tr><td>連線時間、時長</td><td>本機記錄</td><td>依本政策所述期限</td></tr>
+            <tr><td>節點、協定、延遲</td><td>本機記錄，部分遙測經同意後上傳</td><td>依本政策所述期限</td></tr>
+            <tr><td>上下行流量統計</td><td>本機記錄，部分統計經同意後上傳</td><td>依本政策所述期限</td></tr>
             <tr><td>技術診斷資料（IP /24 網段及路徑去重）</td><td>去識別化處理</td><td>最多 30 天</td></tr>
             <tr><td>遙測明細</td><td>技術運行統計</td><td>最多 7 天</td></tr>
             <tr><td>遙測彙總</td><td>聚合統計</td><td>最多 90 天</td></tr>
@@ -149,19 +153,23 @@
         <p>技術紀錄會依上述保留期限刪除或到期，但適用法律另有要求者除外。</p>`,
 
       privacyS7: `<h2>7. 基礎設施與雲端託管</h2>
-        <p>我們的 VPN 服務使用雲端基礎設施來操作控制面服務與 VPN 伺服器節點。</p>
-        <p>控制面：雨云（RainYun，廣州潤雨科技有限公司）KVM 雲端主機，位於美國洛杉磯。</p>
-        <p>VPN 節點：雨云（RainYun，廣州潤雨科技有限公司）KVM 雲端主機，位於日本東京與韓國。</p>
-        <p>RainYun 提供虛擬機器託管與網路連線基礎設施。其不參與我們的 VPN 服務營運、使用者驗證、VPN 商業邏輯，亦不管理使用者帳號與憑證。</p>
-        <p>作為底層基礎設施提供者，RainYun 可能對虛擬機器環境及底層網路具備技術層級的管理能力。在網路基礎設施層級，特定傳輸中繼資料（例如外部連線的來源與目的 IP、連線時間與流量）在技術上可能被觀察到。</p>
-        <p>VPN 隧道在使用者裝置與 VPN 伺服器之間採用加密傳輸。RainYun 作為底層基礎設施提供者，可能具備虛擬機器及底層網路的技術管理能力。我們不授權其檢查、擷取或使用解密後的使用者通訊內容，亦未設定流量鏡像或第三方 VPN 流量日誌匯出。基礎設施提供者在技術上可能接觸的資料範圍，仍受其基礎設施管理能力及實際運作環境限制。</p>
-        <p>託管服務商自身的平台與基礎設施維運日誌，依其服務條款及適用法律管理。</p>
-        <p>我們設定自身系統以最小化資料收集與保留。我們不會故意在 VPN 伺服器上保存使用者的瀏覽活動、造訪的網站地址或通訊內容。</p>`,
+        <p>WhaleSpeed 使用雲端基礎設施來操作控制面服務與 VPN 伺服器節點。</p>
+        <p>控制面基礎設施：雨云（RainYun，廣州潤雨科技有限公司）KVM 雲端主機，位於美國加州洛杉磯。</p>
+        <p>VPN 伺服器基礎設施：雨云（RainYun，廣州潤雨科技有限公司）KVM 雲端主機，位於德國。</p>
+        <p>RainYun 為我們的控制面服務與 VPN 伺服器節點提供虛擬機器託管與網路連線基礎設施。</p>
+        <p>RainYun 僅作為我們的基礎設施託管與網路連線提供者。其不參與 WhaleSpeed 的 VPN 服務營運、使用者驗證或應用程式層級的商業邏輯，亦不管理使用者的應用程式帳號或憑證。</p>
+        <p>作為底層基礎設施提供者，RainYun 可能對虛擬機器環境及底層網路基礎設施具備技術層級的管理能力。在正常網路運作期間，特定網路傳輸中繼資料（例如來源與目的 IP 位址、連線時間戳記與流量）在技術上可能被觀察到。</p>
+        <p>VPN 流量透過使用者裝置與 VPN 伺服器之間的加密隧道傳輸。我們不授權 RainYun 檢查、擷取或使用解密後的使用者通訊。我們未設定流量鏡像或第三方 VPN 流量日誌匯出。</p>
+        <p>託管服務商維護的基礎設施與平台維運日誌，依其自身服務條款及適用法律管理。</p>
+        <p>我們設定自身系統以最小化資料收集與保留。我們不會故意在 VPN 伺服器上保存使用者的瀏覽歷史、造訪的網站地址、DNS 查詢歷史或通訊內容。</p>`,
 
       privacyS8: `<h2>8. 第三方資料共享</h2>
         <p>我們不出售使用者資料，亦不將使用者資料提供給第三方用於獨立廣告、行銷或其他獨立商業目的。雲端服務供應商依基礎設施託管職責處理必要的技術資訊。我們不允許任何第三方將資料用於其自身獨立目的，第三方基礎設施提供者不會因託管關係取得為其自身目的使用使用者資料的授權。</p>
-        <p>雨云（RainYun，廣州潤雨科技有限公司）僅依合約託管安排作為我們的雲端基礎設施提供者，其角色僅限於提供虛擬機器託管與網路連線基礎設施。我們不會向其提供使用者瀏覽歷史、造訪的網站地址、DNS 查詢紀錄、解密後的通訊內容，或可供其獨立使用使用者資料的 VPN 存取日誌。</p>
-        <p>我們體認到，作為底層基礎設施營運者，該服務商可能因基礎設施管理能力及實際運作環境，在技術上接觸有限的網路傳輸中繼資料，如第 7 章所述。此等技術接觸並非我們授權其為任何獨立目的使用或揭露使用者資料。我們不設定或授權流量鏡像、第三方 VPN 流量日誌匯出，亦不授權其將相關資訊用於或揭露於獨立目的。依法必須揭露時，我們僅向有權機關揭露，且揭露範圍以法律要求為限。</p>
+        <p>雨云（RainYun，廣州潤雨科技有限公司）是我們的雲端基礎設施提供者，同時負責託管於美國洛杉磯的控制面服務與託管於德國的 VPN 伺服器節點。</p>
+        <p>RainYun 僅提供虛擬機器託管與網路連線基礎設施。我們不授權其將使用者資料用於其自身獨立的廣告、行銷或商業目的。</p>
+        <p>由於其底層基礎設施管理能力，RainYun 在正常基礎設施運作期間，技術上可能觀察到有限的網路傳輸中繼資料，包括來源與目的 IP 位址、連線時間戳記與流量。</p>
+        <p>我們不會向 RainYun 提供使用者的瀏覽歷史、造訪的網站地址、DNS 查詢歷史、解密後的通訊內容或 VPN 活動日誌，供其獨立使用。</p>
+        <p>我們不設定流量鏡像，亦不授權第三方匯出 VPN 流量日誌。託管服務商自行維護的任何基礎設施維運日誌，依其服務條款及適用法律管理。</p>
         <p>本版本不包含第三方廣告 SDK，不啟用 IDFA、廣告追蹤或跨應用程式追蹤。我們不會出售您的個人資訊，亦不會將您的資訊提供給第三方用於獨立廣告、行銷或其他獨立商業目的。</p>`,
 
       privacyS9: `<h2>9. 帳號登入、登出與註銷</h2>
@@ -336,6 +344,7 @@ Curvature Engine International Limited<br>
 <p>This version offers guest sign-in and email registration and sign-in. The email address and password you submit are transmitted over an encrypted connection to our main control server for authentication and account management. The server stores your password only as a secure hash, never in plain text; with your consent, your login password may also be stored in the iOS Keychain on your device to support re-sign-in. We do not sell your email address, password or related account information, nor provide it to third parties for independent commercial purposes. To provide necessary server hosting and technical services, relevant infrastructure providers may access necessary technical information within the scope of their duties, but we do not authorize them to use such information for independent purposes. The sign-in status and email address are also stored in local preferences; the access token, refresh token, user ID and device ID are stored in the iOS Keychain. We never print passwords, tokens or credentials in logs.</p>
 <h3>1.3 Network Connections, Usage Statistics and Telemetry</h3>
 <p>To provide server selection, usage statistics and service-quality monitoring, the App records locally: connection time, disconnection time, usage duration, selected server node, protocol type, connection status and traffic statistics. With your consent, limited de-identified connection-quality statistics are uploaded to our servers, including the statistics window, node identifier, protocol, connection success or failure, handshake latency, round-trip latency, disconnects, error codes, and bytes uploaded and downloaded.</p>
+<p>These technical statistics are used solely for connection performance monitoring, service diagnostics, and operational maintenance. They do not include browsing history, visited website addresses, DNS query contents, or decrypted communication content.</p>
 <h3>1.4 Configuration Information Delivered by the Server</h3>
 <p>The App retrieves client configurations from the server (including server addresses, ports and protocol types) and uses them only after verifying the signature and integrity locally. The configurations are not published on this page and do not contain your personal identification information.</p>
 <h3>1.5 Consent Status and Local Preferences</h3>
@@ -349,7 +358,10 @@ Curvature Engine International Limited<br>
 <tr><td>DNS query contents</td><td>Not recorded</td><td>Not applicable</td></tr>
 <tr><td>Decrypted communication contents</td><td>Not collected or stored</td><td>Not applicable</td></tr>
 <tr><td>Sign-in credentials and account identifiers</td><td>Keychain / local preferences</td><td>Cleared on sign-out, deletion or credential expiration</td></tr>
-<tr><td>VPN connection statistics</td><td>Stored locally; limited de-identified telemetry uploaded</td><td>As described in this Policy</td></tr>
+<tr><td>VPN connection status</td><td>Recorded locally</td><td>As described in this Policy</td></tr>
+<tr><td>Connection time and duration</td><td>Recorded locally</td><td>As described in this Policy</td></tr>
+<tr><td>Node, protocol and latency</td><td>Recorded locally; limited telemetry uploaded with consent</td><td>As described in this Policy</td></tr>
+<tr><td>Upload and download traffic</td><td>Recorded locally; limited statistics uploaded with consent</td><td>As described in this Policy</td></tr>
 <tr><td>Technical diagnostic data (IP /24 subnet and path deduplicated)</td><td>De-identified</td><td>Up to 30 days</td></tr>
 <tr><td>Detailed telemetry</td><td>Technical operational statistics</td><td>Up to 7 days</td></tr>
 <tr><td>Aggregated telemetry</td><td>Aggregated statistics</td><td>Up to 90 days</td></tr>
@@ -425,19 +437,25 @@ Curvature Engine International Limited<br>
 <p>Technical records are deleted or expire in accordance with the retention periods described above, subject to applicable legal requirements.</p>`,
 
       privacyS7: `<h2>7. Infrastructure and Cloud Hosting</h2>
-<p>Our VPN service uses cloud infrastructure to operate its control-plane services and VPN server nodes.</p>
-<p>Control plane: RainYun (Guangzhou Runyu Technology Co., Ltd.) KVM virtual machines in Los Angeles, United States.</p>
-<p>VPN nodes: RainYun (Guangzhou Runyu Technology Co., Ltd.) KVM virtual machines in Tokyo, Japan, and South Korea.</p>
-<p>RainYun provides virtual machine hosting and network connectivity infrastructure. It does not participate in our VPN service operations, user authentication, VPN business logic, or the management of user accounts and credentials.</p>
-<p>As the underlying infrastructure provider, RainYun may possess technical infrastructure-level administrative capabilities over the virtual machine environment and underlying network. At the network infrastructure level, certain transmission metadata, such as outer connection source and destination IP addresses, connection timing, and traffic volume, may be technically observable.</p>
-<p>The VPN tunnel uses encrypted transmission between the user's device and the VPN server. RainYun, as the underlying infrastructure provider, may possess technical administrative capabilities over virtual machines and the underlying network. We do not authorize it to inspect, capture, or use decrypted user communications, and we do not enable traffic mirroring or third-party VPN traffic log export. The scope of data that the infrastructure provider may technically access remains subject to its infrastructure administration capabilities and the actual operating environment.</p>
-<p>The hosting provider's own platform and infrastructure operational logs are managed in accordance with its service terms and applicable laws.</p>
-<p>We configure our own systems to minimize data collection and retention. We do not intentionally store users' browsing activities, visited website addresses, or communication contents on our VPN servers.</p>`,
+<p>WhaleSpeed uses cloud infrastructure to operate its control-plane services and VPN server nodes.</p>
+<p><strong>Control-plane infrastructure:</strong></p>
+<p>RainYun (Guangzhou Runyu Technology Co., Ltd.) KVM cloud servers located in Los Angeles, California, United States.</p>
+<p><strong>VPN server infrastructure:</strong></p>
+<p>RainYun (Guangzhou Runyu Technology Co., Ltd.) KVM cloud servers located in Germany.</p>
+<p>RainYun provides virtual machine hosting and network connectivity infrastructure for both our control-plane services and VPN server nodes.</p>
+<p>RainYun acts solely as our infrastructure hosting and network connectivity provider. It does not participate in WhaleSpeed's VPN service operations, user authentication, or application-level business logic, and it does not manage users' application accounts or credentials.</p>
+<p>As an underlying infrastructure provider, RainYun may have technical administrative capabilities over the virtual machine environment and underlying network infrastructure. Certain network transmission metadata, such as source and destination IP addresses, connection timestamps, and traffic volume, may be technically observable at the infrastructure level during normal network operations.</p>
+<p>VPN traffic is transmitted through an encrypted tunnel between the user's device and the VPN server. We do not authorize RainYun to inspect, collect, or use decrypted user communications. We have not configured traffic mirroring or third-party VPN traffic log exports.</p>
+<p>Infrastructure and platform operational logs maintained by the hosting provider are governed by its own service terms and applicable laws.</p>
+<p>We configure our own systems to minimize data collection and retention. We do not intentionally retain users' browsing history, visited website addresses, DNS query history, or communication contents on our VPN servers.</p>`,
 
       privacyS8: `<h2>8. Third-Party Data Sharing</h2>
 <p>We do not sell user data, and we do not provide user data to third parties for independent advertising, marketing, or other independent commercial purposes. Cloud providers process necessary technical information in accordance with their infrastructure hosting duties. We do not permit any third party to use data for its own independent purposes; a third-party infrastructure provider does not obtain authorization to use user data for its own purposes merely by virtue of a hosting relationship.</p>
-<p>RainYun (Guangzhou Runyu Technology Co., Ltd.) acts solely as our cloud infrastructure hosting provider under a contractual hosting arrangement. Its role is limited to providing virtual machine hosting and network connectivity infrastructure. We do not provide it with users' browsing history, visited website addresses, DNS query records, decrypted communication contents, or VPN access logs that would enable independent use of user data.</p>
-<p>We acknowledge that, as the underlying infrastructure operator, the provider may technically access limited network transmission metadata due to its infrastructure administration capabilities and actual operating environment, as described in Section 7. Such technical access is not an authorization by us for the provider to use or disclose user data for any independent purpose. We do not configure or authorize traffic mirroring, third-party VPN traffic log export, or any independent use or disclosure of such information by the provider. Where disclosure is required by applicable law, we disclose only to competent authorities and only to the extent required by law.</p>
+<p>RainYun (Guangzhou Runyu Technology Co., Ltd.) is our cloud infrastructure provider for both the control-plane services hosted in Los Angeles, United States, and the VPN server nodes hosted in Germany.</p>
+<p>RainYun provides virtual machine hosting and network connectivity infrastructure only. It is not authorized to use user information for its own independent advertising, marketing, or commercial purposes.</p>
+<p>Due to its underlying infrastructure management capabilities, RainYun may technically observe limited network transmission metadata, including source and destination IP addresses, connection timestamps, and traffic volume, as part of normal infrastructure operations.</p>
+<p>We do not provide RainYun with users' browsing history, visited website addresses, DNS query history, decrypted communication contents, or VPN activity logs for independent use.</p>
+<p>We do not configure traffic mirroring or authorize third-party VPN traffic log exports. Any infrastructure operational logs independently maintained by the hosting provider are subject to its service terms and applicable laws.</p>
 <p>This version contains no third-party advertising SDK and does not enable IDFA, advertising tracking or cross-app tracking. We do not sell your personal information, and we do not provide your information to third parties for independent advertising, marketing, or other independent commercial purposes.</p>`,
 
       privacyS9: `<h2>9. Sign-In, Sign-Out and Account Deletion</h2>
@@ -609,6 +627,7 @@ Registered address: Hong Kong
         <p>본 버전은 게스트 로그인과 이메일 등록 및 로그인을 제공합니다. 제출하신 이메일 주소와 비밀번호는 암호화된 연결을 통해 주 제어 서버로 전송되어 인증 및 계정 관리에 사용됩니다. 서버에서는 비밀번호를 안전한 해시(hash) 형태로만 저장하며 평문으로 저장하지 않습니다. 귀하의 동의가 있는 경우에만 로그인 비밀번호가 기기의 iOS 시스템 키체인에도 저장되어 재로그인을 지원할 수 있습니다. 당사는 귀하의 이메일 주소, 비밀번호 또는 관련 계정 정보를 판매하지 않으며, 독립적 상업 목적으로 제3자에게 제공하지 않습니다. 필요한 서버 호스팅 및 기술 서비스를 제공하기 위해 관련 인프라 서비스 제공자가 자신의 의무 범위 내에서 필요한 기술 정보에 접근할 수 있으나, 당사는 해당 정보를 독립적 목적으로 사용하도록 권한을 부여하지 않습니다. 로그인 상태와 이메일 주소는 기기 로컬 환경설정에 저장되며, 액세스 토큰, 리프레시 토큰, 사용자 ID 및 기기 ID는 iOS 시스템 키체인에 저장됩니다. 당사는 로그에 비밀번호, 토큰 또는 자격 증명을 출력하지 않습니다.</p>
         <h3>1.3 네트워크 연결, 사용 통계 및 원격 측정</h3>
         <p>노드 선택, 사용 통계 및 서비스 품질 모니터링을 제공하기 위해 본 애플리케이션은 연결 시각, 연결 해제 시각, 사용 시간, 선택한 서버 노드, 프로토콜 유형, 연결 상태 및 트래픽 통계를 로컬에 기록합니다. 귀하의 동의를 받은 경우에만 제한적인 비식별화 연결 품질 통계가 서버로 업로드되며, 여기에는 통계 시간 구간, 노드 식별자, 프로토콜, 연결 성공 또는 실패, 핸드셰이크 지연, 왕복 지연, 연결 끊김 횟수, 오류 코드 및 업로드/다운로드 바이트 수가 포함됩니다.</p>
+        <p>이러한 기술 통계는 오직 연결 성능 모니터링, 서비스 진단 및 운영 유지보수에만 사용됩니다. 브라우징 기록, 방문한 웹사이트 주소, DNS 조회 내용 또는 복호화된 통신 내용은 포함되지 않습니다.</p>
         <h3>1.4 서버에서 전달하는 설정 정보</h3>
         <p>본 애플리케이션은 서버로부터 클라이언트 설정(서버 주소, 포트, 프로토콜 유형 등)을 가져와 로컬에서 서명과 무결성을 검증한 후에만 사용합니다. 설정 내용은 본 페이지에 공개되지 않으며 귀하의 개인 신상 정보를 포함하지 않습니다.</p>
         <h3>1.5 동의 상태 및 로컬 환경설정</h3>
@@ -622,7 +641,10 @@ Registered address: Hong Kong
             <tr><td>DNS 조회 내용</td><td>기록하지 않음</td><td>해당 없음</td></tr>
             <tr><td>복호화된 통신 내용</td><td>수집·보관하지 않음</td><td>해당 없음</td></tr>
             <tr><td>로그인 자격 증명 및 계정 식별자</td><td>키체인 / 로컬 환경설정</td><td>로그아웃, 탈퇴 또는 자격 증명 만료 시 삭제</td></tr>
-            <tr><td>VPN 연결 통계</td><td>로컬 저장; 제한적 비식별 원격 측정 업로드</td><td>본 정책에 명시된 기간</td></tr>
+            <tr><td>VPN 연결 상태</td><td>로컬 기록</td><td>본 정책에 명시된 기간</td></tr>
+            <tr><td>연결 시각 및 시간</td><td>로컬 기록</td><td>본 정책에 명시된 기간</td></tr>
+            <tr><td>노드, 프로토콜 및 지연</td><td>로컬 기록, 동의 후 제한적 원격 측정 업로드</td><td>본 정책에 명시된 기간</td></tr>
+            <tr><td>업로드/다운로드 트래픽</td><td>로컬 기록, 동의 후 제한적 통계 업로드</td><td>본 정책에 명시된 기간</td></tr>
             <tr><td>기술 진단 데이터(IP /24 서브넷 및 경로 중복 제거)</td><td>비식별화 처리</td><td>최대 30일</td></tr>
             <tr><td>원격 측정 상세</td><td>기술 운영 통계</td><td>최대 7일</td></tr>
             <tr><td>원격 측정 집계</td><td>집계 통계</td><td>최대 90일</td></tr>
@@ -698,19 +720,25 @@ Registered address: Hong Kong
         <p>기술 기록은 위 보관 기간에 따라 삭제되거나 만료되며, 관련 법률이 달리 요구하는 경우는 예외입니다.</p>`,
 
       privacyS7: `<h2>7. 인프라 및 클라우드 호스팅</h2>
-        <p>당사의 VPN 서비스는 클라우드 인프라를 사용하여 제어 평면 서비스와 VPN 서버 노드를 운영합니다.</p>
-        <p>제어 평면: 미국 로스앤젤레스에 있는 RainYun(광저우룬위과기유한공사) KVM 클라우드 호스트.</p>
-        <p>VPN 노드: 일본 도쿄와 한국에 있는 RainYun(광저우룬위과기유한공사) KVM 클라우드 호스트.</p>
-        <p>RainYun은 가상 머신 호스팅과 네트워크 연결 인프라를 제공합니다. 이 회사는 당사 VPN 서비스 운영, 사용자 인증, VPN 비즈니스 로직 또는 사용자 계정과 자격 증명 관리에 관여하지 않습니다.</p>
-        <p>기반 인프라 제공자로서 RainYun은 가상 머신 환경과 기반 네트워크에 대해 기술적인 관리 권한을 가질 수 있습니다. 네트워크 인프라 수준에서 외부 연결의 출발지·목적지 IP, 연결 시각 및 트래픽량과 같은 특정 전송 메타데이터가 기술적으로 관찰될 수 있습니다.</p>
-        <p>VPN 터널은 사용자 기기와 VPN 서버 간에 암호화된 전송을 사용합니다. RainYun은 기반 인프라 제공자로서 가상 머신과 기반 네트워크에 대한 기술적 관리 권한을 가질 수 있습니다. 당사는 복호화된 사용자 통신을 검사, 캡처 또는 사용하도록 권한을 부여하지 않으며 트래픽 미러링이나 제3자 VPN 트래픽 로그 내보내기를 설정하지 않습니다. 인프라 제공자가 기술적으로 접근할 수 있는 데이터 범위는 그 관리 권한과 실제 운영 환경에 의해 제한됩니다.</p>
-        <p>호스팅 제공자 자체의 플랫폼 및 인프라 운영 로그는 서비스 약관과 관련 법률에 따라 관리됩니다.</p>
-        <p>당사는 데이터 수집과 보관을 최소화하도록 자사 시스템을 설정합니다. 당사는 VPN 서버에 사용자의 브라우징 활동, 방문한 웹사이트 주소 또는 통신 내용을 고의로 저장하지 않습니다.</p>`,
+        <p>WhaleSpeed는 제어 평면 서비스와 VPN 서버 노드를 운영하기 위해 클라우드 인프라를 사용합니다.</p>
+        <p><strong>제어 평면 인프라:</strong></p>
+        <p>미국 캘리포니아주 로스앤젤레스에 위치한 RainYun(광저우룬위과기유한공사) KVM 클라우드 서버.</p>
+        <p><strong>VPN 서버 인프라:</strong></p>
+        <p>독일에 위치한 RainYun(광저우룬위과기유한공사) KVM 클라우드 서버.</p>
+        <p>RainYun은 제어 평면 서비스와 VPN 서버 노드 모두에 가상 머신 호스팅과 네트워크 연결 인프라를 제공합니다.</p>
+        <p>RainYun은 오직 인프라 호스팅 및 네트워크 연결 제공자로서만 역할을 합니다. WhaleSpeed의 VPN 서비스 운영, 사용자 인증 또는 애플리케이션 수준의 비즈니스 로직에 관여하지 않으며, 사용자의 애플리케이션 계정이나 자격 증명을 관리하지 않습니다.</p>
+        <p>기반 인프라 제공자로서 RainYun은 가상 머신 환경과 기반 네트워크 인프라에 대해 기술적인 관리 권한을 가질 수 있습니다. 정상적인 네트워크 운영 중에는 출발지·목적지 IP 주소, 연결 타임스탬프 및 트래픽량과 같은 특정 네트워크 전송 메타데이터가 인프라 수준에서 기술적으로 관찰될 수 있습니다.</p>
+        <p>VPN 트래픽은 사용자 기기와 VPN 서버 간의 암호화된 터널을 통해 전송됩니다. 당사는 RainYun이 복호화된 사용자 통신을 검사, 수집 또는 사용하도록 권한을 부여하지 않습니다. 트래픽 미러링이나 제3자 VPN 트래픽 로그 내보내기를 설정하지 않았습니다.</p>
+        <p>호스팅 제공자가 유지하는 인프라 및 플랫폼 운영 로그는 자체 서비스 약관과 관련 법률에 따라 관리됩니다.</p>
+        <p>당사는 데이터 수집과 보관을 최소화하도록 자사 시스템을 설정합니다. VPN 서버에 사용자의 브라우징 기록, 방문한 웹사이트 주소, DNS 조회 기록 또는 통신 내용을 고의로 보관하지 않습니다.</p>`,
 
       privacyS8: `<h2>8. 제3자 데이터 공유</h2>
         <p>당사는 사용자 데이터를 판매하지 않으며, 독립적인 광고, 마케팅 또는 그 밖의 독립적 상업 목적으로 제3자에게 제공하지 않습니다. 클라우드 서비스 제공자는 인프라 호스팅 의무에 따라 필요한 기술 정보를 처리합니다. 당사는 어떤 제3자도 데이터를 자기 자신의 독립적 목적으로 사용하도록 허용하지 않으며, 제3자 인프라 제공자는 호스팅 관계만으로 자기 목적에 사용자 데이터를 사용할 권한을 얻지 않습니다.</p>
-        <p>RainYun(광저우룬위과기유한공사)은 계약상 호스팅에 따라 당사의 클라우드 인프라 제공자일 뿐이며 그 역할은 가상 머신 호스팅과 네트워크 연결 인프라 제공으로 제한됩니다. 당사는 사용자 브라우징 기록, 방문한 웹사이트 주소, DNS 조회 기록, 복호화된 통신 내용 또는 제3자가 독립적으로 사용자 데이터를 사용할 수 있는 VPN 접근 로그를 제공하지 않습니다.</p>
-        <p>당사는 기반 인프라 운영자로서 해당 제공자가 인프라 관리 권한과 실제 운영 환경으로 인해 제7장에 설명된 바와 같이 제한적 네트워크 전송 메타데이터에 기술적으로 접근할 수 있음을 인식합니다. 이러한 기술적 접근은 당사가 제공자에게 어떤 독립적 목적으로 사용자 데이터를 사용하거나 공개할 권한을 부여한 것이 아닙니다. 당사는 트래픽 미러링, 제3자 VPN 트래픽 로그 내보내기 또는 제공자가 관련 정보를 독립적으로 사용하거나 공개하는 것을 설정하거나 권한을 부여하지 않습니다. 관련 법률에 따라 공개가 필요한 경우 당사는 권한 있는 기관에만 법률이 요구하는 범위 내에서 공개합니다.</p>
+        <p>RainYun(광저우룬위과기유한공사)은 미국 로스앤젤레스에 호스팅되는 제어 평면 서비스와 독일에 호스팅되는 VPN 서버 노드 모두의 클라우드 인프라 제공자입니다.</p>
+        <p>RainYun은 가상 머신 호스팅과 네트워크 연결 인프라만 제공합니다. 자체 독립적 광고, 마케팅 또는 상업 목적으로 사용자 정보를 사용하도록 권한을 부여하지 않습니다.</p>
+        <p>기반 인프라 관리 권한으로 인해 RainYun은 정상적인 인프라 운영의 일환으로 출발지·목적지 IP 주소, 연결 타임스탬프 및 트래픽량을 포함한 제한적 네트워크 전송 메타데이터를 기술적으로 관찰할 수 있습니다.</p>
+        <p>당사는 RainYun에게 사용자의 브라우징 기록, 방문한 웹사이트 주소, DNS 조회 기록, 복호화된 통신 내용 또는 VPN 활동 로그를 독립적 사용 목적으로 제공하지 않습니다.</p>
+        <p>당사는 트래픽 미러링을 설정하거나 제3자 VPN 트래픽 로그 내보내기를 권한 부여하지 않습니다. 호스팅 제공자가 독립적으로 유지하는 모든 인프라 운영 로그는 자사 서비스 약관과 관련 법률의 적용을 받습니다.</p>
         <p>본 버전에는 제3자 광고 SDK가 없으며 IDFA, 광고 추적 또는 앱 간 추적을 활성화하지 않습니다. 당사는 귀하의 개인정보를 판매하지 않으며, 독립적인 광고, 마케팅 또는 그 밖의 독립적 상업 목적으로 제3자에게 제공하지 않습니다.</p>`,
 
       privacyS9: `<h2>9. 계정 로그인, 로그아웃 및 탈퇴</h2>
@@ -882,6 +910,7 @@ Curvature Engine International Limited<br>
         <p>Данная версия предлагает гостевой вход, а также регистрацию и вход по электронной почте. Указанные вами адрес электронной почты и пароль передаются по зашифрованному соединению на наш главный сервер управления для аутентификации и управления аккаунтом. Сервер хранит пароль только в виде безопасного хэша, а не в открытом виде; с вашего согласия пароль также может сохраняться в системном Keychain iOS на вашем устройстве для повторного входа. Мы не продаём ваш адрес электронной почты, пароль или связанные данные аккаунта и не передаём их третьим лицам для независимых коммерческих целей. Для предоставления необходимого хостинга серверов и технических услуг соответствующие провайдеры инфраструктуры могут получать доступ к необходимой технической информации в рамках своих обязанностей, однако мы не уполномочиваем их использовать такую информацию в независимых целях. Статус входа и адрес электронной почты хранятся в локальных настройках устройства, а токен доступа, токен обновления, пользовательский ID и ID устройства — в системном Keychain iOS. Мы никогда не выводим пароли, токены или учётные данные в журналы.</p>
         <h3>1.3 Сетевые подключения, статистика использования и телеметрия</h3>
         <p>Для выбора узлов, статистики использования и мониторинга качества сервиса Приложение локально записывает время подключения, время отключения, длительность использования, выбранный узел, тип протокола, статус подключения и статистику трафика. Только с вашего согласия ограниченная обезличенная статистика качества подключения загружается на наши серверы, включая временной интервал, идентификатор узла, протокол, успешность подключения, задержку handshake, задержку кругового пути, количество разрывов, коды ошибок и объём переданных и полученных байтов.</p>
+        <p>Эта техническая статистика используется исключительно для мониторинга производительности соединения, диагностики сервиса и операционного обслуживания. Она не включает историю просмотров, адреса посещаемых веб-сайтов, содержимое DNS-запросов или расшифрованное содержимое коммуникаций.</p>
         <h3>1.4 Конфигурационная информация от сервера</h3>
         <p>Приложение получает клиентские конфигурации с сервера (адреса узлов, порты, типы протоколов) и использует их только после локальной проверки подписи и целостности. Содержимое конфигураций не публикуется на этой странице и не содержит вашей личной информации.</p>
         <h3>1.5 Статус согласия и локальные настройки</h3>
@@ -895,7 +924,10 @@ Curvature Engine International Limited<br>
             <tr><td>Содержимое DNS-запросов</td><td>Не записывается</td><td>Неприменимо</td></tr>
             <tr><td>Расшифрованное содержимое сетевого трафика</td><td>Не собирается и не хранится</td><td>Неприменимо</td></tr>
             <tr><td>Учётные данные и идентификаторы аккаунта</td><td>Keychain / локальные настройки</td><td>Удаляются при выходе, удалении аккаунта или истечении срока действия</td></tr>
-            <tr><td>Статистика VPN-подключений</td><td>Хранится локально; загружается ограниченная обезличенная телеметрия</td><td>Как указано в настоящей политике</td></tr>
+            <tr><td>Статус VPN-подключения</td><td>Записывается локально</td><td>Как указано в настоящей политике</td></tr>
+            <tr><td>Время и продолжительность подключения</td><td>Записывается локально</td><td>Как указано в настоящей политике</td></tr>
+            <tr><td>Узел, протокол и задержка</td><td>Записывается локально; ограниченная телеметрия загружается с согласия</td><td>Как указано в настоящей политике</td></tr>
+            <tr><td>Статистика входящего/исходящего трафика</td><td>Записывается локально; ограниченная статистика загружается с согласия</td><td>Как указано в настоящей политике</td></tr>
             <tr><td>Технические диагностические данные (дедупликация по подсети /24 и пути)</td><td>Обезличиваются</td><td>До 30 дней</td></tr>
             <tr><td>Подробная телеметрия</td><td>Техническая статистика работы</td><td>До 7 дней</td></tr>
             <tr><td>Агрегированная телеметрия</td><td>Агрегированная статистика</td><td>До 90 дней</td></tr>
@@ -971,19 +1003,25 @@ Curvature Engine International Limited<br>
         <p>Технические записи удаляются или истекают в соответствии с указанными выше сроками, если законодательство не требует иного.</p>`,
 
       privacyS7: `<h2>7. Инфраструктура и облачный хостинг</h2>
-        <p>Наш VPN-сервис использует облачную инфраструктуру для работы сервисов уровня управления и узлов VPN-серверов.</p>
-        <p>Уровень управления: KVM-облачные серверы RainYun (Guangzhou Runyu Technology Co., Ltd.) в Лос-Анджелесе, США.</p>
-        <p>VPN-узлы: KVM-облачные серверы RainYun (Guangzhou Runyu Technology Co., Ltd.) в Токио, Япония, и в Южной Корее.</p>
-        <p>RainYun предоставляет инфраструктуру виртуализации и сетевого соединения. Компания не участвует в работе нашего VPN-сервиса, аутентификации пользователей, бизнес-логике VPN или управлении пользовательскими аккаунтами и учётными данными.</p>
-        <p>Как базовый провайдер инфраструктуры RainYun может обладать техническими административными возможностями в отношении среды виртуальных машин и базовой сети. На уровне сетевой инфраструктуры определённые метаданные передачи, такие как исходный и целевой IP внешних соединений, время соединения и объём трафика, могут быть технически наблюдаемы.</p>
-        <p>VPN-туннель использует зашифрованную передачу между устройством пользователя и VPN-сервером. RainYun как базовый провайдер может обладать техническими административными возможностями в отношении виртуальных машин и базовой сети. Мы не уполномочиваем его проверять, перехватывать или использовать расшифрованную переписку пользователей, а также не включаем зеркалирование трафика или выгрузку журналов VPN-трафика третьим лицам. Объём данных, к которым провайдер может технически получить доступ, ограничен его возможностями управления инфраструктурой и фактической рабочей средой.</p>
-        <p>Собственные журналы платформы и инфраструктуры хостинг-провайдера управляются согласно его условиям обслуживания и законодательству.</p>
-        <p>Мы настраиваем собственные системы для минимизации сбора и хранения данных. Мы не храним умышленно на VPN-серверах действия пользователей в браузере, адреса посещаемых сайтов или содержимое сетевого трафика.</p>`,
+        <p>WhaleSpeed использует облачную инфраструктуру для работы сервисов уровня управления и узлов VPN-серверов.</p>
+        <p><strong>Инфраструктура уровня управления:</strong></p>
+        <p>KVM-облачные серверы RainYun (Guangzhou Runyu Technology Co., Ltd.), расположенные в Лос-Анджелесе, Калифорния, США.</p>
+        <p><strong>Инфраструктура VPN-серверов:</strong></p>
+        <p>KVM-облачные серверы RainYun (Guangzhou Runyu Technology Co., Ltd.), расположенные в Германии.</p>
+        <p>RainYun предоставляет хостинг виртуальных машин и сетевую инфраструктуру как для сервисов уровня управления, так и для VPN-серверных узлов.</p>
+        <p>RainYun выступает исключительно как провайдер хостинга инфраструктуры и сетевого подключения. Он не участвует в работе VPN-сервисов WhaleSpeed, аутентификации пользователей или бизнес-логике уровня приложения, а также не управляет учётными записями и учётными данными пользователей.</p>
+        <p>Как базовый провайдер инфраструктуры, RainYun может обладать техническими административными возможностями в отношении среды виртуальных машин и базовой сетевой инфраструктуры. Определённые метаданные сетевой передачи, такие как исходные и целевые IP-адреса, временные метки соединений и объём трафика, могут быть технически наблюдаемы на уровне инфраструктуры при обычной сетевой работе.</p>
+        <p>VPN-трафик передаётся через зашифрованный туннель между устройством пользователя и VPN-сервером. Мы не уполномочиваем RainYun проверять, собирать или использовать расшифрованную переписку пользователей. Мы не настраивали зеркалирование трафика или выгрузку журналов VPN-трафика третьим лицам.</p>
+        <p>Инфраструктурные и платформенные операционные журналы, поддерживаемые хостинг-провайдером, регулируются его собственными условиями обслуживания и применимым законодательством.</p>
+        <p>Мы настраиваем собственные системы для минимизации сбора и хранения данных. Мы не храним умышленно историю просмотров пользователей, адреса посещаемых веб-сайтов, историю DNS-запросов или содержимое коммуникаций на наших VPN-серверах.</p>`,
 
       privacyS8: `<h2>8. Передача данных третьим лицам</h2>
         <p>Мы не продаём пользовательские данные и не передаём их третьим лицам для независимой рекламы, маркетинга или иных независимых коммерческих целей. Облачные провайдеры обрабатывают необходимую техническую информацию в соответствии со своими обязанностями по хостингу инфраструктуры. Мы не позволяем третьим лицам использовать данные в своих независимых целях; сторонний провайдер инфраструктуры не получает права использовать данные пользователей в своих целях лишь благодаря отношениям хостинга.</p>
-        <p>RainYun (Guangzhou Runyu Technology Co., Ltd.) выступает исключительно как наш провайдер облачного хостинга по договорённости и его роль ограничена предоставлением виртуализированных машин и сетевой инфраструктуры. Мы не предоставляем ему историю просмотров пользователей, адреса посещаемых сайтов, записи DNS-запросов, расшифрованное содержимое переписки или журналы VPN-доступа, позволяющие независимо использовать данные пользователей.</p>
-        <p>Мы признаём, что как базовый оператор инфраструктуры провайдер может технически получать доступ к ограниченным метаданным передачи, как описано в разделе 7, из-за своих административных возможностей и фактической рабочей среды. Такой технический доступ не является нашим разрешением провайдеру использовать или раскрывать данные пользователей в независимых целях. Мы не настраиваем и не уполномочиваем зеркалирование трафика, выгрузку журналов VPN-трафика третьим лицам или любое независимое использование или раскрытие такой информации провайдером. Когда раскрытие требуется законодательством, мы раскрываем данные только уполномоченным органам и только в объёме, требуемом законом.</p>
+        <p>RainYun (Guangzhou Runyu Technology Co., Ltd.) является нашим провайдером облачной инфраструктуры как для сервисов уровня управления, размещённых в Лос-Анджелесе, США, так и для VPN-серверных узлов, размещённых в Германии.</p>
+        <p>RainYun предоставляет только хостинг виртуальных машин и сетевую инфраструктуру. Он не уполномочен использовать пользовательскую информацию в своих независимых рекламных, маркетинговых или коммерческих целях.</p>
+        <p>Благодаря своим возможностям управления базовой инфраструктурой RainYun может технически наблюдать ограниченные метаданные сетевой передачи, включая исходные и целевые IP-адреса, временные метки соединений и объём трафика, в рамках обычных операций инфраструктуры.</p>
+        <p>Мы не предоставляем RainYun историю просмотров пользователей, адреса посещаемых веб-сайтов, историю DNS-запросов, расшифрованное содержимое коммуникаций или журналы активности VPN для независимого использования.</p>
+        <p>Мы не настраиваем зеркалирование трафика и не уполномочиваем выгрузку журналов VPN-трафика третьим лицам. Любые инфраструктурные операционные журналы, самостоятельно поддерживаемые хостинг-провайдером, регулируются его условиями обслуживания и применимым законодательством.</p>
         <p>Данная версия не содержит сторонних рекламных SDK и не включает IDFA, отслеживание рекламы или отслеживание между приложениями. Мы не продаём вашу личную информацию и не передаём её третьим лицам для независимой рекламы, маркетинга или иных независимых коммерческих целей.</p>`,
 
       privacyS9: `<h2>9. Вход, выход и удаление аккаунта</h2>
