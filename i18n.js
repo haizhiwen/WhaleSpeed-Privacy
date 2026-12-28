@@ -253,7 +253,7 @@
 
       termsS2: `<h2>2. 帳號與登入</h2>
 <p>2.1 本版本提供遊客登入與電子郵件註冊登入。您使用電子郵件註冊或登入時提交的電子郵件地址與密碼，會透過加密連線傳輸至我們的主控伺服器，用於身份驗證與帳號管理。伺服器端僅以安全雜湊（hash）形式保存密碼，不以明文保存；經您同意後，您的登入密碼亦可保存於本機 iOS 系統鑰匙圈，以支援重新登入。我們不會出售您的電子郵件地址、密碼或相關帳號資訊，亦不會將其提供給第三方用於獨立商業目的。為提供必要的伺服器託管與技術服務，相關基礎設施服務商可能在其職責範圍內接觸必要的技術資訊，但我們不會授權其將該等資訊用於獨立目的。</p>
-<p>2.2 應用程式啟動時，如未選擇電子郵件登入，會自動以裝置安裝識別碼（installId）向服務端註冊或恢復訪客帳號，並簽發存取權杖；存取權杖、裝置 ID 與使用者 ID 儲存在裝置鑰匙圈中，用於識別該裝置與維持服務。該安裝識別碼本身不會直接揭示您的真實身份，但會與訪客帳號及相關服務紀錄產生關聯。卸載應用程式不會刪除鑰匙圈中的安裝識別碼，重裝後仍會識別為同一訪客帳號。</p>
+<p>2.2 應用程式啟動時，如未選擇電子郵件登入，會自動以裝置安裝識別碼（installId）向服務端註冊或恢復訪客帳號，並簽發存取權杖；存取權杖、裝置 ID 與使用者 ID 儲存在裝置鑰匙圈中，用於識別該裝置與維持服務。該安裝識別碼本身不會直接揭示您的真實身份，但會與訪客帳號及相關服務紀錄產生關聯。卸載應用程式不會刪除鑰匙圈中的安裝識別碼；但若您曾提出並完成帳號註銷，服務端將移除安裝識別碼與已註銷使用者 ID 之間的關聯，日後以同一安裝識別碼啟動時將註冊新的訪客帳號，而非恢復已註銷的帳號。</p>
 <p>2.3 您可以在設定中登出；登出後應用程式會重新使用訪客帳號。您可以透過應用程式內提供的帳號註銷功能，或透過下方聯絡方式提出帳號註銷請求。帳號註銷與登出不同，註銷後該帳號將無法繼續使用。</p>
 <p>2.4 您應妥善保管裝置。因裝置遺失、越獄、被植入惡意軟體或主動洩漏憑證導致的損失，由您自行承擔。</p>
 <p>2.5 您確認：使用本服務所使用的裝置與網路環境，均為您合法持有並有權使用的。若您代表組織使用本服務，您確認已取得該組織的授權。</p>`,
@@ -288,7 +288,7 @@
 
       termsS7: `<h2>7. 服務變更與終止</h2>
 <p>7.1 我們可能因營運、技術或法律原因調整、暫停或停止本服務的全部或部分功能，並會透過應用程式內提示或本頁面公告。</p>
-<p>7.2 您可隨時停止使用本服務、中斷連線或在設定中登出；亦可透過應用程式內的帳號註銷流程提出註銷，或透過下方聯絡方式提出帳號註銷與安裝識別碼刪除請求。卸載應用程式不會自動刪除鑰匙圈中的安裝識別碼，重裝後仍可能識別為同一訪客帳號。如需徹底清除鑰匙圈中的安裝識別碼，請透過下方聯絡方式聯繫我們。</p>
+<p>7.2 您可隨時停止使用本服務、中斷連線或在設定中登出；亦可透過應用程式內的帳號註銷流程提出註銷，或透過下方聯絡方式提出帳號註銷與安裝識別碼刪除請求。卸載應用程式不會自動刪除鑰匙圈中的安裝識別碼；若您從未註銷帳號，重裝後仍會識別為同一訪客帳號，但若您已完成帳號註銷，重裝後將註冊新的訪客帳號，而非恢復已註銷的帳號。如需徹底清除鑰匙圈中的安裝識別碼，請透過下方聯絡方式聯繫我們。</p>
 <p>7.3 服務終止後，第 5 條（智慧財產權）、第 6 條（免責聲明）、第 8 條（爭議解決）以及依其性質應繼續有效的條款繼續有效。</p>`,
 
       termsS8: `<h2>8. 爭議解決與其他</h2>
@@ -558,7 +558,7 @@ Registered address: Hong Kong
 
       termsS2: `<h2>2. Accounts and Sign-In</h2>
 <p>2.1 This version offers guest sign-in and email registration and sign-in. The email address and password you submit when registering or signing in with email are transmitted over an encrypted connection to our main control server for authentication and account management. The server stores your password only as a secure hash, never in plain text; with your consent, your login password may also be stored in the iOS Keychain on your device to support re-sign-in. We do not sell your email address, password or related account information, nor provide it to third parties for independent commercial purposes. To provide necessary server hosting and technical services, relevant infrastructure providers may access necessary technical information within the scope of their duties, but we do not authorize them to use such information for independent purposes.</p>
-<p>2.2 On startup, if you do not choose email sign-in, the App automatically registers or restores a guest account with the server using your device installation identifier (installId) and issues an access token; the access token, device ID and user ID are stored in the device Keychain to identify the device and maintain the service. The installation identifier does not directly reveal your real-world identity, but it may be associated with your guest account and related service records. Uninstalling the App does not delete the installation identifier in the Keychain, so reinstalling it still identifies the same guest account.</p>
+<p>2.2 On startup, if you do not choose email sign-in, the App automatically registers or restores a guest account with the server using your device installation identifier (installId) and issues an access token; the access token, device ID and user ID are stored in the device Keychain to identify the device and maintain the service. The installation identifier does not directly reveal your real-world identity, but it may be associated with your guest account and related service records. Uninstalling the App does not delete the installation identifier in the Keychain; however, if you have previously completed account deletion, the server will have removed the association between the installation identifier and the deleted User ID, and subsequent launches with the same installation identifier will register a new guest account rather than restore the deleted account.</p>
 <p>2.3 You can sign out in Settings; after sign-out, the App returns to guest sign-in. You can request account deletion through the account deletion feature provided in the App or via the contact details below. Account deletion is different from signing out; once deleted, the account can no longer be used.</p>
 <p>2.4 You are responsible for keeping your device secure. Any loss caused by device loss, jailbreaking, malware installation or voluntary disclosure of credentials is your responsibility.</p>
 <p>2.5 You confirm that the device and network environment used to access the Service are lawfully held and authorized for your use. If you use the Service on behalf of an organization, you confirm that you have obtained that organization's authorization.</p>`,
@@ -593,7 +593,7 @@ Registered address: Hong Kong
 
       termsS7: `<h2>7. Changes and Termination</h2>
 <p>7.1 We may adjust, suspend or stop all or part of the Service for operational, technical or legal reasons, and will announce this through in-App notices or on this page.</p>
-<p>7.2 You may stop using the Service, disconnect or sign out in Settings at any time. You may also request account deletion through the in-App account deletion flow, or request account deletion and removal of the installation identifier via the contact details below. Uninstalling the App does not automatically delete the installation identifier in the Keychain, so reinstalling it may still identify the same guest account. Contact us using the details below if you want the installation identifier in the Keychain fully removed.</p>
+<p>7.2 You may stop using the Service, disconnect or sign out in Settings at any time. You may also request account deletion through the in-App account deletion flow, or request account deletion and removal of the installation identifier via the contact details below. Uninstalling the App does not automatically delete the installation identifier in the Keychain; if you have not previously deleted your account, reinstalling the App will still identify the same guest account, but if you have completed account deletion, reinstalling will register a new guest account rather than restore the deleted one. Contact us using the details below if you want the installation identifier in the Keychain fully removed.</p>
 <p>7.3 After termination, Section 5 (Intellectual Property), Section 6 (Disclaimer), Section 8 (Dispute Resolution) and any other provisions that by their nature should survive will remain in effect.</p>`,
 
       termsS8: `<h2>8. Dispute Resolution and Other</h2>
@@ -861,7 +861,7 @@ Registered address: Hong Kong
 
       termsS2: `<h2>2. 계정 및 로그인</h2>
 <p>2.1 본 버전은 게스트 로그인과 이메일 등록 및 로그인을 제공합니다. 이메일로 등록하거나 로그인할 때 제출한 이메일 주소와 비밀번호는 암호화된 연결을 통해 주 제어 서버로 전송되어 인증 및 계정 관리에 사용됩니다. 서버에서는 비밀번호를 안전한 해시(hash) 형태로만 저장하며 평문으로 저장하지 않습니다. 귀하의 동의가 있는 경우에만 로그인 비밀번호가 기기의 iOS 시스템 키체인에도 저장되어 재로그인을 지원할 수 있습니다. 당사는 귀하의 이메일 주소, 비밀번호 또는 관련 계정 정보를 판매하지 않으며, 독립적 상업 목적으로 제3자에게 제공하지 않습니다. 필요한 서버 호스팅 및 기술 서비스를 제공하기 위해 관련 인프라 서비스 제공자가 자신의 의무 범위 내에서 필요한 기술 정보에 접근할 수 있으나, 당사는 해당 정보를 독립적 목적으로 사용하도록 권한을 부여하지 않습니다.</p>
-<p>2.2 앱 실행 시 이메일 로그인을 선택하지 않으면 기기 설치 식별자(installId)로 서버에 게스트 계정을 자동 등록하거나 복원하고 액세스 토큰을 발급합니다. 액세스 토큰, 기기 ID 및 사용자 ID는 기기 키체인에 저장되어 기기를 식별하고 서비스를 유지합니다. 설치 식별자 자체는 귀하의 실제 신원을 직접적으로 드러내지 않으나, 귀하의 게스트 계정 및 관련 서비스 기록과 연결될 수 있습니다. 앱을 제거해도 키체인의 설치 식별자는 삭제되지 않으므로 재설치해도 동일한 게스트 계정으로 식별됩니다.</p>
+<p>2.2 앱 실행 시 이메일 로그인을 선택하지 않으면 기기 설치 식별자(installId)로 서버에 게스트 계정을 자동 등록하거나 복원하고 액세스 토큰을 발급합니다. 액세스 토큰, 기기 ID 및 사용자 ID는 기기 키체인에 저장되어 기기를 식별하고 서비스를 유지합니다. 설치 식별자 자체는 귀하의 실제 신원을 직접적으로 드러내지 않으나, 귀하의 게스트 계정 및 관련 서비스 기록과 연결될 수 있습니다. 앱을 제거해도 키체인의 설치 식별자는 삭제되지 않습니다. 다만 이전에 계정 탈퇴를 완료한 적이 있다면 서버는 설치 식별자와 삭제된 사용자 ID 간의 연결을 해제한 상태이므로, 동일한 설치 식별자로 이후에 실행하면 삭제된 계정을 복원하지 않고 새로운 게스트 계정을 등록합니다.</p>
 <p>2.3 설정에서 로그아웃할 수 있으며 로그아웃 후 앱은 게스트 로그인으로 돌아갑니다. 애플리케이션 내에서 제공하는 계정 탈퇴 기능 또는 아래 연락처를 통해 계정 탈퇴를 요청할 수 있습니다. 계정 탈퇴는 로그아웃과 다르며, 탈퇴 후에는 해당 계정을 더 이상 사용할 수 없습니다.</p>
 <p>2.4 기기를 안전하게 관리할 책임은 귀하에게 있습니다. 기기 분실, 탈옥, 악성 소프트웨어 설치 또는 자격 증명의 능동적 유출로 인한 손실은 귀하의 책임입니다.</p>
 <p>2.5 귀하는 본 서비스 이용에 사용하는 기기와 네트워크 환경을 합법적으로 보유하고 사용할 권한이 있음을 확인합니다. 조직을 대표하여 서비스를 사용하는 경우 해당 조직의 권한을 획득했음을 확인합니다.</p>`,
@@ -896,7 +896,7 @@ Registered address: Hong Kong
 
       termsS7: `<h2>7. 서비스 변경 및 종료</h2>
 <p>7.1 당사는 운영, 기술 또는 법률상의 이유로 서비스 전부 또는 일부 기능을 조정, 중단 또는 종료할 수 있으며 앱 내 안내나 본 페이지로 공지합니다.</p>
-<p>7.2 귀하는 언제든 서비스 사용을 중단하거나 연결을 끊거나 설정에서 로그아웃할 수 있습니다. 또한 앱 내 계정 탈퇴 절차를 통해 탈퇴를 요청하거나 아래 연락처를 통해 계정 탈퇴 및 설치 식별자 삭제를 요청할 수 있습니다. 앱을 제거해도 키체인의 설치 식별자는 자동 삭제되지 않으므로 재설치해도 동일한 게스트 계정으로 식별될 수 있습니다. 키체인의 설치 식별자를 완전히 제거하려면 아래 연락처로 문의해 주세요.</p>
+<p>7.2 귀하는 언제든 서비스 사용을 중단하거나 연결을 끊거나 설정에서 로그아웃할 수 있습니다. 또한 앱 내 계정 탈퇴 절차를 통해 탈퇴를 요청하거나 아래 연락처를 통해 계정 탈퇴 및 설치 식별자 삭제를 요청할 수 있습니다. 앱을 제거해도 키체인의 설치 식별자는 자동 삭제되지 않습니다. 이전에 계정을 탈퇴한 적이 없다면 재설치해도 동일한 게스트 계정으로 식별되지만, 계정 탈퇴를 완료했다면 재설치 시 삭제된 계정을 복원하지 않고 새로운 게스트 계정을 등록합니다. 키체인의 설치 식별자를 완전히 제거하려면 아래 연락처로 문의해 주세요.</p>
 <p>7.3 서비스 종료 후에도 제5조(지식재산권), 제6조(책임 면책), 제8조(분쟁 해결) 및 그 성격상 계속 유효해야 하는 조항은 유효합니다.</p>`,
 
       termsS8: `<h2>8. 분쟁 해결 및 기타</h2>
@@ -1164,7 +1164,7 @@ Curvature Engine International Limited<br>
 
       termsS2: `<h2>2. Аккаунты и вход</h2>
 <p>2.1 Данная версия предлагает гостевой вход, а также регистрацию и вход по электронной почте. Адрес электронной почты и пароль, указанные вами при регистрации или входе, передаются по зашифрованному соединению на наш главный сервер управления для аутентификации и управления аккаунтом. Сервер хранит пароль только в виде безопасного хэша, а не в открытом виде; с вашего согласия пароль также может сохраняться в системном Keychain iOS на вашем устройстве для повторного входа. Мы не продаём ваш адрес электронной почты, пароль или связанные данные аккаунта и не передаём их третьим лицам для независимых коммерческих целей. Для предоставления необходимого хостинга серверов и технических услуг соответствующие провайдеры инфраструктуры могут получать доступ к необходимой технической информации в рамках своих обязанностей, однако мы не уполномочиваем их использовать такую информацию в независимых целях.</p>
-<p>2.2 При запуске, если вы не выбираете вход по электронной почте, Приложение автоматически регистрирует или восстанавливает гостевой аккаунт на сервере, используя идентификатор установки устройства (installId), и выдаёт токен доступа. Токен доступа, ID устройства и пользовательский ID хранятся в Keychain устройства для идентификации и поддержания работы сервиса. Сам по себе идентификатор установки не раскрывает прямо вашу реальную личность, но может быть связан с вашим гостевым аккаунтом и соответствующими записями сервиса. Удаление приложения не удаляет идентификатор установки в Keychain, поэтому после переустановки вы снова будете опознаны как тот же гостевой аккаунт.</p>
+<p>2.2 При запуске, если вы не выбираете вход по электронной почте, Приложение автоматически регистрирует или восстанавливает гостевой аккаунт на сервере, используя идентификатор установки устройства (installId), и выдаёт токен доступа. Токен доступа, ID устройства и пользовательский ID хранятся в Keychain устройства для идентификации и поддержания работы сервиса. Сам по себе идентификатор установки не раскрывает прямо вашу реальную личность, но может быть связан с вашим гостевым аккаунтом и соответствующими записями сервиса. Удаление приложения не удаляет идентификатор установки в Keychain; однако, если вы ранее уже завершили удаление аккаунта, сервер удалил связь между идентификатором установки и удалённым User ID, и последующие запуски с тем же идентификатором установки зарегистрируют новый гостевой аккаунт, а не восстановят удалённый.</p>
 <p>2.3 Выйти можно в настройках; после выхода Приложение возвращается к гостевому входу. Запросить удаление аккаунта можно через функцию удаления аккаунта в Приложении или по контактным данным ниже. Удаление аккаунта отличается от выхода: после удаления аккаунт больше нельзя использовать.</p>
 <p>2.4 Вы несёте ответственность за безопасность устройства. Любые убытки, вызванные потерей устройства, джейлбрейком, установкой вредоносного ПО или добровольным раскрытием учётных данных, являются вашей ответственностью.</p>
 <p>2.5 Вы подтверждаете, что устройство и сетевая среда, используемые для доступа к Сервису, находятся в вашем законном владении и используются с разрешения. Если вы используете Сервис от имени организации, вы подтверждаете получение разрешения этой организации.</p>`,
@@ -1199,7 +1199,7 @@ Curvature Engine International Limited<br>
 
       termsS7: `<h2>7. Изменения и прекращение</h2>
 <p>7.1 Мы можем по операционным, техническим или юридическим причинам изменять, приостанавливать или прекращать Сервис целиком или частично и сообщим об этом через уведомления в приложении или на этой странице.</p>
-<p>7.2 Вы можете в любой момент прекратить использование Сервиса, отключиться или выйти в настройках. Вы также можете запросить удаление аккаунта через предусмотренную в приложении процедуру или запросить удаление аккаунта и идентификатора установки по контактным данным ниже. Удаление приложения не удаляет автоматически идентификатор установки в Keychain, поэтому после переустановки вы можете быть опознаны как тот же гостевой аккаунт. Если вы хотите полностью удалить идентификатор установки в Keychain, свяжитесь с нами по контактным данным ниже.</p>
+<p>7.2 Вы можете в любой момент прекратить использование Сервиса, отключиться или выйти в настройках. Вы также можете запросить удаление аккаунта через предусмотренную в приложении процедуру или запросить удаление аккаунта и идентификатора установки по контактным данным ниже. Удаление приложения не удаляет автоматически идентификатор установки в Keychain; если вы ранее не удаляли аккаунт, после переустановки вы по-прежнему будете опознаны как тот же гостевой аккаунт, но если вы уже завершили удаление аккаунта, переустановка зарегистрирует новый гостевой аккаунт, а не восстановит удалённый. Если вы хотите полностью удалить идентификатор установки в Keychain, свяжитесь с нами по контактным данным ниже.</p>
 <p>7.3 После прекращения Сервиса раздел 5 (Интеллектуальная собственность), раздел 6 (Отказ от ответственности), раздел 8 (Разрешение споров) и другие положения, которые по своей природе должны сохранять силу, остаются действительными.</p>`,
 
       termsS8: `<h2>8. Разрешение споров и прочее</h2>
