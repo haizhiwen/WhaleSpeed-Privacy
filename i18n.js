@@ -61,6 +61,11 @@
         <h3>1.3 網路連線、使用統計與遙測</h3>
         <p>為提供線路選擇、用量統計與服務品質監控，本應用程式會在本機記錄連線時刻、斷開時刻、使用時長、所選伺服器節點、協定類型、連線狀態與流量統計。部分去識別化的連線品質統計會在您同意後上傳至我們的服務端，包括統計時間窗口、節點標識、協定、連線成功或失敗、握手延遲、往返延遲、斷線次數、錯誤代碼、上行與下行位元組數。</p>
         <p>這些技術統計資料僅用於連線效能監控、服務診斷與營運維護。不包含瀏覽歷史、造訪的網站地址、DNS 查詢內容，或解密後的通訊內容。</p>
+        <p><strong>遙測與帳號關聯</strong></p>
+        <p>經您同意後，WhaleSpeed 會定期上傳有限的 VPN 連線事件與連線品質指標至我們的伺服器。</p>
+        <p>遙測內容可能包含連線發起事件、連線與斷線狀態、連線時長、VPN 節點標識、連線延遲、往返延遲、斷線次數、技術錯誤代碼以及彙總流量統計。</p>
+        <p>遙測請求本身不包含使用者 ID、電子郵件地址、裝置 UUID、安裝識別碼或 IP 位址。然而，上傳請求會使用已驗證的工作階段憑證來授權請求，因此在我們的伺服器上，該遙測可能會與相關的使用者帳號產生關聯。</p>
+        <p>我們使用這些資訊進行 VPN 服務營運、連線品質監控、技術排查、服務可靠性維護與基礎設施效能管理，不會用於跨應用程式廣告或追蹤。</p>
         <h3>1.4 服務端下發的設定資訊</h3>
         <p>本應用程式會從服務端取得客戶端設定（包含服務節點位址、連接埠、協定類型等），並在本地驗證簽章與完整性後使用。設定內容不在本頁面公開，也不包含您的個人身分資訊。</p>
         <h3>1.5 同意狀態與本機偏好</h3>
@@ -345,6 +350,11 @@ Curvature Engine International Limited<br>
 <h3>1.3 Network Connections, Usage Statistics and Telemetry</h3>
 <p>To provide server selection, usage statistics and service-quality monitoring, the App records locally: connection time, disconnection time, usage duration, selected server node, protocol type, connection status and traffic statistics. With your consent, limited de-identified connection-quality statistics are uploaded to our servers, including the statistics window, node identifier, protocol, connection success or failure, handshake latency, round-trip latency, disconnects, error codes, and bytes uploaded and downloaded.</p>
 <p>These technical statistics are used solely for connection performance monitoring, service diagnostics, and operational maintenance. They do not include browsing history, visited website addresses, DNS query contents, or decrypted communication content.</p>
+<p><strong>Telemetry and Account Association</strong></p>
+<p>With your consent, WhaleSpeed periodically uploads limited VPN connection events and connection-quality metrics to our servers.</p>
+<p>The telemetry may include connection initiation events, connection and disconnection status, connection duration, VPN node identifiers, connection latency, round-trip latency, disconnection counts, technical error codes, and aggregated traffic statistics.</p>
+<p>The telemetry request does not include User IDs, email addresses, Device UUIDs, installation identifiers, or IP addresses in its telemetry payload. However, the upload request uses an authenticated session credential to authorize the request. As a result, the telemetry may be associated with the relevant user account on our servers.</p>
+<p>We use this information for VPN service operation, connection-quality monitoring, technical troubleshooting, service reliability, and infrastructure performance management. We do not use it for cross-app advertising or tracking.</p>
 <h3>1.4 Configuration Information Delivered by the Server</h3>
 <p>The App retrieves client configurations from the server (including server addresses, ports and protocol types) and uses them only after verifying the signature and integrity locally. The configurations are not published on this page and do not contain your personal identification information.</p>
 <h3>1.5 Consent Status and Local Preferences</h3>
@@ -628,6 +638,11 @@ Registered address: Hong Kong
         <h3>1.3 네트워크 연결, 사용 통계 및 원격 측정</h3>
         <p>노드 선택, 사용 통계 및 서비스 품질 모니터링을 제공하기 위해 본 애플리케이션은 연결 시각, 연결 해제 시각, 사용 시간, 선택한 서버 노드, 프로토콜 유형, 연결 상태 및 트래픽 통계를 로컬에 기록합니다. 귀하의 동의를 받은 경우에만 제한적인 비식별화 연결 품질 통계가 서버로 업로드되며, 여기에는 통계 시간 구간, 노드 식별자, 프로토콜, 연결 성공 또는 실패, 핸드셰이크 지연, 왕복 지연, 연결 끊김 횟수, 오류 코드 및 업로드/다운로드 바이트 수가 포함됩니다.</p>
         <p>이러한 기술 통계는 오직 연결 성능 모니터링, 서비스 진단 및 운영 유지보수에만 사용됩니다. 브라우징 기록, 방문한 웹사이트 주소, DNS 조회 내용 또는 복호화된 통신 내용은 포함되지 않습니다.</p>
+        <p><strong>원격 측정과 계정 연결</strong></p>
+        <p>동의를 받은 후 WhaleSpeed는 제한적인 VPN 연결 이벤트와 연결 품질 지표를 주기적으로 서버로 업로드합니다.</p>
+        <p>원격 측정에는 연결 시작 이벤트, 연결 및 해제 상태, 연결 지속 시간, VPN 노드 식별자, 연결 지연 시간, 왕복 지연 시간, 연결 끊김 횟수, 기술 오류 코드 및 집계된 트래픽 통계가 포함될 수 있습니다.</p>
+        <p>원격 측정 요청 자체에는 사용자 ID, 이메일 주소, 장치 UUID, 설치 식별자 또는 IP 주소가 포함되지 않습니다. 그러나 업로드 요청은 인증된 세션 자격 증명을 사용하여 요청을 승인하므로, 서버 측에서는 해당 원격 측정이 관련 사용자 계정과 연결될 수 있습니다.</p>
+        <p>당사는 이 정보를 VPN 서비스 운영, 연결 품질 모니터링, 기술 문제 해결, 서비스 신뢰성 및 인프라 성능 관리에만 사용하며, 앱 간 광고나 추적에는 사용하지 않습니다.</p>
         <h3>1.4 서버에서 전달하는 설정 정보</h3>
         <p>본 애플리케이션은 서버로부터 클라이언트 설정(서버 주소, 포트, 프로토콜 유형 등)을 가져와 로컬에서 서명과 무결성을 검증한 후에만 사용합니다. 설정 내용은 본 페이지에 공개되지 않으며 귀하의 개인 신상 정보를 포함하지 않습니다.</p>
         <h3>1.5 동의 상태 및 로컬 환경설정</h3>
@@ -911,6 +926,11 @@ Curvature Engine International Limited<br>
         <h3>1.3 Сетевые подключения, статистика использования и телеметрия</h3>
         <p>Для выбора узлов, статистики использования и мониторинга качества сервиса Приложение локально записывает время подключения, время отключения, длительность использования, выбранный узел, тип протокола, статус подключения и статистику трафика. Только с вашего согласия ограниченная обезличенная статистика качества подключения загружается на наши серверы, включая временной интервал, идентификатор узла, протокол, успешность подключения, задержку handshake, задержку кругового пути, количество разрывов, коды ошибок и объём переданных и полученных байтов.</p>
         <p>Эта техническая статистика используется исключительно для мониторинга производительности соединения, диагностики сервиса и операционного обслуживания. Она не включает историю просмотров, адреса посещаемых веб-сайтов, содержимое DNS-запросов или расшифрованное содержимое коммуникаций.</p>
+        <p><strong>Телеметрия и связь с аккаунтом</strong></p>
+        <p>С вашего согласия WhaleSpeed периодически загружает на наши серверы ограниченные события VPN-подключений и показатели качества соединения.</p>
+        <p>Телеметрия может включать события инициации подключения, статусы подключения и отключения, длительность соединения, идентификаторы VPN-узлов, задержку соединения, задержку кругового пути, количество отключений, технические коды ошибок и агрегированную статистику трафика.</p>
+        <p>Телеметрический запрос не содержит в полезной нагрузке идентификаторов пользователей, адресов электронной почты, UUID устройств, идентификаторов установки или IP-адресов. Однако запрос на загрузку использует аутентифицированные учётные данные сессии для авторизации. В результате телеметрия может быть связана с соответствующим пользовательским аккаунтом на наших серверах.</p>
+        <p>Мы используем эту информацию для эксплуатации VPN-сервиса, мониторинга качества соединения, технической диагностики, надёжности сервиса и управления производительностью инфраструктуры. Мы не используем её для межприложеческой рекламы или отслеживания.</p>
         <h3>1.4 Конфигурационная информация от сервера</h3>
         <p>Приложение получает клиентские конфигурации с сервера (адреса узлов, порты, типы протоколов) и использует их только после локальной проверки подписи и целостности. Содержимое конфигураций не публикуется на этой странице и не содержит вашей личной информации.</p>
         <h3>1.5 Статус согласия и локальные настройки</h3>
